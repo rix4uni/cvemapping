@@ -5838,6 +5838,43 @@
       ]
     },
     {
+      "cve_id": "CVE-2026-104850",
+      "repositories": [
+        {
+          "id": 1423513066,
+          "name": "mcp-oauth-discovery-prober",
+          "full_name": "Iceman2050/mcp-oauth-discovery-prober",
+          "html_url": "https://github.com/Iceman2050/mcp-oauth-discovery-prober",
+          "description": "Probe MCP OAuth discovery issuer validation (CVE-2026-104850 class)",
+          "stargazers_count": 0,
+          "forks_count": 0,
+          "language": "Python",
+          "updated_at": "2026-11-11T06:17:27Z",
+          "pushed_at": "2026-11-11T03:38:25Z",
+          "created_at": "2026-10-17T16:16:13Z",
+          "topics": [
+            "ai",
+            "ai-agents",
+            "ci-cd",
+            "cybersecurity",
+            "devsecops",
+            "github-actions",
+            "mcp",
+            "model-context-protocol",
+            "oauth",
+            "python",
+            "security",
+            "vulnerability-scanner"
+          ],
+          "owner": {
+            "login": "Iceman2050",
+            "html_url": "https://github.com/Iceman2050"
+          },
+          "clone_url": "https://github.com/Iceman2050/mcp-oauth-discovery-prober.git"
+        }
+      ]
+    },
+    {
       "cve_id": "CVE-2026-104881",
       "repositories": [
         {
@@ -11356,23 +11393,32 @@
           "clone_url": "https://github.com/matarturo/php2shell-nse-scanner.git"
         },
         {
-          "id": 1428822497,
-          "name": "CVE-2026-109618",
-          "full_name": "cyberkiddle/CVE-2026-109618",
-          "html_url": "https://github.com/cyberkiddle/CVE-2026-109618",
-          "description": "The vulneurability causes RCE ending",
-          "stargazers_count": 2,
-          "forks_count": 1,
-          "language": "Python",
-          "updated_at": "2026-10-22T15:18:36Z",
-          "pushed_at": "2026-10-22T15:18:29Z",
-          "created_at": "2026-10-21T19:12:09Z",
-          "topics": [],
+          "id": 1430491822,
+          "name": "php2shell-shield",
+          "full_name": "AbodyStudio/php2shell-shield",
+          "html_url": "https://github.com/AbodyStudio/php2shell-shield",
+          "description": "Risk-reduction WordPress plugin for the PHP2Shell exploit (CVE-2026-109618 / CVE-2026-109619) on sites that cannot update PHP yet. A shield, not a cure.",
+          "stargazers_count": 1,
+          "forks_count": 0,
+          "language": "PHP",
+          "updated_at": "2026-11-05T02:32:52Z",
+          "pushed_at": "2026-11-23T23:24:50Z",
+          "created_at": "2026-10-23T02:30:48Z",
+          "topics": [
+            "cve",
+            "hardening",
+            "php2shell",
+            "security",
+            "vulnerability",
+            "waf",
+            "wordpress",
+            "wordpress-plugin"
+          ],
           "owner": {
-            "login": "cyberkiddle",
-            "html_url": "https://github.com/cyberkiddle"
+            "login": "AbodyStudio",
+            "html_url": "https://github.com/AbodyStudio"
           },
-          "clone_url": "https://github.com/cyberkiddle/CVE-2026-109618.git"
+          "clone_url": "https://github.com/AbodyStudio/php2shell-shield.git"
         },
         {
           "id": 1432511072,
@@ -13401,32 +13447,23 @@
           "clone_url": "https://github.com/prox3000/php-7.4-focal-cve-patched.git"
         },
         {
-          "id": 1430491822,
-          "name": "php2shell-shield",
-          "full_name": "AbodyStudio/php2shell-shield",
-          "html_url": "https://github.com/AbodyStudio/php2shell-shield",
-          "description": "Risk-reduction WordPress plugin for the PHP2Shell exploit (CVE-2026-109618 / CVE-2026-109619) on sites that cannot update PHP yet. A shield, not a cure.",
-          "stargazers_count": 1,
+          "id": 1428893889,
+          "name": "el7-php70-security",
+          "full_name": "bagsiz/el7-php70-security",
+          "html_url": "https://github.com/bagsiz/el7-php70-security",
+          "description": "Patched PHP 7.0 RPMs for CentOS 7 (Remi php-* and php70-php-*) fixing CVE-2026-109618 / CVE-2026-109619, with an installer that detects the server's PHP, upgrades it and can roll back.",
+          "stargazers_count": 0,
           "forks_count": 0,
-          "language": "PHP",
-          "updated_at": "2026-11-05T02:32:52Z",
-          "pushed_at": "2026-11-23T23:24:50Z",
-          "created_at": "2026-10-23T02:30:48Z",
-          "topics": [
-            "cve",
-            "hardening",
-            "php2shell",
-            "security",
-            "vulnerability",
-            "waf",
-            "wordpress",
-            "wordpress-plugin"
-          ],
+          "language": "Shell",
+          "updated_at": "2026-10-26T09:05:44Z",
+          "pushed_at": "2026-10-26T09:05:40Z",
+          "created_at": "2026-10-21T20:25:48Z",
+          "topics": [],
           "owner": {
-            "login": "AbodyStudio",
-            "html_url": "https://github.com/AbodyStudio"
+            "login": "bagsiz",
+            "html_url": "https://github.com/bagsiz"
           },
-          "clone_url": "https://github.com/AbodyStudio/php2shell-shield.git"
+          "clone_url": "https://github.com/bagsiz/el7-php70-security.git"
         },
         {
           "id": 1434111991,
@@ -19201,82 +19238,6 @@
             "html_url": "https://github.com/xjodoin"
           },
           "clone_url": "https://github.com/xjodoin/legacy-runtime-security-backport.git"
-        },
-        {
-          "id": 1429887937,
-          "name": "php2shell-sigma-rules",
-          "full_name": "BartoszGarba/php2shell-sigma-rules",
-          "html_url": "https://github.com/BartoszGarba/php2shell-sigma-rules",
-          "description": "Sigma rules for PHP2Shell (CVE-2026-109618, CVE-2026-109619) post-exploitation",
-          "stargazers_count": 0,
-          "forks_count": 0,
-          "language": "",
-          "updated_at": "2026-10-22T15:23:23Z",
-          "pushed_at": "2026-10-22T15:23:19Z",
-          "created_at": "2026-10-22T14:52:48Z",
-          "topics": [],
-          "owner": {
-            "login": "BartoszGarba",
-            "html_url": "https://github.com/BartoszGarba"
-          },
-          "clone_url": "https://github.com/BartoszGarba/php2shell-sigma-rules.git"
-        },
-        {
-          "id": 1429923695,
-          "name": "dt-managed-php-versions",
-          "full_name": "laurentlevi/dt-managed-php-versions",
-          "html_url": "https://github.com/laurentlevi/dt-managed-php-versions",
-          "description": "List PHP processes and versions on Dynatrace Managed, flagging CVE-2026-109618/109619",
-          "stargazers_count": 0,
-          "forks_count": 0,
-          "language": "Python",
-          "updated_at": "2026-10-22T15:22:57Z",
-          "pushed_at": "2026-10-22T15:22:51Z",
-          "created_at": "2026-10-22T15:22:45Z",
-          "topics": [],
-          "owner": {
-            "login": "laurentlevi",
-            "html_url": "https://github.com/laurentlevi"
-          },
-          "clone_url": "https://github.com/laurentlevi/dt-managed-php-versions.git"
-        },
-        {
-          "id": 1429824561,
-          "name": "CVE-2026-109618-CVE-2026-109619",
-          "full_name": "seguridadentrerios/CVE-2026-109618-CVE-2026-109619",
-          "html_url": "https://github.com/seguridadentrerios/CVE-2026-109618-CVE-2026-109619",
-          "description": "php2shell",
-          "stargazers_count": 0,
-          "forks_count": 0,
-          "language": "Shell",
-          "updated_at": "2026-10-22T15:22:27Z",
-          "pushed_at": "2026-10-22T15:22:23Z",
-          "created_at": "2026-10-22T14:00:26Z",
-          "topics": [],
-          "owner": {
-            "login": "seguridadentrerios",
-            "html_url": "https://github.com/seguridadentrerios"
-          },
-          "clone_url": "https://github.com/seguridadentrerios/CVE-2026-109618-CVE-2026-109619.git"
-        },
-        {
-          "id": 1428893889,
-          "name": "el7-php70-security",
-          "full_name": "bagsiz/el7-php70-security",
-          "html_url": "https://github.com/bagsiz/el7-php70-security",
-          "description": "Patched PHP 7.0 RPMs for CentOS 7 (Remi php-* and php70-php-*) fixing CVE-2026-109618 / CVE-2026-109619, with an installer that detects the server's PHP, upgrades it and can roll back.",
-          "stargazers_count": 0,
-          "forks_count": 0,
-          "language": "Shell",
-          "updated_at": "2026-10-26T09:05:44Z",
-          "pushed_at": "2026-10-26T09:05:40Z",
-          "created_at": "2026-10-21T20:25:48Z",
-          "topics": [],
-          "owner": {
-            "login": "bagsiz",
-            "html_url": "https://github.com/bagsiz"
-          },
-          "clone_url": "https://github.com/bagsiz/el7-php70-security.git"
         },
         {
           "id": 1441739549,
@@ -27571,44 +27532,6 @@
           "clone_url": "https://github.com/xjodoin/legacy-runtime-security-backport.git"
         },
         {
-          "id": 1429887937,
-          "name": "php2shell-sigma-rules",
-          "full_name": "BartoszGarba/php2shell-sigma-rules",
-          "html_url": "https://github.com/BartoszGarba/php2shell-sigma-rules",
-          "description": "Sigma rules for PHP2Shell (CVE-2026-109618, CVE-2026-109619) post-exploitation",
-          "stargazers_count": 0,
-          "forks_count": 0,
-          "language": "",
-          "updated_at": "2026-10-22T15:23:23Z",
-          "pushed_at": "2026-10-22T15:23:19Z",
-          "created_at": "2026-10-22T14:52:48Z",
-          "topics": [],
-          "owner": {
-            "login": "BartoszGarba",
-            "html_url": "https://github.com/BartoszGarba"
-          },
-          "clone_url": "https://github.com/BartoszGarba/php2shell-sigma-rules.git"
-        },
-        {
-          "id": 1429824561,
-          "name": "CVE-2026-109618-CVE-2026-109619",
-          "full_name": "seguridadentrerios/CVE-2026-109618-CVE-2026-109619",
-          "html_url": "https://github.com/seguridadentrerios/CVE-2026-109618-CVE-2026-109619",
-          "description": "php2shell",
-          "stargazers_count": 0,
-          "forks_count": 0,
-          "language": "Shell",
-          "updated_at": "2026-10-22T15:22:27Z",
-          "pushed_at": "2026-10-22T15:22:23Z",
-          "created_at": "2026-10-22T14:00:26Z",
-          "topics": [],
-          "owner": {
-            "login": "seguridadentrerios",
-            "html_url": "https://github.com/seguridadentrerios"
-          },
-          "clone_url": "https://github.com/seguridadentrerios/CVE-2026-109618-CVE-2026-109619.git"
-        },
-        {
           "id": 1441739549,
           "name": "php56-php2shell-rpm",
           "full_name": "ys0816/php56-php2shell-rpm",
@@ -27989,6 +27912,38 @@
           "clone_url": "https://github.com/murat-levi/gitlab-rce-toolkit.git"
         },
         {
+          "id": 1431917849,
+          "name": "CVE-2026-110264",
+          "full_name": "googlesky/CVE-2026-110264",
+          "html_url": "https://github.com/googlesky/CVE-2026-110264",
+          "description": "PoC, reproducible labs, live evidence, Nuclei fingerprint, and technical report for CVE-2026-110264 — GitLab Org-mode/Onigmo unauthenticated RCE (CVSS 10.0); render oracle validated on GitLab CE 19.3.1.",
+          "stargazers_count": 0,
+          "forks_count": 1,
+          "language": "Python",
+          "updated_at": "2026-10-24T07:11:31Z",
+          "pushed_at": "2026-11-19T15:51:32Z",
+          "created_at": "2026-10-24T07:11:16Z",
+          "topics": [
+            "cve-2026-110264",
+            "gitlab",
+            "nuclei",
+            "onigmo",
+            "org-mode",
+            "poc",
+            "proof-of-concept",
+            "rce",
+            "remote-code-execution",
+            "ruby",
+            "security-research",
+            "vulnerability-research"
+          ],
+          "owner": {
+            "login": "googlesky",
+            "html_url": "https://github.com/googlesky"
+          },
+          "clone_url": "https://github.com/googlesky/CVE-2026-110264.git"
+        },
+        {
           "id": 1431283308,
           "name": "regex2shell",
           "full_name": "FranklinF25/regex2shell",
@@ -28069,36 +28024,23 @@
           "clone_url": "https://github.com/foxcornlab/gitlab-onigmo-scanner.git"
         },
         {
-          "id": 1431917849,
-          "name": "CVE-2026-110264",
-          "full_name": "googlesky/CVE-2026-110264",
-          "html_url": "https://github.com/googlesky/CVE-2026-110264",
-          "description": "PoC, reproducible labs, live evidence, Nuclei fingerprint, and technical report for CVE-2026-110264 — GitLab Org-mode/Onigmo unauthenticated RCE (CVSS 10.0); render oracle validated on GitLab CE 19.3.1.",
+          "id": 1430559566,
+          "name": "gitlab-firing-range",
+          "full_name": "bastet-ai/gitlab-firing-range",
+          "html_url": "https://github.com/bastet-ai/gitlab-firing-range",
+          "description": "Authorized loopback-only Docker firing range for CVE-2026-110264 (Onigmo regex integer-overflow, unauth RCE) research + detection engineering",
           "stargazers_count": 0,
-          "forks_count": 1,
-          "language": "Python",
-          "updated_at": "2026-10-24T07:11:31Z",
-          "pushed_at": "2026-11-19T15:51:32Z",
-          "created_at": "2026-10-24T07:11:16Z",
-          "topics": [
-            "cve-2026-110264",
-            "gitlab",
-            "nuclei",
-            "onigmo",
-            "org-mode",
-            "poc",
-            "proof-of-concept",
-            "rce",
-            "remote-code-execution",
-            "ruby",
-            "security-research",
-            "vulnerability-research"
-          ],
+          "forks_count": 0,
+          "language": "Ruby",
+          "updated_at": "2026-10-23T21:06:12Z",
+          "pushed_at": "2026-11-17T16:23:05Z",
+          "created_at": "2026-10-23T04:07:47Z",
+          "topics": [],
           "owner": {
-            "login": "googlesky",
-            "html_url": "https://github.com/googlesky"
+            "login": "bastet-ai",
+            "html_url": "https://github.com/bastet-ai"
           },
-          "clone_url": "https://github.com/googlesky/CVE-2026-110264.git"
+          "clone_url": "https://github.com/bastet-ai/gitlab-firing-range.git"
         },
         {
           "id": 1433914992,
@@ -28319,6 +28261,37 @@
             "html_url": "https://github.com/CyRouteWolf"
           },
           "clone_url": "https://github.com/CyRouteWolf/cve-2026-110447-poc.git"
+        },
+        {
+          "id": 1420732290,
+          "name": "cve-2026-110447-checker",
+          "full_name": "Iceman2050/cve-2026-110447-checker",
+          "html_url": "https://github.com/Iceman2050/cve-2026-110447-checker",
+          "description": "Free CLI: check a Nextcloud instance for CVE-2026-110447 exposure. Stdlib only, honest verdicts. By Ingenious AI.",
+          "stargazers_count": 0,
+          "forks_count": 0,
+          "language": "Python",
+          "updated_at": "2026-11-11T06:15:50Z",
+          "pushed_at": "2026-11-11T03:35:09Z",
+          "created_at": "2026-10-15T12:58:28Z",
+          "topics": [
+            "cli",
+            "cve",
+            "cybersecurity",
+            "devsecops",
+            "nextcloud",
+            "python",
+            "security",
+            "security-tools",
+            "vulnerability",
+            "vulnerability-management",
+            "vulnerability-scanner"
+          ],
+          "owner": {
+            "login": "Iceman2050",
+            "html_url": "https://github.com/Iceman2050"
+          },
+          "clone_url": "https://github.com/Iceman2050/cve-2026-110447-checker.git"
         },
         {
           "id": 1442740148,
@@ -29955,22 +29928,25 @@
           "name": "brscan",
           "full_name": "Tenrion618/brscan",
           "html_url": "https://github.com/Tenrion618/brscan",
-          "description": "CVE-2026-111497 (Node2Shell / HTTP2Shell) detector: one 23 MB brotli probe, browser page, CLI probe and fork-pool scanner. Authorized testing only.",
+          "description": "CVE-2026-111497 (Node2Shell/HTTP2Shell): 23 MB Brotli trigger, length-based verdicts, browser/device probe, country/world scanner with shards, and both OOB write/read variants. Device backup and trigger analysis included. Authorized testing only.",
           "stargazers_count": 1,
           "forks_count": 0,
           "language": "C",
-          "updated_at": "2026-11-28T20:01:13Z",
-          "pushed_at": "2026-11-28T20:01:58Z",
+          "updated_at": "2026-11-29T02:45:16Z",
+          "pushed_at": "2026-11-29T01:18:23Z",
           "created_at": "2026-11-28T02:34:04Z",
           "topics": [
             "brotli",
             "c",
             "cve-2026-111497",
             "detection",
+            "device-testing",
             "epoll",
             "http2shell",
             "ios",
+            "ipdeny",
             "node2shell",
+            "out-of-bounds-read",
             "security-tools",
             "sendfile",
             "vulnerability-scanner"
@@ -30063,6 +30039,33 @@
             "html_url": "https://github.com/depuschm"
           },
           "clone_url": "https://github.com/depuschm/brotli-k8s-scan.git"
+        },
+        {
+          "id": 1446036074,
+          "name": "broccoli2shell-gis",
+          "full_name": "MelissaSkywalkz/broccoli2shell-gis",
+          "html_url": "https://github.com/MelissaSkywalkz/broccoli2shell-gis",
+          "description": "GIS security guidance for CVE-2026-111497 (Broccoli2Shell): QGIS, FME, ArcGIS, Origo, Hajk, GeoServer, dependencies and remediation.",
+          "stargazers_count": 0,
+          "forks_count": 1,
+          "language": "",
+          "updated_at": "2026-11-11T14:18:28Z",
+          "pushed_at": "2026-11-28T09:09:40Z",
+          "created_at": "2026-11-04T18:19:50Z",
+          "topics": [
+            "broccoli2shell",
+            "brotli",
+            "cve-2026-111497",
+            "geospatial",
+            "gis",
+            "qgis",
+            "software-supply-chain"
+          ],
+          "owner": {
+            "login": "MelissaSkywalkz",
+            "html_url": "https://github.com/MelissaSkywalkz"
+          },
+          "clone_url": "https://github.com/MelissaSkywalkz/broccoli2shell-gis.git"
         },
         {
           "id": 1436889350,
@@ -30168,23 +30171,23 @@
           "clone_url": "https://github.com/avatarnewyork/brotli-check.git"
         },
         {
-          "id": 1473995681,
-          "name": "fix-cve-2026-111497",
-          "full_name": "jianghang8421/fix-cve-2026-111497",
-          "html_url": "https://github.com/jianghang8421/fix-cve-2026-111497",
+          "id": 1436707333,
+          "name": "CVE-2026-111497",
+          "full_name": "suominen/CVE-2026-111497",
+          "html_url": "https://github.com/suominen/CVE-2026-111497",
           "description": "",
           "stargazers_count": 0,
           "forks_count": 0,
-          "language": "",
-          "updated_at": "2026-11-27T05:00:02Z",
-          "pushed_at": "2026-11-27T06:37:40Z",
-          "created_at": "2026-11-27T05:00:01Z",
+          "language": "Python",
+          "updated_at": "2026-11-12T08:44:52Z",
+          "pushed_at": "2026-11-28T17:28:27Z",
+          "created_at": "2026-10-28T06:45:04Z",
           "topics": [],
           "owner": {
-            "login": "jianghang8421",
-            "html_url": "https://github.com/jianghang8421"
+            "login": "suominen",
+            "html_url": "https://github.com/suominen"
           },
-          "clone_url": "https://github.com/jianghang8421/fix-cve-2026-111497.git"
+          "clone_url": "https://github.com/suominen/CVE-2026-111497.git"
         },
         {
           "id": 1435345357,
@@ -30329,23 +30332,23 @@
           "clone_url": "https://github.com/ks-labs/brotli-patch.git"
         },
         {
-          "id": 1437707765,
-          "name": "node2shell-audit",
-          "full_name": "Quaerendir/node2shell-audit",
-          "html_url": "https://github.com/Quaerendir/node2shell-audit",
-          "description": "Read-only audit for Node2Shell (CVE-2026-111497): Node.js/Bun Brotli decoder out-of-bounds write",
+          "id": 1432240549,
+          "name": "brotli-firing-range",
+          "full_name": "bastet-ai/brotli-firing-range",
+          "html_url": "https://github.com/bastet-ai/brotli-firing-range",
+          "description": "CVE-2026-111497 brotli decoder firing range (RoE: loopback lab targets only)",
           "stargazers_count": 0,
           "forks_count": 0,
-          "language": "Shell",
-          "updated_at": "2026-10-28T22:45:06Z",
-          "pushed_at": "2026-11-16T11:02:41Z",
-          "created_at": "2026-10-28T22:44:56Z",
+          "language": "Python",
+          "updated_at": "2026-10-26T19:05:33Z",
+          "pushed_at": "2026-11-17T16:23:00Z",
+          "created_at": "2026-10-24T14:01:17Z",
           "topics": [],
           "owner": {
-            "login": "Quaerendir",
-            "html_url": "https://github.com/Quaerendir"
+            "login": "bastet-ai",
+            "html_url": "https://github.com/bastet-ai"
           },
-          "clone_url": "https://github.com/Quaerendir/node2shell-audit.git"
+          "clone_url": "https://github.com/bastet-ai/brotli-firing-range.git"
         },
         {
           "id": 1433453830,
@@ -30365,6 +30368,25 @@
             "html_url": "https://github.com/tikarammardi"
           },
           "clone_url": "https://github.com/tikarammardi/CVE-2026-111497.git"
+        },
+        {
+          "id": 1473995681,
+          "name": "fix-cve-2026-111497",
+          "full_name": "jianghang8421/fix-cve-2026-111497",
+          "html_url": "https://github.com/jianghang8421/fix-cve-2026-111497",
+          "description": "",
+          "stargazers_count": 0,
+          "forks_count": 0,
+          "language": "",
+          "updated_at": "2026-11-27T05:00:02Z",
+          "pushed_at": "2026-11-27T06:37:40Z",
+          "created_at": "2026-11-27T05:00:01Z",
+          "topics": [],
+          "owner": {
+            "login": "jianghang8421",
+            "html_url": "https://github.com/jianghang8421"
+          },
+          "clone_url": "https://github.com/jianghang8421/fix-cve-2026-111497.git"
         },
         {
           "id": 1440698123,
@@ -30418,25 +30440,6 @@
           "clone_url": "https://github.com/adachis/pillow-patched-brotli.git"
         },
         {
-          "id": 1435043505,
-          "name": "CVE-2026-111497",
-          "full_name": "axisops/CVE-2026-111497",
-          "html_url": "https://github.com/axisops/CVE-2026-111497",
-          "description": "Brotli decoder CVE-2026-111497 Mitigation work (Ansible Role)",
-          "stargazers_count": 0,
-          "forks_count": 0,
-          "language": "Python",
-          "updated_at": "2026-10-30T18:28:00Z",
-          "pushed_at": "2026-10-30T18:27:04Z",
-          "created_at": "2026-10-26T23:42:30Z",
-          "topics": [],
-          "owner": {
-            "login": "axisops",
-            "html_url": "https://github.com/axisops"
-          },
-          "clone_url": "https://github.com/axisops/CVE-2026-111497.git"
-        },
-        {
           "id": 1430428544,
           "name": "vulcheck",
           "full_name": "datmt/vulcheck",
@@ -30488,6 +30491,25 @@
           "clone_url": "https://github.com/Blackman99/lotstamp.git"
         },
         {
+          "id": 1435043505,
+          "name": "CVE-2026-111497",
+          "full_name": "axisops/CVE-2026-111497",
+          "html_url": "https://github.com/axisops/CVE-2026-111497",
+          "description": "Brotli decoder CVE-2026-111497 Mitigation work (Ansible Role)",
+          "stargazers_count": 0,
+          "forks_count": 0,
+          "language": "Python",
+          "updated_at": "2026-10-30T18:28:00Z",
+          "pushed_at": "2026-10-30T18:27:04Z",
+          "created_at": "2026-10-26T23:42:30Z",
+          "topics": [],
+          "owner": {
+            "login": "axisops",
+            "html_url": "https://github.com/axisops"
+          },
+          "clone_url": "https://github.com/axisops/CVE-2026-111497.git"
+        },
+        {
           "id": 1439793472,
           "name": "CVE-2026-111497-working",
           "full_name": "Nucklear/CVE-2026-111497-working",
@@ -30505,6 +30527,44 @@
             "html_url": "https://github.com/Nucklear"
           },
           "clone_url": "https://github.com/Nucklear/CVE-2026-111497-working.git"
+        },
+        {
+          "id": 1437707765,
+          "name": "node2shell-audit",
+          "full_name": "Quaerendir/node2shell-audit",
+          "html_url": "https://github.com/Quaerendir/node2shell-audit",
+          "description": "Read-only audit for Node2Shell (CVE-2026-111497): Node.js/Bun Brotli decoder out-of-bounds write",
+          "stargazers_count": 0,
+          "forks_count": 0,
+          "language": "Shell",
+          "updated_at": "2026-10-28T22:45:06Z",
+          "pushed_at": "2026-11-16T11:02:41Z",
+          "created_at": "2026-10-28T22:44:56Z",
+          "topics": [],
+          "owner": {
+            "login": "Quaerendir",
+            "html_url": "https://github.com/Quaerendir"
+          },
+          "clone_url": "https://github.com/Quaerendir/node2shell-audit.git"
+        },
+        {
+          "id": 1433043830,
+          "name": "cve-2026-111497-http2shell-guide",
+          "full_name": "lushinshang/cve-2026-111497-http2shell-guide",
+          "html_url": "https://github.com/lushinshang/cve-2026-111497-http2shell-guide",
+          "description": "",
+          "stargazers_count": 0,
+          "forks_count": 0,
+          "language": "HTML",
+          "updated_at": "2026-10-25T11:35:19Z",
+          "pushed_at": "2026-10-25T11:35:16Z",
+          "created_at": "2026-10-25T09:49:21Z",
+          "topics": [],
+          "owner": {
+            "login": "lushinshang",
+            "html_url": "https://github.com/lushinshang"
+          },
+          "clone_url": "https://github.com/lushinshang/cve-2026-111497-http2shell-guide.git"
         },
         {
           "id": 1433637828,
@@ -30545,23 +30605,23 @@
           "clone_url": "https://github.com/apaonum/brotli-cve-check.git"
         },
         {
-          "id": 1433043830,
-          "name": "cve-2026-111497-http2shell-guide",
-          "full_name": "lushinshang/cve-2026-111497-http2shell-guide",
-          "html_url": "https://github.com/lushinshang/cve-2026-111497-http2shell-guide",
-          "description": "",
+          "id": 1439420116,
+          "name": "node2shell-two-stage",
+          "full_name": "miracle438/node2shell-two-stage",
+          "html_url": "https://github.com/miracle438/node2shell-two-stage",
+          "description": "CVE-2026-111497 two-stage Brotli harness: local trigger/error-semantics verification, no exploitation",
           "stargazers_count": 0,
           "forks_count": 0,
-          "language": "HTML",
-          "updated_at": "2026-10-25T11:35:19Z",
-          "pushed_at": "2026-10-25T11:35:16Z",
-          "created_at": "2026-10-25T09:49:21Z",
+          "language": "Python",
+          "updated_at": "2026-10-30T07:38:36Z",
+          "pushed_at": "2026-10-30T07:38:32Z",
+          "created_at": "2026-10-30T07:37:13Z",
           "topics": [],
           "owner": {
-            "login": "lushinshang",
-            "html_url": "https://github.com/lushinshang"
+            "login": "miracle438",
+            "html_url": "https://github.com/miracle438"
           },
-          "clone_url": "https://github.com/lushinshang/cve-2026-111497-http2shell-guide.git"
+          "clone_url": "https://github.com/miracle438/node2shell-two-stage.git"
         },
         {
           "id": 1472919578,
@@ -30589,70 +30649,6 @@
             "html_url": "https://github.com/OrnisLab"
           },
           "clone_url": "https://github.com/OrnisLab/2shell-advisories.git"
-        },
-        {
-          "id": 1439420116,
-          "name": "node2shell-two-stage",
-          "full_name": "miracle438/node2shell-two-stage",
-          "html_url": "https://github.com/miracle438/node2shell-two-stage",
-          "description": "CVE-2026-111497 two-stage Brotli harness: local trigger/error-semantics verification, no exploitation",
-          "stargazers_count": 0,
-          "forks_count": 0,
-          "language": "Python",
-          "updated_at": "2026-10-30T07:38:36Z",
-          "pushed_at": "2026-10-30T07:38:32Z",
-          "created_at": "2026-10-30T07:37:13Z",
-          "topics": [],
-          "owner": {
-            "login": "miracle438",
-            "html_url": "https://github.com/miracle438"
-          },
-          "clone_url": "https://github.com/miracle438/node2shell-two-stage.git"
-        },
-        {
-          "id": 1434399458,
-          "name": "CVE-2026-111497-DotNetBrotliScan",
-          "full_name": "AdapptOnAzure/CVE-2026-111497-DotNetBrotliScan",
-          "html_url": "https://github.com/AdapptOnAzure/CVE-2026-111497-DotNetBrotliScan",
-          "description": "Cross-platform scanner that finds .NET apps, runtimes and Azure App Service / Functions deployments exposed to CVE-2026-111497 (brotli decoder)",
-          "stargazers_count": 0,
-          "forks_count": 0,
-          "language": "C#",
-          "updated_at": "2026-10-26T14:09:36Z",
-          "pushed_at": "2026-11-26T14:02:22Z",
-          "created_at": "2026-10-26T13:10:47Z",
-          "topics": [
-            "azure",
-            "brotli",
-            "cve",
-            "dotnet",
-            "security",
-            "vulnerability-scanner"
-          ],
-          "owner": {
-            "login": "AdapptOnAzure",
-            "html_url": "https://github.com/AdapptOnAzure"
-          },
-          "clone_url": "https://github.com/AdapptOnAzure/CVE-2026-111497-DotNetBrotliScan.git"
-        },
-        {
-          "id": 1439117027,
-          "name": "vulnpocalypse-2026-10-response",
-          "full_name": "upeul/vulnpocalypse-2026-10-response",
-          "html_url": "https://github.com/upeul/vulnpocalypse-2026-10-response",
-          "description": "Diagnosis and remediation prompt for PHP2Shell (CVE-2026-109618/109619), the Node.js Oct 2026 security release and Brotli CVE-2026-111497. EN + PT-BR. Facts as of 29 Oct 2026.",
-          "stargazers_count": 0,
-          "forks_count": 0,
-          "language": "",
-          "updated_at": "2026-10-30T00:49:32Z",
-          "pushed_at": "2026-10-30T00:49:28Z",
-          "created_at": "2026-10-30T00:49:22Z",
-          "topics": [],
-          "owner": {
-            "login": "upeul",
-            "html_url": "https://github.com/upeul"
-          },
-          "clone_url": "https://github.com/upeul/vulnpocalypse-2026-10-response.git"
         },
         {
           "id": 1432632403,
@@ -30693,31 +30689,23 @@
           "clone_url": "https://github.com/s1ko/poc-cve-2026-111497.git"
         },
         {
-          "id": 1438440168,
-          "name": "node2shell",
-          "full_name": "RedSideSecurity/node2shell",
-          "html_url": "https://github.com/RedSideSecurity/node2shell",
-          "description": "Node2Shell (CVE-2026-111497) detection-only scanner + lab — RedSide Security",
+          "id": 1439117027,
+          "name": "vulnpocalypse-2026-10-response",
+          "full_name": "upeul/vulnpocalypse-2026-10-response",
+          "html_url": "https://github.com/upeul/vulnpocalypse-2026-10-response",
+          "description": "Diagnosis and remediation prompt for PHP2Shell (CVE-2026-109618/109619), the Node.js Oct 2026 security release and Brotli CVE-2026-111497. EN + PT-BR. Facts as of 29 Oct 2026.",
           "stargazers_count": 0,
           "forks_count": 0,
-          "language": "Python",
-          "updated_at": "2026-10-29T13:30:30Z",
-          "pushed_at": "2026-10-29T13:30:26Z",
-          "created_at": "2026-10-29T13:12:28Z",
-          "topics": [
-            "brotli",
-            "cve-2026-111497",
-            "node2shell",
-            "nodejs",
-            "redside-security",
-            "security-tools",
-            "vulnerability-scanner"
-          ],
+          "language": "",
+          "updated_at": "2026-10-30T00:49:32Z",
+          "pushed_at": "2026-10-30T00:49:28Z",
+          "created_at": "2026-10-30T00:49:22Z",
+          "topics": [],
           "owner": {
-            "login": "RedSideSecurity",
-            "html_url": "https://github.com/RedSideSecurity"
+            "login": "upeul",
+            "html_url": "https://github.com/upeul"
           },
-          "clone_url": "https://github.com/RedSideSecurity/node2shell.git"
+          "clone_url": "https://github.com/upeul/vulnpocalypse-2026-10-response.git"
         },
         {
           "id": 1432017201,
@@ -30781,23 +30769,31 @@
           "clone_url": "https://github.com/malikad778/php2shell-guard.git"
         },
         {
-          "id": 1433586300,
-          "name": "Bigfix-NodeJS-Vulnerability-Scanner-Content-CVE-2026-111497",
-          "full_name": "jeffschafer/Bigfix-NodeJS-Vulnerability-Scanner-Content-CVE-2026-111497",
-          "html_url": "https://github.com/jeffschafer/Bigfix-NodeJS-Vulnerability-Scanner-Content-CVE-2026-111497",
-          "description": "BigFix YARA-X discovery Fixlets and shared Analysis for Node.js Brotli CVE-2026-111497 on Windows, Linux and macOS.",
+          "id": 1438440168,
+          "name": "node2shell",
+          "full_name": "RedSideSecurity/node2shell",
+          "html_url": "https://github.com/RedSideSecurity/node2shell",
+          "description": "Node2Shell (CVE-2026-111497) detection-only scanner + lab — RedSide Security",
           "stargazers_count": 0,
           "forks_count": 0,
-          "language": "",
-          "updated_at": "2026-10-28T18:14:23Z",
-          "pushed_at": "2026-11-24T21:21:57Z",
-          "created_at": "2026-10-25T20:09:18Z",
-          "topics": [],
+          "language": "Python",
+          "updated_at": "2026-10-29T13:30:30Z",
+          "pushed_at": "2026-10-29T13:30:26Z",
+          "created_at": "2026-10-29T13:12:28Z",
+          "topics": [
+            "brotli",
+            "cve-2026-111497",
+            "node2shell",
+            "nodejs",
+            "redside-security",
+            "security-tools",
+            "vulnerability-scanner"
+          ],
           "owner": {
-            "login": "jeffschafer",
-            "html_url": "https://github.com/jeffschafer"
+            "login": "RedSideSecurity",
+            "html_url": "https://github.com/RedSideSecurity"
           },
-          "clone_url": "https://github.com/jeffschafer/Bigfix-NodeJS-Vulnerability-Scanner-Content-CVE-2026-111497.git"
+          "clone_url": "https://github.com/RedSideSecurity/node2shell.git"
         },
         {
           "id": 1431768975,
@@ -30838,6 +30834,32 @@
           "clone_url": "https://github.com/fuzheado/n2s-buildpack-probe.git"
         },
         {
+          "id": 1434399458,
+          "name": "CVE-2026-111497-DotNetBrotliScan",
+          "full_name": "AdapptOnAzure/CVE-2026-111497-DotNetBrotliScan",
+          "html_url": "https://github.com/AdapptOnAzure/CVE-2026-111497-DotNetBrotliScan",
+          "description": "Cross-platform scanner that finds .NET apps, runtimes and Azure App Service / Functions deployments exposed to CVE-2026-111497 (brotli decoder)",
+          "stargazers_count": 0,
+          "forks_count": 0,
+          "language": "C#",
+          "updated_at": "2026-10-26T14:09:36Z",
+          "pushed_at": "2026-11-26T14:02:22Z",
+          "created_at": "2026-10-26T13:10:47Z",
+          "topics": [
+            "azure",
+            "brotli",
+            "cve",
+            "dotnet",
+            "security",
+            "vulnerability-scanner"
+          ],
+          "owner": {
+            "login": "AdapptOnAzure",
+            "html_url": "https://github.com/AdapptOnAzure"
+          },
+          "clone_url": "https://github.com/AdapptOnAzure/CVE-2026-111497-DotNetBrotliScan.git"
+        },
+        {
           "id": 1438224977,
           "name": "woff2shell",
           "full_name": "timosar/woff2shell",
@@ -30855,34 +30877,6 @@
             "html_url": "https://github.com/timosar"
           },
           "clone_url": "https://github.com/timosar/woff2shell.git"
-        },
-        {
-          "id": 1437940322,
-          "name": "node2shell-inventory-scanner",
-          "full_name": "foxcornlab/node2shell-inventory-scanner",
-          "html_url": "https://github.com/foxcornlab/node2shell-inventory-scanner",
-          "description": "Local inventory triage for Node2Shell (CVE-2026-111497): grade every Node, Bun and Brotli copy on disk. Detection-only, no network probes, no payloads.",
-          "stargazers_count": 0,
-          "forks_count": 0,
-          "language": "Python",
-          "updated_at": "2026-10-29T04:22:33Z",
-          "pushed_at": "2026-10-29T04:22:31Z",
-          "created_at": "2026-10-29T04:22:20Z",
-          "topics": [
-            "brotli",
-            "cve-2026-111497",
-            "detection",
-            "node2shell",
-            "nodejs",
-            "security",
-            "triage",
-            "vulnerability-scanner"
-          ],
-          "owner": {
-            "login": "foxcornlab",
-            "html_url": "https://github.com/foxcornlab"
-          },
-          "clone_url": "https://github.com/foxcornlab/node2shell-inventory-scanner.git"
         },
         {
           "id": 1430863711,
@@ -30951,50 +30945,51 @@
           "clone_url": "https://github.com/duytien241/nodejs-CVE-2026-111497.git"
         },
         {
-          "id": 1446036074,
-          "name": "broccoli2shell-gis",
-          "full_name": "MelissaSkywalkz/broccoli2shell-gis",
-          "html_url": "https://github.com/MelissaSkywalkz/broccoli2shell-gis",
-          "description": "GIS security guidance for CVE-2026-111497 (Broccoli2Shell): QGIS, FME, ArcGIS, Origo, Hajk, GeoServer, dependencies and remediation.",
-          "stargazers_count": 0,
-          "forks_count": 1,
-          "language": "",
-          "updated_at": "2026-11-11T14:18:28Z",
-          "pushed_at": "2026-11-28T09:09:40Z",
-          "created_at": "2026-11-04T18:19:50Z",
-          "topics": [
-            "broccoli2shell",
-            "brotli",
-            "cve-2026-111497",
-            "geospatial",
-            "gis",
-            "qgis",
-            "software-supply-chain"
-          ],
-          "owner": {
-            "login": "MelissaSkywalkz",
-            "html_url": "https://github.com/MelissaSkywalkz"
-          },
-          "clone_url": "https://github.com/MelissaSkywalkz/broccoli2shell-gis.git"
-        },
-        {
-          "id": 1436707333,
-          "name": "CVE-2026-111497",
-          "full_name": "suominen/CVE-2026-111497",
-          "html_url": "https://github.com/suominen/CVE-2026-111497",
-          "description": "",
+          "id": 1437940322,
+          "name": "node2shell-inventory-scanner",
+          "full_name": "foxcornlab/node2shell-inventory-scanner",
+          "html_url": "https://github.com/foxcornlab/node2shell-inventory-scanner",
+          "description": "Local inventory triage for Node2Shell (CVE-2026-111497): grade every Node, Bun and Brotli copy on disk. Detection-only, no network probes, no payloads.",
           "stargazers_count": 0,
           "forks_count": 0,
           "language": "Python",
-          "updated_at": "2026-11-12T08:44:52Z",
-          "pushed_at": "2026-11-28T17:28:27Z",
-          "created_at": "2026-10-28T06:45:04Z",
+          "updated_at": "2026-10-29T04:22:33Z",
+          "pushed_at": "2026-10-29T04:22:31Z",
+          "created_at": "2026-10-29T04:22:20Z",
+          "topics": [
+            "brotli",
+            "cve-2026-111497",
+            "detection",
+            "node2shell",
+            "nodejs",
+            "security",
+            "triage",
+            "vulnerability-scanner"
+          ],
+          "owner": {
+            "login": "foxcornlab",
+            "html_url": "https://github.com/foxcornlab"
+          },
+          "clone_url": "https://github.com/foxcornlab/node2shell-inventory-scanner.git"
+        },
+        {
+          "id": 1433586300,
+          "name": "Bigfix-NodeJS-Vulnerability-Scanner-Content-CVE-2026-111497",
+          "full_name": "jeffschafer/Bigfix-NodeJS-Vulnerability-Scanner-Content-CVE-2026-111497",
+          "html_url": "https://github.com/jeffschafer/Bigfix-NodeJS-Vulnerability-Scanner-Content-CVE-2026-111497",
+          "description": "BigFix YARA-X discovery Fixlets and shared Analysis for Node.js Brotli CVE-2026-111497 on Windows, Linux and macOS.",
+          "stargazers_count": 0,
+          "forks_count": 0,
+          "language": "",
+          "updated_at": "2026-10-28T18:14:23Z",
+          "pushed_at": "2026-11-24T21:21:57Z",
+          "created_at": "2026-10-25T20:09:18Z",
           "topics": [],
           "owner": {
-            "login": "suominen",
-            "html_url": "https://github.com/suominen"
+            "login": "jeffschafer",
+            "html_url": "https://github.com/jeffschafer"
           },
-          "clone_url": "https://github.com/suominen/CVE-2026-111497.git"
+          "clone_url": "https://github.com/jeffschafer/Bigfix-NodeJS-Vulnerability-Scanner-Content-CVE-2026-111497.git"
         },
         {
           "id": 1429827130,
@@ -33546,7 +33541,7 @@
           "forks_count": 0,
           "language": "HTML",
           "updated_at": "2026-11-18T01:33:08Z",
-          "pushed_at": "2026-11-28T18:32:02Z",
+          "pushed_at": "2026-11-29T00:28:30Z",
           "created_at": "2026-11-18T01:22:03Z",
           "topics": [],
           "owner": {
@@ -37612,10 +37607,10 @@
           "full_name": "Crypto-Cat/geoserver-unauth-rce-poc",
           "html_url": "https://github.com/Crypto-Cat/geoserver-unauth-rce-poc",
           "description": "Proof of concept for a pre-auth GeoServer RCE chain (CVE-2026-129244, CVE-2026-129243, CVE-2026-120705, CVE-2026-129245, CVE-2026-129242) via WFS stored queries, a forged remember-me cookie and HSQLDB deserialization. Fixed in 3.0.2, 2.28.6 and 2.27.7.",
-          "stargazers_count": 38,
+          "stargazers_count": 39,
           "forks_count": 12,
           "language": "Python",
-          "updated_at": "2026-11-28T01:09:22Z",
+          "updated_at": "2026-11-29T01:15:13Z",
           "pushed_at": "2026-11-23T23:14:35Z",
           "created_at": "2026-11-23T22:43:24Z",
           "topics": [
@@ -39779,35 +39774,6 @@
             "html_url": "https://github.com/CaptainAI-Labs"
           },
           "clone_url": "https://github.com/CaptainAI-Labs/CVE-2026-123007.git"
-        },
-        {
-          "id": 1464392213,
-          "name": "nginx2root-check",
-          "full_name": "SamJUK/nginx2root-check",
-          "html_url": "https://github.com/SamJUK/nginx2root-check",
-          "description": "Safe local patch checker for nginx2root (CVE-2026-123007), using bounded HTTP/2 accounting plus package and process verification.",
-          "stargazers_count": 0,
-          "forks_count": 0,
-          "language": "Python",
-          "updated_at": "2026-11-19T16:59:35Z",
-          "pushed_at": "2026-11-19T16:37:55Z",
-          "created_at": "2026-11-19T16:27:13Z",
-          "topics": [
-            "cve-2026-123007",
-            "http2",
-            "incident-response",
-            "nginx",
-            "nginx2root",
-            "patch-verification",
-            "python",
-            "security",
-            "vulnerability-assessment"
-          ],
-          "owner": {
-            "login": "SamJUK",
-            "html_url": "https://github.com/SamJUK"
-          },
-          "clone_url": "https://github.com/SamJUK/nginx2root-check.git"
         }
       ]
     },
@@ -41677,10 +41643,10 @@
           "full_name": "DeathShotXD/Upload2Shell",
           "html_url": "https://github.com/DeathShotXD/Upload2Shell",
           "description": "Turn an anonymous IPP print job into command execution. A hands-on reproduction of CVE-2026-125396 through CUPS and Ghostscript.",
-          "stargazers_count": 13,
+          "stargazers_count": 14,
           "forks_count": 2,
           "language": "Python",
-          "updated_at": "2026-11-28T17:08:01Z",
+          "updated_at": "2026-11-28T21:51:30Z",
           "pushed_at": "2026-11-25T17:44:11Z",
           "created_at": "2026-11-24T20:09:35Z",
           "topics": [
@@ -44792,10 +44758,10 @@
           "full_name": "Crypto-Cat/geoserver-unauth-rce-poc",
           "html_url": "https://github.com/Crypto-Cat/geoserver-unauth-rce-poc",
           "description": "Proof of concept for a pre-auth GeoServer RCE chain (CVE-2026-129244, CVE-2026-129243, CVE-2026-120705, CVE-2026-129245, CVE-2026-129242) via WFS stored queries, a forged remember-me cookie and HSQLDB deserialization. Fixed in 3.0.2, 2.28.6 and 2.27.7.",
-          "stargazers_count": 38,
+          "stargazers_count": 39,
           "forks_count": 12,
           "language": "Python",
-          "updated_at": "2026-11-28T01:09:22Z",
+          "updated_at": "2026-11-29T01:15:13Z",
           "pushed_at": "2026-11-23T23:14:35Z",
           "created_at": "2026-11-23T22:43:24Z",
           "topics": [
@@ -44856,10 +44822,10 @@
           "full_name": "Crypto-Cat/geoserver-unauth-rce-poc",
           "html_url": "https://github.com/Crypto-Cat/geoserver-unauth-rce-poc",
           "description": "Proof of concept for a pre-auth GeoServer RCE chain (CVE-2026-129244, CVE-2026-129243, CVE-2026-120705, CVE-2026-129245, CVE-2026-129242) via WFS stored queries, a forged remember-me cookie and HSQLDB deserialization. Fixed in 3.0.2, 2.28.6 and 2.27.7.",
-          "stargazers_count": 38,
+          "stargazers_count": 39,
           "forks_count": 12,
           "language": "Python",
-          "updated_at": "2026-11-28T01:09:22Z",
+          "updated_at": "2026-11-29T01:15:13Z",
           "pushed_at": "2026-11-23T23:14:35Z",
           "created_at": "2026-11-23T22:43:24Z",
           "topics": [
@@ -44920,10 +44886,10 @@
           "full_name": "Crypto-Cat/geoserver-unauth-rce-poc",
           "html_url": "https://github.com/Crypto-Cat/geoserver-unauth-rce-poc",
           "description": "Proof of concept for a pre-auth GeoServer RCE chain (CVE-2026-129244, CVE-2026-129243, CVE-2026-120705, CVE-2026-129245, CVE-2026-129242) via WFS stored queries, a forged remember-me cookie and HSQLDB deserialization. Fixed in 3.0.2, 2.28.6 and 2.27.7.",
-          "stargazers_count": 38,
+          "stargazers_count": 39,
           "forks_count": 12,
           "language": "Python",
-          "updated_at": "2026-11-28T01:09:22Z",
+          "updated_at": "2026-11-29T01:15:13Z",
           "pushed_at": "2026-11-23T23:14:35Z",
           "created_at": "2026-11-23T22:43:24Z",
           "topics": [
@@ -44984,10 +44950,10 @@
           "full_name": "Crypto-Cat/geoserver-unauth-rce-poc",
           "html_url": "https://github.com/Crypto-Cat/geoserver-unauth-rce-poc",
           "description": "Proof of concept for a pre-auth GeoServer RCE chain (CVE-2026-129244, CVE-2026-129243, CVE-2026-120705, CVE-2026-129245, CVE-2026-129242) via WFS stored queries, a forged remember-me cookie and HSQLDB deserialization. Fixed in 3.0.2, 2.28.6 and 2.27.7.",
-          "stargazers_count": 38,
+          "stargazers_count": 39,
           "forks_count": 12,
           "language": "Python",
-          "updated_at": "2026-11-28T01:09:22Z",
+          "updated_at": "2026-11-29T01:15:13Z",
           "pushed_at": "2026-11-23T23:14:35Z",
           "created_at": "2026-11-23T22:43:24Z",
           "topics": [
@@ -78111,10 +78077,10 @@
           "full_name": "ethiack/moltbot-1click-rce",
           "html_url": "https://github.com/ethiack/moltbot-1click-rce",
           "description": "Clawdbot/Moltbot/OpenClaw One-click RCE PoC 🦞 (CVE-2026-25253)",
-          "stargazers_count": 92,
+          "stargazers_count": 93,
           "forks_count": 15,
           "language": "Python",
-          "updated_at": "2026-11-28T14:04:30Z",
+          "updated_at": "2026-11-28T23:31:30Z",
           "pushed_at": "2026-01-27T01:32:52Z",
           "created_at": "2026-01-27T00:11:25Z",
           "topics": [],
@@ -87034,10 +87000,10 @@
           "full_name": "theori-io/copy-fail-CVE-2026-31431",
           "html_url": "https://github.com/theori-io/copy-fail-CVE-2026-31431",
           "description": "Copy Fail (CVE-2026-31431): 9-year-old Linux kernel LPE found by Theori's Xint Code",
-          "stargazers_count": 4091,
+          "stargazers_count": 4092,
           "forks_count": 899,
           "language": "Python",
-          "updated_at": "2026-11-28T14:31:58Z",
+          "updated_at": "2026-11-29T00:29:26Z",
           "pushed_at": "2026-04-29T21:21:46Z",
           "created_at": "2026-04-29T12:15:28Z",
           "topics": [
@@ -92971,7 +92937,7 @@
           "forks_count": 0,
           "language": "Shell",
           "updated_at": "2026-11-28T13:17:11Z",
-          "pushed_at": "2026-11-28T16:58:52Z",
+          "pushed_at": "2026-11-29T02:45:10Z",
           "created_at": "2026-11-28T13:15:33Z",
           "topics": [],
           "owner": {
@@ -98482,14 +98448,28 @@
           "name": "NEO-DEFENDER",
           "full_name": "dntaskmehow/NEO-DEFENDER",
           "html_url": "https://github.com/dntaskmehow/NEO-DEFENDER",
-          "description": "This framework has been **RE-WEAPONIZED** \u0026 exploits CVE-2026-33825, a local privilege escalation (LPE) vulnerability in Microsoft Defender caused by insufficient access control granularity. The exploit:",
+          "description": "NEO-DEFENDER is a weaponized local privilege escalation framework targeting Microsoft Defender through a re-weaponized version of CVE-2026-33825.",
           "stargazers_count": 0,
           "forks_count": 0,
           "language": "JavaScript",
-          "updated_at": "2026-10-21T00:07:19Z",
-          "pushed_at": "2026-11-28T03:38:44Z",
+          "updated_at": "2026-11-28T22:04:56Z",
+          "pushed_at": "2026-11-28T22:56:11Z",
           "created_at": "2026-10-20T23:50:08Z",
-          "topics": [],
+          "topics": [
+            "bug-bounty",
+            "bug-tracker",
+            "bugbounty-tool",
+            "bugs",
+            "ethical-ai",
+            "ethical-hacking",
+            "ethical-hacking-tools",
+            "ethicalhacking",
+            "hacking",
+            "hacking-tool",
+            "hacking-tools",
+            "microsoft",
+            "privelage-escalation"
+          ],
           "owner": {
             "login": "dntaskmehow",
             "html_url": "https://github.com/dntaskmehow"
@@ -107075,23 +107055,57 @@
           "clone_url": "https://github.com/Ghxstsec/CVE-2026-39987.git"
         },
         {
-          "id": 1209930346,
-          "name": "CVE-2026-39987_exploit",
-          "full_name": "mki9/CVE-2026-39987_exploit",
-          "html_url": "https://github.com/mki9/CVE-2026-39987_exploit",
-          "description": "",
+          "id": 1240292298,
+          "name": "CVE-2026-39987-marimo-rce",
+          "full_name": "0xdeadroot/CVE-2026-39987-marimo-rce",
+          "html_url": "https://github.com/0xdeadroot/CVE-2026-39987-marimo-rce",
+          "description": "CVE-2026-39987",
           "stargazers_count": 0,
           "forks_count": 0,
-          "language": "HTML",
-          "updated_at": "2026-09-11T15:55:17Z",
-          "pushed_at": "2026-04-14T01:23:04Z",
-          "created_at": "2026-04-13T23:34:47Z",
+          "language": "Python",
+          "updated_at": "2026-05-16T01:40:10Z",
+          "pushed_at": "2026-05-16T01:40:06Z",
+          "created_at": "2026-05-16T01:10:27Z",
           "topics": [],
           "owner": {
-            "login": "mki9",
-            "html_url": "https://github.com/mki9"
+            "login": "0xdeadroot",
+            "html_url": "https://github.com/0xdeadroot"
           },
-          "clone_url": "https://github.com/mki9/CVE-2026-39987_exploit.git"
+          "clone_url": "https://github.com/0xdeadroot/CVE-2026-39987-marimo-rce.git"
+        },
+        {
+          "id": 1427653165,
+          "name": "MARABUSE",
+          "full_name": "dntaskmehow/MARABUSE",
+          "html_url": "https://github.com/dntaskmehow/MARABUSE",
+          "description": "MARIMO RCE \u0026 NKABUSE EXPLOIT FRAMEWORK (CVE-2026-39987) - RE-WEAPONIZED - This framework exploits CVE-2026-39987, a critical Remote Code Execution (RCE) vulnerability in Marimo, a popular Python-based data visualization tool. Attackers actively exploit this flaw to deploy NKAbuse, a blockchain-based botnet malware.",
+          "stargazers_count": 0,
+          "forks_count": 0,
+          "language": "Python",
+          "updated_at": "2026-11-28T22:42:42Z",
+          "pushed_at": "2026-11-28T22:54:49Z",
+          "created_at": "2026-10-20T23:06:33Z",
+          "topics": [
+            "blockchain",
+            "bug",
+            "bug-bounty",
+            "bug-report",
+            "bug-reporting",
+            "bug-tracker",
+            "bugbounty",
+            "hacking",
+            "hacking-tool",
+            "hackingtool",
+            "malware",
+            "marimo",
+            "rce",
+            "rce-exploit"
+          ],
+          "owner": {
+            "login": "dntaskmehow",
+            "html_url": "https://github.com/dntaskmehow"
+          },
+          "clone_url": "https://github.com/dntaskmehow/MARABUSE.git"
         },
         {
           "id": 1341074100,
@@ -107113,25 +107127,23 @@
           "clone_url": "https://github.com/dodeepsink/CVE-2026-39987.py.git"
         },
         {
-          "id": 1209724587,
-          "name": "marimo_CVE-2026-39987_RCE_PoC",
-          "full_name": "fevar54/marimo_CVE-2026-39987_RCE_PoC",
-          "html_url": "https://github.com/fevar54/marimo_CVE-2026-39987_RCE_PoC",
-          "description": "PoC de CVE-2026-39987: RCE pre-autenticacion via WebSocket en Marimo menor a 0.23.0 (CVSS 9.3).",
+          "id": 1209930346,
+          "name": "CVE-2026-39987_exploit",
+          "full_name": "mki9/CVE-2026-39987_exploit",
+          "html_url": "https://github.com/mki9/CVE-2026-39987_exploit",
+          "description": "",
           "stargazers_count": 0,
-          "forks_count": 1,
-          "language": "Python",
-          "updated_at": "2026-08-25T16:45:27Z",
-          "pushed_at": "2026-04-13T18:14:16Z",
-          "created_at": "2026-04-13T18:06:46Z",
-          "topics": [
-            "cve-pocs"
-          ],
+          "forks_count": 0,
+          "language": "HTML",
+          "updated_at": "2026-09-11T15:55:17Z",
+          "pushed_at": "2026-04-14T01:23:04Z",
+          "created_at": "2026-04-13T23:34:47Z",
+          "topics": [],
           "owner": {
-            "login": "fevar54",
-            "html_url": "https://github.com/fevar54"
+            "login": "mki9",
+            "html_url": "https://github.com/mki9"
           },
-          "clone_url": "https://github.com/fevar54/marimo_CVE-2026-39987_RCE_PoC.git"
+          "clone_url": "https://github.com/mki9/CVE-2026-39987_exploit.git"
         },
         {
           "id": 1332366389,
@@ -107236,23 +107248,25 @@
           "clone_url": "https://github.com/jasonbernier/CVE-2026-39987.git"
         },
         {
-          "id": 1208872365,
-          "name": "CVE-2026-39987",
-          "full_name": "ashrafzaryouh/CVE-2026-39987",
-          "html_url": "https://github.com/ashrafzaryouh/CVE-2026-39987",
-          "description": "CVE-2026-39987",
+          "id": 1209724587,
+          "name": "marimo_CVE-2026-39987_RCE_PoC",
+          "full_name": "fevar54/marimo_CVE-2026-39987_RCE_PoC",
+          "html_url": "https://github.com/fevar54/marimo_CVE-2026-39987_RCE_PoC",
+          "description": "PoC de CVE-2026-39987: RCE pre-autenticacion via WebSocket en Marimo menor a 0.23.0 (CVSS 9.3).",
           "stargazers_count": 0,
           "forks_count": 1,
           "language": "Python",
-          "updated_at": "2026-04-13T07:46:30Z",
-          "pushed_at": "2026-04-13T07:46:26Z",
-          "created_at": "2026-04-12T21:12:35Z",
-          "topics": [],
+          "updated_at": "2026-08-25T16:45:27Z",
+          "pushed_at": "2026-04-13T18:14:16Z",
+          "created_at": "2026-04-13T18:06:46Z",
+          "topics": [
+            "cve-pocs"
+          ],
           "owner": {
-            "login": "ashrafzaryouh",
-            "html_url": "https://github.com/ashrafzaryouh"
+            "login": "fevar54",
+            "html_url": "https://github.com/fevar54"
           },
-          "clone_url": "https://github.com/ashrafzaryouh/CVE-2026-39987.git"
+          "clone_url": "https://github.com/fevar54/marimo_CVE-2026-39987_RCE_PoC.git"
         },
         {
           "id": 1320436385,
@@ -107293,23 +107307,23 @@
           "clone_url": "https://github.com/gbuyssens/CVE-2026-39987.git"
         },
         {
-          "id": 1221379929,
-          "name": "CVE-2026-39987-lab-or-marimo-cve-lab",
-          "full_name": "Dhiaelhak-Rached/CVE-2026-39987-lab-or-marimo-cve-lab",
-          "html_url": "https://github.com/Dhiaelhak-Rached/CVE-2026-39987-lab-or-marimo-cve-lab",
-          "description": "",
+          "id": 1208872365,
+          "name": "CVE-2026-39987",
+          "full_name": "ashrafzaryouh/CVE-2026-39987",
+          "html_url": "https://github.com/ashrafzaryouh/CVE-2026-39987",
+          "description": "CVE-2026-39987",
           "stargazers_count": 0,
-          "forks_count": 0,
+          "forks_count": 1,
           "language": "Python",
-          "updated_at": "2026-04-26T05:57:47Z",
-          "pushed_at": "2026-04-26T05:57:44Z",
-          "created_at": "2026-04-26T05:54:04Z",
+          "updated_at": "2026-04-13T07:46:30Z",
+          "pushed_at": "2026-04-13T07:46:26Z",
+          "created_at": "2026-04-12T21:12:35Z",
           "topics": [],
           "owner": {
-            "login": "Dhiaelhak-Rached",
-            "html_url": "https://github.com/Dhiaelhak-Rached"
+            "login": "ashrafzaryouh",
+            "html_url": "https://github.com/ashrafzaryouh"
           },
-          "clone_url": "https://github.com/Dhiaelhak-Rached/CVE-2026-39987-lab-or-marimo-cve-lab.git"
+          "clone_url": "https://github.com/ashrafzaryouh/CVE-2026-39987.git"
         },
         {
           "id": 1378322671,
@@ -107350,23 +107364,23 @@
           "clone_url": "https://github.com/julichaan/CVE-2026-39987_POC.git"
         },
         {
-          "id": 1254147873,
-          "name": "CVE-2026-39987",
-          "full_name": "HORKimhab/CVE-2026-39987",
-          "html_url": "https://github.com/HORKimhab/CVE-2026-39987",
-          "description": "CVE-2026-39987 - Draft",
+          "id": 1221379929,
+          "name": "CVE-2026-39987-lab-or-marimo-cve-lab",
+          "full_name": "Dhiaelhak-Rached/CVE-2026-39987-lab-or-marimo-cve-lab",
+          "html_url": "https://github.com/Dhiaelhak-Rached/CVE-2026-39987-lab-or-marimo-cve-lab",
+          "description": "",
           "stargazers_count": 0,
           "forks_count": 0,
-          "language": "",
-          "updated_at": "2026-05-30T07:41:01Z",
-          "pushed_at": "2026-05-30T07:40:57Z",
-          "created_at": "2026-05-30T07:40:54Z",
+          "language": "Python",
+          "updated_at": "2026-04-26T05:57:47Z",
+          "pushed_at": "2026-04-26T05:57:44Z",
+          "created_at": "2026-04-26T05:54:04Z",
           "topics": [],
           "owner": {
-            "login": "HORKimhab",
-            "html_url": "https://github.com/HORKimhab"
+            "login": "Dhiaelhak-Rached",
+            "html_url": "https://github.com/Dhiaelhak-Rached"
           },
-          "clone_url": "https://github.com/HORKimhab/CVE-2026-39987.git"
+          "clone_url": "https://github.com/Dhiaelhak-Rached/CVE-2026-39987-lab-or-marimo-cve-lab.git"
         },
         {
           "id": 1360626651,
@@ -107388,23 +107402,23 @@
           "clone_url": "https://github.com/stapat1245/CVE-2026-39987-PoC.git"
         },
         {
-          "id": 1240292298,
-          "name": "CVE-2026-39987-marimo-rce",
-          "full_name": "0xdeadroot/CVE-2026-39987-marimo-rce",
-          "html_url": "https://github.com/0xdeadroot/CVE-2026-39987-marimo-rce",
-          "description": "CVE-2026-39987",
+          "id": 1254147873,
+          "name": "CVE-2026-39987",
+          "full_name": "HORKimhab/CVE-2026-39987",
+          "html_url": "https://github.com/HORKimhab/CVE-2026-39987",
+          "description": "CVE-2026-39987 - Draft",
           "stargazers_count": 0,
           "forks_count": 0,
-          "language": "Python",
-          "updated_at": "2026-05-16T01:40:10Z",
-          "pushed_at": "2026-05-16T01:40:06Z",
-          "created_at": "2026-05-16T01:10:27Z",
+          "language": "",
+          "updated_at": "2026-05-30T07:41:01Z",
+          "pushed_at": "2026-05-30T07:40:57Z",
+          "created_at": "2026-05-30T07:40:54Z",
           "topics": [],
           "owner": {
-            "login": "0xdeadroot",
-            "html_url": "https://github.com/0xdeadroot"
+            "login": "HORKimhab",
+            "html_url": "https://github.com/HORKimhab"
           },
-          "clone_url": "https://github.com/0xdeadroot/CVE-2026-39987-marimo-rce.git"
+          "clone_url": "https://github.com/HORKimhab/CVE-2026-39987.git"
         },
         {
           "id": 1431870475,
@@ -115980,6 +115994,30 @@
       ]
     },
     {
+      "cve_id": "CVE-2026-43366",
+      "repositories": [
+        {
+          "id": 1476041271,
+          "name": "yoc-probe",
+          "full_name": "hiighbob/yoc-probe",
+          "html_url": "https://github.com/hiighbob/yoc-probe",
+          "description": "Sonde de diagnostic io_uring (race CVE-2026-43366) pour box TV onn/YOC - usage personnel",
+          "stargazers_count": 0,
+          "forks_count": 0,
+          "language": "C",
+          "updated_at": "2026-11-28T22:06:25Z",
+          "pushed_at": "2026-11-28T22:55:38Z",
+          "created_at": "2026-11-28T22:06:08Z",
+          "topics": [],
+          "owner": {
+            "login": "hiighbob",
+            "html_url": "https://github.com/hiighbob"
+          },
+          "clone_url": "https://github.com/hiighbob/yoc-probe.git"
+        }
+      ]
+    },
+    {
       "cve_id": "CVE-2026-4342",
       "repositories": [
         {
@@ -116329,7 +116367,7 @@
           "forks_count": 17,
           "language": "Kotlin",
           "updated_at": "2026-11-28T09:19:59Z",
-          "pushed_at": "2026-11-28T13:32:41Z",
+          "pushed_at": "2026-11-29T00:49:39Z",
           "created_at": "2026-08-16T14:37:06Z",
           "topics": [
             "android-root",
@@ -117907,25 +117945,6 @@
           "clone_url": "https://github.com/hui191/cve-2026-43499-aak-an00.git"
         },
         {
-          "id": 1351177808,
-          "name": "ghostlock-oppo-watch3pro",
-          "full_name": "ReBiliBin/ghostlock-oppo-watch3pro",
-          "html_url": "https://github.com/ReBiliBin/ghostlock-oppo-watch3pro",
-          "description": "CVE-2026-43499 on OPPO Watch 3 Pro",
-          "stargazers_count": 4,
-          "forks_count": 0,
-          "language": "Python",
-          "updated_at": "2026-11-20T14:46:12Z",
-          "pushed_at": "2026-08-30T07:43:03Z",
-          "created_at": "2026-08-30T07:01:35Z",
-          "topics": [],
-          "owner": {
-            "login": "ReBiliBin",
-            "html_url": "https://github.com/ReBiliBin"
-          },
-          "clone_url": "https://github.com/ReBiliBin/ghostlock-oppo-watch3pro.git"
-        },
-        {
           "id": 1399347228,
           "name": "IQOO-neo7-ghostlock-43499",
           "full_name": "YUE546/IQOO-neo7-ghostlock-43499",
@@ -117935,7 +117954,7 @@
           "forks_count": 3,
           "language": "C",
           "updated_at": "2026-11-28T06:15:31Z",
-          "pushed_at": "2026-11-23T06:48:24Z",
+          "pushed_at": "2026-11-29T02:32:50Z",
           "created_at": "2026-10-01T06:52:27Z",
           "topics": [],
           "owner": {
@@ -117943,25 +117962,6 @@
             "html_url": "https://github.com/YUE546"
           },
           "clone_url": "https://github.com/YUE546/IQOO-neo7-ghostlock-43499.git"
-        },
-        {
-          "id": 1370657898,
-          "name": "aquos-r6-ghostlock",
-          "full_name": "mouseos/aquos-r6-ghostlock",
-          "html_url": "https://github.com/mouseos/aquos-r6-ghostlock",
-          "description": "Temporary root exploit for Sharp AQUOS R6 A101SH S0029 using GhostLock CVE-2026-43499",
-          "stargazers_count": 4,
-          "forks_count": 4,
-          "language": "C",
-          "updated_at": "2026-10-24T06:15:24Z",
-          "pushed_at": "2026-09-15T04:56:35Z",
-          "created_at": "2026-09-14T23:25:34Z",
-          "topics": [],
-          "owner": {
-            "login": "mouseos",
-            "html_url": "https://github.com/mouseos"
-          },
-          "clone_url": "https://github.com/mouseos/aquos-r6-ghostlock.git"
         },
         {
           "id": 1333796163,
@@ -117983,23 +117983,61 @@
           "clone_url": "https://github.com/Bugel/cve-2026-43499-m3q-azf1.git"
         },
         {
-          "id": 1307625965,
-          "name": "CVE-2026-43499-Redmi-Turbo5",
-          "full_name": "Petalrain224/CVE-2026-43499-Redmi-Turbo5",
-          "html_url": "https://github.com/Petalrain224/CVE-2026-43499-Redmi-Turbo5",
-          "description": "Use CVE-2026-43499 on Redmi Turbo 5 to escalate privilege",
+          "id": 1351177808,
+          "name": "ghostlock-oppo-watch3pro",
+          "full_name": "ReBiliBin/ghostlock-oppo-watch3pro",
+          "html_url": "https://github.com/ReBiliBin/ghostlock-oppo-watch3pro",
+          "description": "CVE-2026-43499 on OPPO Watch 3 Pro",
           "stargazers_count": 4,
-          "forks_count": 1,
-          "language": "",
-          "updated_at": "2026-08-03T05:10:48Z",
-          "pushed_at": "2026-08-02T04:25:01Z",
-          "created_at": "2026-07-21T11:28:41Z",
+          "forks_count": 0,
+          "language": "Python",
+          "updated_at": "2026-11-20T14:46:12Z",
+          "pushed_at": "2026-08-30T07:43:03Z",
+          "created_at": "2026-08-30T07:01:35Z",
           "topics": [],
           "owner": {
-            "login": "Petalrain224",
-            "html_url": "https://github.com/Petalrain224"
+            "login": "ReBiliBin",
+            "html_url": "https://github.com/ReBiliBin"
           },
-          "clone_url": "https://github.com/Petalrain224/CVE-2026-43499-Redmi-Turbo5.git"
+          "clone_url": "https://github.com/ReBiliBin/ghostlock-oppo-watch3pro.git"
+        },
+        {
+          "id": 1370657898,
+          "name": "aquos-r6-ghostlock",
+          "full_name": "mouseos/aquos-r6-ghostlock",
+          "html_url": "https://github.com/mouseos/aquos-r6-ghostlock",
+          "description": "Temporary root exploit for Sharp AQUOS R6 A101SH S0029 using GhostLock CVE-2026-43499",
+          "stargazers_count": 4,
+          "forks_count": 4,
+          "language": "C",
+          "updated_at": "2026-10-24T06:15:24Z",
+          "pushed_at": "2026-09-15T04:56:35Z",
+          "created_at": "2026-09-14T23:25:34Z",
+          "topics": [],
+          "owner": {
+            "login": "mouseos",
+            "html_url": "https://github.com/mouseos"
+          },
+          "clone_url": "https://github.com/mouseos/aquos-r6-ghostlock.git"
+        },
+        {
+          "id": 1316806626,
+          "name": "CVE-2026-43499_OPPO-MT6835",
+          "full_name": "2932796375github/CVE-2026-43499_OPPO-MT6835",
+          "html_url": "https://github.com/2932796375github/CVE-2026-43499_OPPO-MT6835",
+          "description": "",
+          "stargazers_count": 4,
+          "forks_count": 2,
+          "language": "",
+          "updated_at": "2026-09-13T01:02:51Z",
+          "pushed_at": "2026-07-30T06:24:17Z",
+          "created_at": "2026-07-30T04:01:11Z",
+          "topics": [],
+          "owner": {
+            "login": "2932796375github",
+            "html_url": "https://github.com/2932796375github"
+          },
+          "clone_url": "https://github.com/2932796375github/CVE-2026-43499_OPPO-MT6835.git"
         },
         {
           "id": 1312654320,
@@ -118021,23 +118059,42 @@
           "clone_url": "https://github.com/soralis0912/CVE-2026-43499-warhol-root.git"
         },
         {
-          "id": 1316806626,
-          "name": "CVE-2026-43499_OPPO-MT6835",
-          "full_name": "2932796375github/CVE-2026-43499_OPPO-MT6835",
-          "html_url": "https://github.com/2932796375github/CVE-2026-43499_OPPO-MT6835",
-          "description": "",
+          "id": 1307625965,
+          "name": "CVE-2026-43499-Redmi-Turbo5",
+          "full_name": "Petalrain224/CVE-2026-43499-Redmi-Turbo5",
+          "html_url": "https://github.com/Petalrain224/CVE-2026-43499-Redmi-Turbo5",
+          "description": "Use CVE-2026-43499 on Redmi Turbo 5 to escalate privilege",
           "stargazers_count": 4,
-          "forks_count": 2,
+          "forks_count": 1,
           "language": "",
-          "updated_at": "2026-09-13T01:02:51Z",
-          "pushed_at": "2026-07-30T06:24:17Z",
-          "created_at": "2026-07-30T04:01:11Z",
+          "updated_at": "2026-08-03T05:10:48Z",
+          "pushed_at": "2026-08-02T04:25:01Z",
+          "created_at": "2026-07-21T11:28:41Z",
           "topics": [],
           "owner": {
-            "login": "2932796375github",
-            "html_url": "https://github.com/2932796375github"
+            "login": "Petalrain224",
+            "html_url": "https://github.com/Petalrain224"
           },
-          "clone_url": "https://github.com/2932796375github/CVE-2026-43499_OPPO-MT6835.git"
+          "clone_url": "https://github.com/Petalrain224/CVE-2026-43499-Redmi-Turbo5.git"
+        },
+        {
+          "id": 1298224106,
+          "name": "openvz-cve-patch-2026",
+          "full_name": "dmcdtc/openvz-cve-patch-2026",
+          "html_url": "https://github.com/dmcdtc/openvz-cve-patch-2026",
+          "description": "GhostLock - CVE-2026-43499 backport patch for openVZ 7",
+          "stargazers_count": 3,
+          "forks_count": 0,
+          "language": "C",
+          "updated_at": "2026-07-24T23:00:11Z",
+          "pushed_at": "2026-07-24T23:00:04Z",
+          "created_at": "2026-07-12T11:30:38Z",
+          "topics": [],
+          "owner": {
+            "login": "dmcdtc",
+            "html_url": "https://github.com/dmcdtc"
+          },
+          "clone_url": "https://github.com/dmcdtc/openvz-cve-patch-2026.git"
         },
         {
           "id": 1319717984,
@@ -118150,42 +118207,47 @@
           "clone_url": "https://github.com/CKwasd/zenfone9-ghostlock.git"
         },
         {
-          "id": 1298224106,
-          "name": "openvz-cve-patch-2026",
-          "full_name": "dmcdtc/openvz-cve-patch-2026",
-          "html_url": "https://github.com/dmcdtc/openvz-cve-patch-2026",
-          "description": "GhostLock - CVE-2026-43499 backport patch for openVZ 7",
-          "stargazers_count": 3,
-          "forks_count": 0,
-          "language": "C",
-          "updated_at": "2026-07-24T23:00:11Z",
-          "pushed_at": "2026-07-24T23:00:04Z",
-          "created_at": "2026-07-12T11:30:38Z",
-          "topics": [],
-          "owner": {
-            "login": "dmcdtc",
-            "html_url": "https://github.com/dmcdtc"
-          },
-          "clone_url": "https://github.com/dmcdtc/openvz-cve-patch-2026.git"
-        },
-        {
-          "id": 1383608555,
-          "name": "ghostlock-app",
-          "full_name": "AriyanPegu/ghostlock-app",
-          "html_url": "https://github.com/AriyanPegu/ghostlock-app",
-          "description": "GhostLock One-Tap Execution App (CVE-2026-43499)",
+          "id": 1353273533,
+          "name": "CVE-2026-43499-poc",
+          "full_name": "lkeld/CVE-2026-43499-poc",
+          "html_url": "https://github.com/lkeld/CVE-2026-43499-poc",
+          "description": "",
           "stargazers_count": 2,
           "forks_count": 1,
-          "language": "",
-          "updated_at": "2026-11-16T20:40:59Z",
-          "pushed_at": "2026-09-23T14:26:42Z",
-          "created_at": "2026-09-23T14:28:07Z",
+          "language": "C",
+          "updated_at": "2026-09-02T14:46:42Z",
+          "pushed_at": "2026-09-01T16:41:33Z",
+          "created_at": "2026-09-01T07:34:56Z",
           "topics": [],
           "owner": {
-            "login": "AriyanPegu",
-            "html_url": "https://github.com/AriyanPegu"
+            "login": "lkeld",
+            "html_url": "https://github.com/lkeld"
           },
-          "clone_url": "https://github.com/AriyanPegu/ghostlock-app.git"
+          "clone_url": "https://github.com/lkeld/CVE-2026-43499-poc.git"
+        },
+        {
+          "id": 1319571640,
+          "name": "CVE-2026-43499-A36",
+          "full_name": "fusiondrive/CVE-2026-43499-A36",
+          "html_url": "https://github.com/fusiondrive/CVE-2026-43499-A36",
+          "description": "Standalone CVE-2026-43499 port for Galaxy A36 5G SM-A366W A366WVLS3AYG1 with KernelSU late-load",
+          "stargazers_count": 2,
+          "forks_count": 0,
+          "language": "C",
+          "updated_at": "2026-11-26T14:43:28Z",
+          "pushed_at": "2026-08-01T19:33:37Z",
+          "created_at": "2026-08-01T19:27:03Z",
+          "topics": [
+            "android-root",
+            "galaxy-a36",
+            "kernelsu",
+            "samsung"
+          ],
+          "owner": {
+            "login": "fusiondrive",
+            "html_url": "https://github.com/fusiondrive"
+          },
+          "clone_url": "https://github.com/fusiondrive/CVE-2026-43499-A36.git"
         },
         {
           "id": 1411244857,
@@ -118207,23 +118269,23 @@
           "clone_url": "https://github.com/d16ug-a1l/REDMI_Root.git"
         },
         {
-          "id": 1455494237,
-          "name": "ghostlock-cve-2026-43499-4.19-thyme",
-          "full_name": "Repobor/ghostlock-cve-2026-43499-4.19-thyme",
-          "html_url": "https://github.com/Repobor/ghostlock-cve-2026-43499-4.19-thyme",
-          "description": "",
+          "id": 1383608555,
+          "name": "ghostlock-app",
+          "full_name": "AriyanPegu/ghostlock-app",
+          "html_url": "https://github.com/AriyanPegu/ghostlock-app",
+          "description": "GhostLock One-Tap Execution App (CVE-2026-43499)",
           "stargazers_count": 2,
           "forks_count": 1,
-          "language": "C",
-          "updated_at": "2026-11-19T10:56:46Z",
-          "pushed_at": "2026-11-28T11:37:02Z",
-          "created_at": "2026-11-12T15:37:31Z",
+          "language": "",
+          "updated_at": "2026-11-16T20:40:59Z",
+          "pushed_at": "2026-09-23T14:26:42Z",
+          "created_at": "2026-09-23T14:28:07Z",
           "topics": [],
           "owner": {
-            "login": "Repobor",
-            "html_url": "https://github.com/Repobor"
+            "login": "AriyanPegu",
+            "html_url": "https://github.com/AriyanPegu"
           },
-          "clone_url": "https://github.com/Repobor/ghostlock-cve-2026-43499-4.19-thyme.git"
+          "clone_url": "https://github.com/AriyanPegu/ghostlock-app.git"
         },
         {
           "id": 1440771073,
@@ -118264,42 +118326,42 @@
           "clone_url": "https://github.com/Syerain/cve-2026-43499-vivo-mt6896.git"
         },
         {
-          "id": 1394865762,
-          "name": "CVE-2026-43499",
-          "full_name": "shubhampathak65/CVE-2026-43499",
-          "html_url": "https://github.com/shubhampathak65/CVE-2026-43499",
-          "description": "GhostLock futex-PI UAF LPE exploit for POCO M7 5G - kernel 5.10.226",
-          "stargazers_count": 2,
-          "forks_count": 0,
-          "language": "C",
-          "updated_at": "2026-10-02T10:44:26Z",
-          "pushed_at": "2026-09-29T10:03:27Z",
-          "created_at": "2026-09-29T09:53:13Z",
-          "topics": [],
-          "owner": {
-            "login": "shubhampathak65",
-            "html_url": "https://github.com/shubhampathak65"
-          },
-          "clone_url": "https://github.com/shubhampathak65/CVE-2026-43499.git"
-        },
-        {
-          "id": 1353273533,
-          "name": "CVE-2026-43499-poc",
-          "full_name": "lkeld/CVE-2026-43499-poc",
-          "html_url": "https://github.com/lkeld/CVE-2026-43499-poc",
+          "id": 1455494237,
+          "name": "ghostlock-cve-2026-43499-4.19-thyme",
+          "full_name": "Repobor/ghostlock-cve-2026-43499-4.19-thyme",
+          "html_url": "https://github.com/Repobor/ghostlock-cve-2026-43499-4.19-thyme",
           "description": "",
           "stargazers_count": 2,
           "forks_count": 1,
           "language": "C",
-          "updated_at": "2026-09-02T14:46:42Z",
-          "pushed_at": "2026-09-01T16:41:33Z",
-          "created_at": "2026-09-01T07:34:56Z",
+          "updated_at": "2026-11-19T10:56:46Z",
+          "pushed_at": "2026-11-28T11:37:02Z",
+          "created_at": "2026-11-12T15:37:31Z",
           "topics": [],
           "owner": {
-            "login": "lkeld",
-            "html_url": "https://github.com/lkeld"
+            "login": "Repobor",
+            "html_url": "https://github.com/Repobor"
           },
-          "clone_url": "https://github.com/lkeld/CVE-2026-43499-poc.git"
+          "clone_url": "https://github.com/Repobor/ghostlock-cve-2026-43499-4.19-thyme.git"
+        },
+        {
+          "id": 1358877453,
+          "name": "hazel-cve-2026-43499",
+          "full_name": "dorlow/hazel-cve-2026-43499",
+          "html_url": "https://github.com/dorlow/hazel-cve-2026-43499",
+          "description": "",
+          "stargazers_count": 2,
+          "forks_count": 2,
+          "language": "C",
+          "updated_at": "2026-11-29T00:04:36Z",
+          "pushed_at": "2026-09-06T21:18:24Z",
+          "created_at": "2026-09-06T07:04:34Z",
+          "topics": [],
+          "owner": {
+            "login": "dorlow",
+            "html_url": "https://github.com/dorlow"
+          },
+          "clone_url": "https://github.com/dorlow/hazel-cve-2026-43499.git"
         },
         {
           "id": 1433513238,
@@ -118321,28 +118383,23 @@
           "clone_url": "https://github.com/quillfinch/Galaxy-Tab-S10FE-Root.git"
         },
         {
-          "id": 1319571640,
-          "name": "CVE-2026-43499-A36",
-          "full_name": "fusiondrive/CVE-2026-43499-A36",
-          "html_url": "https://github.com/fusiondrive/CVE-2026-43499-A36",
-          "description": "Standalone CVE-2026-43499 port for Galaxy A36 5G SM-A366W A366WVLS3AYG1 with KernelSU late-load",
+          "id": 1394865762,
+          "name": "CVE-2026-43499",
+          "full_name": "shubhampathak65/CVE-2026-43499",
+          "html_url": "https://github.com/shubhampathak65/CVE-2026-43499",
+          "description": "GhostLock futex-PI UAF LPE exploit for POCO M7 5G - kernel 5.10.226",
           "stargazers_count": 2,
           "forks_count": 0,
           "language": "C",
-          "updated_at": "2026-11-26T14:43:28Z",
-          "pushed_at": "2026-08-01T19:33:37Z",
-          "created_at": "2026-08-01T19:27:03Z",
-          "topics": [
-            "android-root",
-            "galaxy-a36",
-            "kernelsu",
-            "samsung"
-          ],
+          "updated_at": "2026-10-02T10:44:26Z",
+          "pushed_at": "2026-09-29T10:03:27Z",
+          "created_at": "2026-09-29T09:53:13Z",
+          "topics": [],
           "owner": {
-            "login": "fusiondrive",
-            "html_url": "https://github.com/fusiondrive"
+            "login": "shubhampathak65",
+            "html_url": "https://github.com/shubhampathak65"
           },
-          "clone_url": "https://github.com/fusiondrive/CVE-2026-43499-A36.git"
+          "clone_url": "https://github.com/shubhampathak65/CVE-2026-43499.git"
         },
         {
           "id": 1373391912,
@@ -118533,25 +118590,6 @@
             "html_url": "https://github.com/imeiplus"
           },
           "clone_url": "https://github.com/imeiplus/galaxy-a37-root.git"
-        },
-        {
-          "id": 1358877453,
-          "name": "hazel-cve-2026-43499",
-          "full_name": "dorlow/hazel-cve-2026-43499",
-          "html_url": "https://github.com/dorlow/hazel-cve-2026-43499",
-          "description": "",
-          "stargazers_count": 1,
-          "forks_count": 2,
-          "language": "C",
-          "updated_at": "2026-11-12T03:41:01Z",
-          "pushed_at": "2026-09-06T21:18:24Z",
-          "created_at": "2026-09-06T07:04:34Z",
-          "topics": [],
-          "owner": {
-            "login": "dorlow",
-            "html_url": "https://github.com/dorlow"
-          },
-          "clone_url": "https://github.com/dorlow/hazel-cve-2026-43499.git"
         },
         {
           "id": 1316681953,
@@ -118945,6 +118983,25 @@
           "clone_url": "https://github.com/anVzdGFtb25/GhostLock-Honor90-REA-AN00.git"
         },
         {
+          "id": 1357614803,
+          "name": "ghostlock-s25fe",
+          "full_name": "ruik-tech/ghostlock-s25fe",
+          "html_url": "https://github.com/ruik-tech/ghostlock-s25fe",
+          "description": "GhostLock (CVE-2026-43499) for the Galaxy S25 FE (W.I.P)",
+          "stargazers_count": 0,
+          "forks_count": 0,
+          "language": "C",
+          "updated_at": "2026-09-09T19:55:31Z",
+          "pushed_at": "2026-09-09T19:51:36Z",
+          "created_at": "2026-09-04T21:40:03Z",
+          "topics": [],
+          "owner": {
+            "login": "ruik-tech",
+            "html_url": "https://github.com/ruik-tech"
+          },
+          "clone_url": "https://github.com/ruik-tech/ghostlock-s25fe.git"
+        },
+        {
           "id": 1346647593,
           "name": "vivo-root-build",
           "full_name": "sgswzglwlx/vivo-root-build",
@@ -119059,25 +119116,6 @@
           "clone_url": "https://github.com/OhLookItsTheIRS/Root-My-Galaxy-tests.git"
         },
         {
-          "id": 1312428385,
-          "name": "CVE-2026-43499-OPPO-6.12.58",
-          "full_name": "vn-ncvinh/CVE-2026-43499-OPPO-6.12.58",
-          "html_url": "https://github.com/vn-ncvinh/CVE-2026-43499-OPPO-6.12.58",
-          "description": "",
-          "stargazers_count": 0,
-          "forks_count": 0,
-          "language": "C",
-          "updated_at": "2026-10-10T15:01:25Z",
-          "pushed_at": "2026-08-08T00:42:40Z",
-          "created_at": "2026-07-26T01:58:51Z",
-          "topics": [],
-          "owner": {
-            "login": "vn-ncvinh",
-            "html_url": "https://github.com/vn-ncvinh"
-          },
-          "clone_url": "https://github.com/vn-ncvinh/CVE-2026-43499-OPPO-6.12.58.git"
-        },
-        {
           "id": 1423734860,
           "name": "iqoo-neo9-ghostlock-pc",
           "full_name": "AuroraMythweaver/iqoo-neo9-ghostlock-pc",
@@ -119097,6 +119135,25 @@
           "clone_url": "https://github.com/AuroraMythweaver/iqoo-neo9-ghostlock-pc.git"
         },
         {
+          "id": 1312428385,
+          "name": "CVE-2026-43499-OPPO-6.12.58",
+          "full_name": "vn-ncvinh/CVE-2026-43499-OPPO-6.12.58",
+          "html_url": "https://github.com/vn-ncvinh/CVE-2026-43499-OPPO-6.12.58",
+          "description": "",
+          "stargazers_count": 0,
+          "forks_count": 0,
+          "language": "C",
+          "updated_at": "2026-10-10T15:01:25Z",
+          "pushed_at": "2026-08-08T00:42:40Z",
+          "created_at": "2026-07-26T01:58:51Z",
+          "topics": [],
+          "owner": {
+            "login": "vn-ncvinh",
+            "html_url": "https://github.com/vn-ncvinh"
+          },
+          "clone_url": "https://github.com/vn-ncvinh/CVE-2026-43499-OPPO-6.12.58.git"
+        },
+        {
           "id": 1387791582,
           "name": "CVE-2026-43499",
           "full_name": "RELIHR/CVE-2026-43499",
@@ -119114,25 +119171,6 @@
             "html_url": "https://github.com/RELIHR"
           },
           "clone_url": "https://github.com/RELIHR/CVE-2026-43499.git"
-        },
-        {
-          "id": 1339042609,
-          "name": "CVE-2026-43499_HW-CLT-AL01",
-          "full_name": "zychen027/CVE-2026-43499_HW-CLT-AL01",
-          "html_url": "https://github.com/zychen027/CVE-2026-43499_HW-CLT-AL01",
-          "description": "尝试移植CVE-2026-43499提权漏洞到HW P20Pro上",
-          "stargazers_count": 0,
-          "forks_count": 0,
-          "language": "C",
-          "updated_at": "2026-10-31T13:22:54Z",
-          "pushed_at": "2026-08-19T03:41:25Z",
-          "created_at": "2026-08-19T03:11:45Z",
-          "topics": [],
-          "owner": {
-            "login": "zychen027",
-            "html_url": "https://github.com/zychen027"
-          },
-          "clone_url": "https://github.com/zychen027/CVE-2026-43499_HW-CLT-AL01.git"
         },
         {
           "id": 1425442783,
@@ -119171,6 +119209,25 @@
             "html_url": "https://github.com/BH3GEI"
           },
           "clone_url": "https://github.com/BH3GEI/honor-aap-an00-root-skill.git"
+        },
+        {
+          "id": 1339042609,
+          "name": "CVE-2026-43499_HW-CLT-AL01",
+          "full_name": "zychen027/CVE-2026-43499_HW-CLT-AL01",
+          "html_url": "https://github.com/zychen027/CVE-2026-43499_HW-CLT-AL01",
+          "description": "尝试移植CVE-2026-43499提权漏洞到HW P20Pro上",
+          "stargazers_count": 0,
+          "forks_count": 0,
+          "language": "C",
+          "updated_at": "2026-10-31T13:22:54Z",
+          "pushed_at": "2026-08-19T03:41:25Z",
+          "created_at": "2026-08-19T03:11:45Z",
+          "topics": [],
+          "owner": {
+            "login": "zychen027",
+            "html_url": "https://github.com/zychen027"
+          },
+          "clone_url": "https://github.com/zychen027/CVE-2026-43499_HW-CLT-AL01.git"
         },
         {
           "id": 1376788074,
@@ -119306,25 +119363,6 @@
           "clone_url": "https://github.com/alk601/Root-My-Galaxy.git"
         },
         {
-          "id": 1333577605,
-          "name": "cve-2026-43499-app.so",
-          "full_name": "pimpamebanihah/cve-2026-43499-app.so",
-          "html_url": "https://github.com/pimpamebanihah/cve-2026-43499-app.so",
-          "description": "",
-          "stargazers_count": 0,
-          "forks_count": 0,
-          "language": "",
-          "updated_at": "2026-08-13T22:20:01Z",
-          "pushed_at": "2026-08-13T22:19:48Z",
-          "created_at": "2026-08-13T22:13:28Z",
-          "topics": [],
-          "owner": {
-            "login": "pimpamebanihah",
-            "html_url": "https://github.com/pimpamebanihah"
-          },
-          "clone_url": "https://github.com/pimpamebanihah/cve-2026-43499-app.so.git"
-        },
-        {
           "id": 1433572669,
           "name": "Root-My-Galaxy-Payloads-SM-S928B",
           "full_name": "theboringhumane/Root-My-Galaxy-Payloads-SM-S928B",
@@ -119344,23 +119382,23 @@
           "clone_url": "https://github.com/theboringhumane/Root-My-Galaxy-Payloads-SM-S928B.git"
         },
         {
-          "id": 1333579045,
-          "name": "cve-2026-43499-app.s0",
-          "full_name": "pimpamebanihah/cve-2026-43499-app.s0",
-          "html_url": "https://github.com/pimpamebanihah/cve-2026-43499-app.s0",
+          "id": 1333577605,
+          "name": "cve-2026-43499-app.so",
+          "full_name": "pimpamebanihah/cve-2026-43499-app.so",
+          "html_url": "https://github.com/pimpamebanihah/cve-2026-43499-app.so",
           "description": "",
           "stargazers_count": 0,
           "forks_count": 0,
           "language": "",
-          "updated_at": "2026-08-13T22:16:37Z",
-          "pushed_at": "2026-08-13T22:16:16Z",
-          "created_at": "2026-08-13T22:16:15Z",
+          "updated_at": "2026-08-13T22:20:01Z",
+          "pushed_at": "2026-08-13T22:19:48Z",
+          "created_at": "2026-08-13T22:13:28Z",
           "topics": [],
           "owner": {
             "login": "pimpamebanihah",
             "html_url": "https://github.com/pimpamebanihah"
           },
-          "clone_url": "https://github.com/pimpamebanihah/cve-2026-43499-app.s0.git"
+          "clone_url": "https://github.com/pimpamebanihah/cve-2026-43499-app.so.git"
         },
         {
           "id": 1433195636,
@@ -119382,23 +119420,23 @@
           "clone_url": "https://github.com/crastatelvin/a12-ghostlock.git"
         },
         {
-          "id": 1349951614,
-          "name": "rmgp-complete-handoff",
-          "full_name": "abdgalaxy36-code/rmgp-complete-handoff",
-          "html_url": "https://github.com/abdgalaxy36-code/rmgp-complete-handoff",
-          "description": "Complete RMGP (CVE-2026-43499) workspace + experiment-state handoff for SM-A376B/A376BXXU1AZB7",
+          "id": 1333579045,
+          "name": "cve-2026-43499-app.s0",
+          "full_name": "pimpamebanihah/cve-2026-43499-app.s0",
+          "html_url": "https://github.com/pimpamebanihah/cve-2026-43499-app.s0",
+          "description": "",
           "stargazers_count": 0,
           "forks_count": 0,
-          "language": "C",
-          "updated_at": "2026-09-01T23:16:38Z",
-          "pushed_at": "2026-08-30T20:06:26Z",
-          "created_at": "2026-08-28T19:08:06Z",
+          "language": "",
+          "updated_at": "2026-08-13T22:16:37Z",
+          "pushed_at": "2026-08-13T22:16:16Z",
+          "created_at": "2026-08-13T22:16:15Z",
           "topics": [],
           "owner": {
-            "login": "abdgalaxy36-code",
-            "html_url": "https://github.com/abdgalaxy36-code"
+            "login": "pimpamebanihah",
+            "html_url": "https://github.com/pimpamebanihah"
           },
-          "clone_url": "https://github.com/abdgalaxy36-code/rmgp-complete-handoff.git"
+          "clone_url": "https://github.com/pimpamebanihah/cve-2026-43499-app.s0.git"
         },
         {
           "id": 1429933051,
@@ -119420,6 +119458,25 @@
           "clone_url": "https://github.com/adam-ikari/ghostlock-site.git"
         },
         {
+          "id": 1349951614,
+          "name": "rmgp-complete-handoff",
+          "full_name": "abdgalaxy36-code/rmgp-complete-handoff",
+          "html_url": "https://github.com/abdgalaxy36-code/rmgp-complete-handoff",
+          "description": "Complete RMGP (CVE-2026-43499) workspace + experiment-state handoff for SM-A376B/A376BXXU1AZB7",
+          "stargazers_count": 0,
+          "forks_count": 0,
+          "language": "C",
+          "updated_at": "2026-09-01T23:16:38Z",
+          "pushed_at": "2026-08-30T20:06:26Z",
+          "created_at": "2026-08-28T19:08:06Z",
+          "topics": [],
+          "owner": {
+            "login": "abdgalaxy36-code",
+            "html_url": "https://github.com/abdgalaxy36-code"
+          },
+          "clone_url": "https://github.com/abdgalaxy36-code/rmgp-complete-handoff.git"
+        },
+        {
           "id": 1296907898,
           "name": "CVE-2026-43499",
           "full_name": "caspy123/CVE-2026-43499",
@@ -119437,25 +119494,6 @@
             "html_url": "https://github.com/caspy123"
           },
           "clone_url": "https://github.com/caspy123/CVE-2026-43499.git"
-        },
-        {
-          "id": 1303563394,
-          "name": "CVE-2026-43499_OPPO-MT6835",
-          "full_name": "fancyzll/CVE-2026-43499_OPPO-MT6835",
-          "html_url": "https://github.com/fancyzll/CVE-2026-43499_OPPO-MT6835",
-          "description": "",
-          "stargazers_count": 0,
-          "forks_count": 1,
-          "language": "",
-          "updated_at": "2026-07-17T04:39:06Z",
-          "pushed_at": "2026-07-17T02:07:28Z",
-          "created_at": "2026-07-17T04:39:06Z",
-          "topics": [],
-          "owner": {
-            "login": "fancyzll",
-            "html_url": "https://github.com/fancyzll"
-          },
-          "clone_url": "https://github.com/fancyzll/CVE-2026-43499_OPPO-MT6835.git"
         },
         {
           "id": 1468209375,
@@ -119536,6 +119574,25 @@
           "clone_url": "https://github.com/xiaobright/ghostlock-hlk-al00.git"
         },
         {
+          "id": 1303563394,
+          "name": "CVE-2026-43499_OPPO-MT6835",
+          "full_name": "fancyzll/CVE-2026-43499_OPPO-MT6835",
+          "html_url": "https://github.com/fancyzll/CVE-2026-43499_OPPO-MT6835",
+          "description": "",
+          "stargazers_count": 0,
+          "forks_count": 1,
+          "language": "",
+          "updated_at": "2026-07-17T04:39:06Z",
+          "pushed_at": "2026-07-17T02:07:28Z",
+          "created_at": "2026-07-17T04:39:06Z",
+          "topics": [],
+          "owner": {
+            "login": "fancyzll",
+            "html_url": "https://github.com/fancyzll"
+          },
+          "clone_url": "https://github.com/fancyzll/CVE-2026-43499_OPPO-MT6835.git"
+        },
+        {
           "id": 1363796680,
           "name": "ghostlock-pfem10",
           "full_name": "cxlfhx/ghostlock-pfem10",
@@ -119553,25 +119610,6 @@
             "html_url": "https://github.com/cxlfhx"
           },
           "clone_url": "https://github.com/cxlfhx/ghostlock-pfem10.git"
-        },
-        {
-          "id": 1357614803,
-          "name": "ghostlock-s25fe",
-          "full_name": "ruik-tech/ghostlock-s25fe",
-          "html_url": "https://github.com/ruik-tech/ghostlock-s25fe",
-          "description": "GhostLock (CVE-2026-43499) for the Galaxy S25 FE (W.I.P)",
-          "stargazers_count": 0,
-          "forks_count": 0,
-          "language": "C",
-          "updated_at": "2026-09-09T19:55:31Z",
-          "pushed_at": "2026-09-09T19:51:36Z",
-          "created_at": "2026-09-04T21:40:03Z",
-          "topics": [],
-          "owner": {
-            "login": "ruik-tech",
-            "html_url": "https://github.com/ruik-tech"
-          },
-          "clone_url": "https://github.com/ruik-tech/ghostlock-s25fe.git"
         },
         {
           "id": 1466777431,
@@ -120768,10 +120806,10 @@
           "full_name": "qwecvw/ps5-unix",
           "html_url": "https://github.com/qwecvw/ps5-unix",
           "description": "PS5 FW 14.23 Linux research - WebKit Canvas UAF exploit (CVE-2026-43720)",
-          "stargazers_count": 0,
+          "stargazers_count": 1,
           "forks_count": 0,
           "language": "HTML",
-          "updated_at": "2026-11-27T20:33:50Z",
+          "updated_at": "2026-11-29T01:42:47Z",
           "pushed_at": "2026-11-28T14:58:50Z",
           "created_at": "2026-11-27T20:31:25Z",
           "topics": [],
@@ -122477,30 +122515,6 @@
             "html_url": "https://github.com/hakaioffsec"
           },
           "clone_url": "https://github.com/hakaioffsec/CVE-2026-44706.git"
-        }
-      ]
-    },
-    {
-      "cve_id": "CVE-2026-44714",
-      "repositories": [
-        {
-          "id": 1427692376,
-          "name": "BABEF",
-          "full_name": "dntaskmehow/BABEF",
-          "html_url": "https://github.com/dntaskmehow/BABEF",
-          "description": "This framework has been RE-WEAPONIZED \u0026 exploits CVE-2026-44714, a critical signature verification flaw in the bitcoinj library (Java implementation of the Bitcoin protocol). Unpatched applications are vulnerable to transaction spoofing, allowing attackers to:",
-          "stargazers_count": 0,
-          "forks_count": 1,
-          "language": "Python",
-          "updated_at": "2026-10-21T07:49:11Z",
-          "pushed_at": "2026-11-28T03:43:35Z",
-          "created_at": "2026-10-21T00:09:39Z",
-          "topics": [],
-          "owner": {
-            "login": "dntaskmehow",
-            "html_url": "https://github.com/dntaskmehow"
-          },
-          "clone_url": "https://github.com/dntaskmehow/BABEF.git"
         }
       ]
     },
@@ -141855,10 +141869,10 @@
           "full_name": "Icex0/wp2shell-poc",
           "html_url": "https://github.com/Icex0/wp2shell-poc",
           "description": "wp2shell (CVE-2026-63030 \u0026 CVE-2026-60137) - full RCE chain",
-          "stargazers_count": 811,
+          "stargazers_count": 812,
           "forks_count": 191,
           "language": "Python",
-          "updated_at": "2026-11-27T11:55:19Z",
+          "updated_at": "2026-11-29T02:33:36Z",
           "pushed_at": "2026-08-11T13:41:27Z",
           "created_at": "2026-07-17T20:18:33Z",
           "topics": [
@@ -144627,10 +144641,10 @@
           "full_name": "Icex0/wp2shell-poc",
           "html_url": "https://github.com/Icex0/wp2shell-poc",
           "description": "wp2shell (CVE-2026-63030 \u0026 CVE-2026-60137) - full RCE chain",
-          "stargazers_count": 811,
+          "stargazers_count": 812,
           "forks_count": 191,
           "language": "Python",
-          "updated_at": "2026-11-27T11:55:19Z",
+          "updated_at": "2026-11-29T02:33:36Z",
           "pushed_at": "2026-08-11T13:41:27Z",
           "created_at": "2026-07-17T20:18:33Z",
           "topics": [
@@ -148102,10 +148116,10 @@
           "full_name": "gabrielunknown/CVE-2026-6460_PostgreSQL_RCE",
           "html_url": "https://github.com/gabrielunknown/CVE-2026-6460_PostgreSQL_RCE",
           "description": "(PoC Exploit for CVE-2026-6460) Remote Code Execution via composite type confusion in PostgreSQL (all versions prior to 14.25 / 15.20 / 16.16 / 17.12 / 18.7) ",
-          "stargazers_count": 17,
+          "stargazers_count": 18,
           "forks_count": 7,
           "language": "Python",
-          "updated_at": "2026-11-28T12:59:37Z",
+          "updated_at": "2026-11-28T23:25:04Z",
           "pushed_at": "2026-11-23T22:52:34Z",
           "created_at": "2026-11-23T14:42:23Z",
           "topics": [],
@@ -172554,10 +172568,10 @@
           "full_name": "ugvxb/CVE-2026-9789",
           "html_url": "https://github.com/ugvxb/CVE-2026-9789",
           "description": "A critical local privilege escalation vulnerability has been discovered in Acer NitroSense software (PSAdminAgent.exe). The vulnerability allows any authenticated local user to delete arbitrary files with SYSTEM privileges, potentially leading to complete system compromise through security software bypass.",
-          "stargazers_count": 0,
+          "stargazers_count": 1,
           "forks_count": 0,
           "language": "Python",
-          "updated_at": "2026-07-21T03:51:34Z",
+          "updated_at": "2026-11-29T01:22:06Z",
           "pushed_at": "2026-05-30T10:38:40Z",
           "created_at": "2026-05-30T10:38:22Z",
           "topics": [],
@@ -172726,7 +172740,7 @@
           "forks_count": 17,
           "language": "Kotlin",
           "updated_at": "2026-11-28T09:19:59Z",
-          "pushed_at": "2026-11-28T13:32:41Z",
+          "pushed_at": "2026-11-29T00:49:39Z",
           "created_at": "2026-08-16T14:37:06Z",
           "topics": [
             "android-root",
@@ -173552,25 +173566,6 @@
           "clone_url": "https://github.com/minhmc2007/CVE-2026-98260-My-A55.git"
         },
         {
-          "id": 1436726956,
-          "name": "CVE-2026-98260-y700-TB321FU-lpe",
-          "full_name": "colorgarden/CVE-2026-98260-y700-TB321FU-lpe",
-          "html_url": "https://github.com/colorgarden/CVE-2026-98260-y700-TB321FU-lpe",
-          "description": "CVE-2026-98260 adaptation for Lenovo Legion Y700 2025 (TB321FU) / 1.1.10.138 boot image, kernel 6.1.112-android14-11",
-          "stargazers_count": 0,
-          "forks_count": 0,
-          "language": "C",
-          "updated_at": "2026-10-28T09:18:28Z",
-          "pushed_at": "2026-10-28T09:18:24Z",
-          "created_at": "2026-10-28T07:06:38Z",
-          "topics": [],
-          "owner": {
-            "login": "colorgarden",
-            "html_url": "https://github.com/colorgarden"
-          },
-          "clone_url": "https://github.com/colorgarden/CVE-2026-98260-y700-TB321FU-lpe.git"
-        },
-        {
           "id": 1467581585,
           "name": "CVE-2026-98260-GhostKey",
           "full_name": "pjnssb/CVE-2026-98260-GhostKey",
@@ -173588,6 +173583,25 @@
             "html_url": "https://github.com/pjnssb"
           },
           "clone_url": "https://github.com/pjnssb/CVE-2026-98260-GhostKey.git"
+        },
+        {
+          "id": 1474534711,
+          "name": "cve-2026-98260",
+          "full_name": "CrystalXYN/cve-2026-98260",
+          "html_url": "https://github.com/CrystalXYN/cve-2026-98260",
+          "description": "CVE-2026-98260: POSIX CPU timer exec UAF, single-file exploit for aarch64 Android",
+          "stargazers_count": 0,
+          "forks_count": 1,
+          "language": "C",
+          "updated_at": "2026-11-27T14:29:46Z",
+          "pushed_at": "2026-11-29T02:21:27Z",
+          "created_at": "2026-11-27T14:28:27Z",
+          "topics": [],
+          "owner": {
+            "login": "CrystalXYN",
+            "html_url": "https://github.com/CrystalXYN"
+          },
+          "clone_url": "https://github.com/CrystalXYN/cve-2026-98260.git"
         },
         {
           "id": 1475124931,
@@ -173609,25 +173623,6 @@
           "clone_url": "https://github.com/laobinggunzhao-lab/TimerRoot-Next.git"
         },
         {
-          "id": 1475589466,
-          "name": "ghostroot",
-          "full_name": "Huang22333/ghostroot",
-          "html_url": "https://github.com/Huang22333/ghostroot",
-          "description": "CVE-2026-98260 临时 Root 工具：Shizuku 借 shell 身份提权 + KernelSU late-load，重启即失效",
-          "stargazers_count": 0,
-          "forks_count": 0,
-          "language": "Java",
-          "updated_at": "2026-11-28T13:14:49Z",
-          "pushed_at": "2026-11-28T13:35:51Z",
-          "created_at": "2026-11-28T13:08:14Z",
-          "topics": [],
-          "owner": {
-            "login": "Huang22333",
-            "html_url": "https://github.com/Huang22333"
-          },
-          "clone_url": "https://github.com/Huang22333/ghostroot.git"
-        },
-        {
           "id": 1441649966,
           "name": "cve-2026-98260-app",
           "full_name": "mumaosong/cve-2026-98260-app",
@@ -173647,23 +173642,23 @@
           "clone_url": "https://github.com/mumaosong/cve-2026-98260-app.git"
         },
         {
-          "id": 1474534711,
-          "name": "cve-2026-98260",
-          "full_name": "CrystalXYN/cve-2026-98260",
-          "html_url": "https://github.com/CrystalXYN/cve-2026-98260",
-          "description": "CVE-2026-98260: POSIX CPU timer exec UAF, single-file exploit for aarch64 Android",
+          "id": 1436726956,
+          "name": "CVE-2026-98260-y700-TB321FU-lpe",
+          "full_name": "colorgarden/CVE-2026-98260-y700-TB321FU-lpe",
+          "html_url": "https://github.com/colorgarden/CVE-2026-98260-y700-TB321FU-lpe",
+          "description": "CVE-2026-98260 adaptation for Lenovo Legion Y700 2025 (TB321FU) / 1.1.10.138 boot image, kernel 6.1.112-android14-11",
           "stargazers_count": 0,
-          "forks_count": 1,
+          "forks_count": 0,
           "language": "C",
-          "updated_at": "2026-11-27T14:29:46Z",
-          "pushed_at": "2026-11-28T14:51:54Z",
-          "created_at": "2026-11-27T14:28:27Z",
+          "updated_at": "2026-10-28T09:18:28Z",
+          "pushed_at": "2026-10-28T09:18:24Z",
+          "created_at": "2026-10-28T07:06:38Z",
           "topics": [],
           "owner": {
-            "login": "CrystalXYN",
-            "html_url": "https://github.com/CrystalXYN"
+            "login": "colorgarden",
+            "html_url": "https://github.com/colorgarden"
           },
-          "clone_url": "https://github.com/CrystalXYN/cve-2026-98260.git"
+          "clone_url": "https://github.com/colorgarden/CVE-2026-98260-y700-TB321FU-lpe.git"
         }
       ]
     },
@@ -173752,7 +173747,7 @@
           "forks_count": 14,
           "language": "Python",
           "updated_at": "2026-11-27T06:04:21Z",
-          "pushed_at": "2026-11-27T22:35:53Z",
+          "pushed_at": "2026-11-28T23:20:33Z",
           "created_at": "2026-10-30T13:11:26Z",
           "topics": [
             "blueteam",
@@ -174647,7 +174642,7 @@
           "html_url": "https://github.com/aapplle/uhidroot",
           "description": "基于 CVE-2026-99491 / CVE-2026-98499 的 Android 免解锁临时 root 实现：设备端 boot.img 标定引擎、执行后端与 Compose 界面",
           "stargazers_count": 0,
-          "forks_count": 0,
+          "forks_count": 1,
           "language": "Kotlin",
           "updated_at": "2026-11-28T14:43:37Z",
           "pushed_at": "2026-11-28T15:03:07Z",
@@ -174894,7 +174889,7 @@
           "forks_count": 0,
           "language": "Python",
           "updated_at": "2026-11-28T18:52:41Z",
-          "pushed_at": "2026-11-28T21:34:49Z",
+          "pushed_at": "2026-11-28T23:54:34Z",
           "created_at": "2026-11-27T16:31:46Z",
           "topics": [],
           "owner": {
@@ -175196,7 +175191,7 @@
           "html_url": "https://github.com/aapplle/uhidroot",
           "description": "基于 CVE-2026-99491 / CVE-2026-98499 的 Android 免解锁临时 root 实现：设备端 boot.img 标定引擎、执行后端与 Compose 界面",
           "stargazers_count": 0,
-          "forks_count": 0,
+          "forks_count": 1,
           "language": "Kotlin",
           "updated_at": "2026-11-28T14:43:37Z",
           "pushed_at": "2026-11-28T15:03:07Z",
@@ -175207,6 +175202,25 @@
             "html_url": "https://github.com/aapplle"
           },
           "clone_url": "https://github.com/aapplle/uhidroot.git"
+        },
+        {
+          "id": 1476186221,
+          "name": "pd2505-oneroot",
+          "full_name": "jing032-ai/pd2505-oneroot",
+          "html_url": "https://github.com/jing032-ai/pd2505-oneroot",
+          "description": "PD2505 临时 root 工具源码（CVE-2026-99491，GPL-2.0）",
+          "stargazers_count": 0,
+          "forks_count": 0,
+          "language": "C",
+          "updated_at": "2026-11-29T02:36:42Z",
+          "pushed_at": "2026-11-29T02:49:45Z",
+          "created_at": "2026-11-29T02:31:05Z",
+          "topics": [],
+          "owner": {
+            "login": "jing032-ai",
+            "html_url": "https://github.com/jing032-ai"
+          },
+          "clone_url": "https://github.com/jing032-ai/pd2505-oneroot.git"
         },
         {
           "id": 1467237222,

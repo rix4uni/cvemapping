@@ -21014,10 +21014,10 @@
           "full_name": "zhuowei/apple-positional-audio-codec-invalid-header",
           "html_url": "https://github.com/zhuowei/apple-positional-audio-codec-invalid-header",
           "description": "CVE-2025-31200 - @Noahhw46 figured it out",
-          "stargazers_count": 116,
+          "stargazers_count": 115,
           "forks_count": 17,
           "language": "Kaitai Struct",
-          "updated_at": "2026-11-25T03:52:06Z",
+          "updated_at": "2026-11-28T23:16:25Z",
           "pushed_at": "2025-06-02T13:17:24Z",
           "created_at": "2025-04-21T05:38:06Z",
           "topics": [],
@@ -25731,10 +25731,10 @@
           "full_name": "kn0x0x/CVE-2025-32756-POC",
           "html_url": "https://github.com/kn0x0x/CVE-2025-32756-POC",
           "description": "Proof of Concept for CVE-2025-32756 - A critical stack-based buffer overflow vulnerability affecting multiple Fortinet products.",
-          "stargazers_count": 190,
+          "stargazers_count": 191,
           "forks_count": 29,
           "language": "Python",
-          "updated_at": "2026-11-21T17:12:39Z",
+          "updated_at": "2026-11-29T01:02:22Z",
           "pushed_at": "2025-06-13T07:55:34Z",
           "created_at": "2025-06-05T14:16:31Z",
           "topics": [
@@ -40800,7 +40800,7 @@
           "forks_count": 0,
           "language": "",
           "updated_at": "2026-11-28T16:33:07Z",
-          "pushed_at": "2026-11-28T16:33:12Z",
+          "pushed_at": "2026-11-28T22:18:09Z",
           "created_at": "2026-11-28T16:33:05Z",
           "topics": [],
           "owner": {
@@ -41452,10 +41452,10 @@
           "full_name": "assetnote/react2shell-scanner",
           "html_url": "https://github.com/assetnote/react2shell-scanner",
           "description": "High Fidelity Detection Mechanism for RSC/Next.js RCE (CVE-2025-55182 \u0026 CVE-2025-66478)",
-          "stargazers_count": 2451,
+          "stargazers_count": 2452,
           "forks_count": 272,
           "language": "Python",
-          "updated_at": "2026-11-28T16:32:29Z",
+          "updated_at": "2026-11-28T23:37:43Z",
           "pushed_at": "2025-12-07T04:16:46Z",
           "created_at": "2025-12-04T06:55:04Z",
           "topics": [],
@@ -42023,6 +42023,25 @@
           "clone_url": "https://github.com/Cr4at0r/Next.js-RCE-Scanner-BurpSuite-Extension-.git"
         },
         {
+          "id": 1110541630,
+          "name": "CVE-2025-55182-POC-NEXTJS",
+          "full_name": "aliclub0x00/CVE-2025-55182-POC-NEXTJS",
+          "html_url": "https://github.com/aliclub0x00/CVE-2025-55182-POC-NEXTJS",
+          "description": "Working proof of concept for NextJS RCE to establish a reverse shell. [React2Shell]",
+          "stargazers_count": 26,
+          "forks_count": 0,
+          "language": "",
+          "updated_at": "2026-11-28T23:43:37Z",
+          "pushed_at": "2025-12-05T11:15:07Z",
+          "created_at": "2025-12-05T10:52:29Z",
+          "topics": [],
+          "owner": {
+            "login": "aliclub0x00",
+            "html_url": "https://github.com/aliclub0x00"
+          },
+          "clone_url": "https://github.com/aliclub0x00/CVE-2025-55182-POC-NEXTJS.git"
+        },
+        {
           "id": 1110155760,
           "name": "Next.js-RSC-RCE-Scanner-Burp-Suite-Extension",
           "full_name": "tobiasGuta/Next.js-RSC-RCE-Scanner-Burp-Suite-Extension",
@@ -42040,25 +42059,6 @@
             "html_url": "https://github.com/tobiasGuta"
           },
           "clone_url": "https://github.com/tobiasGuta/Next.js-RSC-RCE-Scanner-Burp-Suite-Extension.git"
-        },
-        {
-          "id": 1110541630,
-          "name": "CVE-2025-55182-POC-NEXTJS",
-          "full_name": "aliclub0x00/CVE-2025-55182-POC-NEXTJS",
-          "html_url": "https://github.com/aliclub0x00/CVE-2025-55182-POC-NEXTJS",
-          "description": "Working proof of concept for NextJS RCE to establish a reverse shell. [React2Shell]",
-          "stargazers_count": 25,
-          "forks_count": 0,
-          "language": "",
-          "updated_at": "2026-11-28T14:29:52Z",
-          "pushed_at": "2025-12-05T11:15:07Z",
-          "created_at": "2025-12-05T10:52:29Z",
-          "topics": [],
-          "owner": {
-            "login": "aliclub0x00",
-            "html_url": "https://github.com/aliclub0x00"
-          },
-          "clone_url": "https://github.com/aliclub0x00/CVE-2025-55182-POC-NEXTJS.git"
         },
         {
           "id": 1111752774,
@@ -43821,23 +43821,42 @@
           "clone_url": "https://github.com/MammaniNelsonD/React2P4IM0Nshell.git"
         },
         {
-          "id": 1113972670,
-          "name": "Cerberus-React2Shell-Scanner-Exploit",
-          "full_name": "CerberusMrXi/Cerberus-React2Shell-Scanner-Exploit",
-          "html_url": "https://github.com/CerberusMrXi/Cerberus-React2Shell-Scanner-Exploit",
-          "description": "Elite exploitation toolkit for CVE-2025-55182 (React Server Components RCE). Async polymorphic payloads, advanced WAF/CDN bypass, proxy rotation, Shodan/Censys mass scan, auto-pwn + reverse shells, Nuclei templates, K8s lab \u0026 C2 dashboard. Authored by Sudeepa Wanigarathna – strictly for authorized red team and penetration testing.",
+          "id": 1112619711,
+          "name": "cve-2025-55182",
+          "full_name": "vulncheck-oss/cve-2025-55182",
+          "html_url": "https://github.com/vulncheck-oss/cve-2025-55182",
+          "description": "VulnCheck CVE-2025-55182 react2shell",
           "stargazers_count": 2,
-          "forks_count": 1,
-          "language": "Python",
-          "updated_at": "2026-08-22T18:26:21Z",
-          "pushed_at": "2026-08-22T18:24:27Z",
-          "created_at": "2025-12-10T18:09:08Z",
+          "forks_count": 0,
+          "language": "Go",
+          "updated_at": "2026-02-26T19:58:21Z",
+          "pushed_at": "2025-12-08T22:43:05Z",
+          "created_at": "2025-12-08T21:55:19Z",
           "topics": [],
           "owner": {
-            "login": "CerberusMrXi",
-            "html_url": "https://github.com/CerberusMrXi"
+            "login": "vulncheck-oss",
+            "html_url": "https://github.com/vulncheck-oss"
           },
-          "clone_url": "https://github.com/CerberusMrXi/Cerberus-React2Shell-Scanner-Exploit.git"
+          "clone_url": "https://github.com/vulncheck-oss/cve-2025-55182.git"
+        },
+        {
+          "id": 1111761743,
+          "name": "CVE-2025-55182-Scanner",
+          "full_name": "SainiONHacks/CVE-2025-55182-Scanner",
+          "html_url": "https://github.com/SainiONHacks/CVE-2025-55182-Scanner",
+          "description": "A standalone GUI tool to detect and demonstrate the **React Server Components Remote Code Execution (RCE)** vulnerability (CVE-2025-55182) in Next.js applications.",
+          "stargazers_count": 2,
+          "forks_count": 0,
+          "language": "",
+          "updated_at": "2025-12-11T16:11:24Z",
+          "pushed_at": "2025-12-07T15:40:37Z",
+          "created_at": "2025-12-07T15:35:01Z",
+          "topics": [],
+          "owner": {
+            "login": "SainiONHacks",
+            "html_url": "https://github.com/SainiONHacks"
+          },
+          "clone_url": "https://github.com/SainiONHacks/CVE-2025-55182-Scanner.git"
         },
         {
           "id": 1110645795,
@@ -43857,6 +43876,101 @@
             "html_url": "https://github.com/Rat5ak"
           },
           "clone_url": "https://github.com/Rat5ak/CVE-2025-55182-React2Shell-RCE-POC.git"
+        },
+        {
+          "id": 1114732179,
+          "name": "POC_react2shell_CVE-2025-55182",
+          "full_name": "Nkwenti-Severian-Ndongtsop/POC_react2shell_CVE-2025-55182",
+          "html_url": "https://github.com/Nkwenti-Severian-Ndongtsop/POC_react2shell_CVE-2025-55182",
+          "description": "",
+          "stargazers_count": 2,
+          "forks_count": 0,
+          "language": "Python",
+          "updated_at": "2026-03-13T22:09:49Z",
+          "pushed_at": "2025-12-18T11:25:20Z",
+          "created_at": "2025-12-11T20:01:26Z",
+          "topics": [],
+          "owner": {
+            "login": "Nkwenti-Severian-Ndongtsop",
+            "html_url": "https://github.com/Nkwenti-Severian-Ndongtsop"
+          },
+          "clone_url": "https://github.com/Nkwenti-Severian-Ndongtsop/POC_react2shell_CVE-2025-55182.git"
+        },
+        {
+          "id": 1115877231,
+          "name": "CHECK-CVE-2025-55182-AND-CVE-2025-66478",
+          "full_name": "mounta11n/CHECK-CVE-2025-55182-AND-CVE-2025-66478",
+          "html_url": "https://github.com/mounta11n/CHECK-CVE-2025-55182-AND-CVE-2025-66478",
+          "description": "Check if your server is affected by CVE-2025-55182 \u0026 CVE-2025-66478",
+          "stargazers_count": 2,
+          "forks_count": 0,
+          "language": "Shell",
+          "updated_at": "2026-11-29T00:43:55Z",
+          "pushed_at": "2025-12-13T21:42:15Z",
+          "created_at": "2025-12-13T18:28:21Z",
+          "topics": [],
+          "owner": {
+            "login": "mounta11n",
+            "html_url": "https://github.com/mounta11n"
+          },
+          "clone_url": "https://github.com/mounta11n/CHECK-CVE-2025-55182-AND-CVE-2025-66478.git"
+        },
+        {
+          "id": 1115826092,
+          "name": "React-Security-CVE-2025-55182-Exploit",
+          "full_name": "sangleshubham/React-Security-CVE-2025-55182-Exploit",
+          "html_url": "https://github.com/sangleshubham/React-Security-CVE-2025-55182-Exploit",
+          "description": "NodeJS-based exploit script and scanner for the React Server Components \"React2Shell\" vulnerability (CVE-2025-55182).",
+          "stargazers_count": 2,
+          "forks_count": 0,
+          "language": "JavaScript",
+          "updated_at": "2026-02-21T07:40:32Z",
+          "pushed_at": "2025-12-13T19:13:28Z",
+          "created_at": "2025-12-13T16:24:23Z",
+          "topics": [],
+          "owner": {
+            "login": "sangleshubham",
+            "html_url": "https://github.com/sangleshubham"
+          },
+          "clone_url": "https://github.com/sangleshubham/React-Security-CVE-2025-55182-Exploit.git"
+        },
+        {
+          "id": 1109938914,
+          "name": "React2Shell-Scanner",
+          "full_name": "CymulateResearch/React2Shell-Scanner",
+          "html_url": "https://github.com/CymulateResearch/React2Shell-Scanner",
+          "description": "React2Shell Scanner (CVE-2025-55182 \u0026 CVE-2025-66478)",
+          "stargazers_count": 2,
+          "forks_count": 0,
+          "language": "Python",
+          "updated_at": "2025-12-07T09:12:19Z",
+          "pushed_at": "2025-12-07T09:11:33Z",
+          "created_at": "2025-12-04T13:47:52Z",
+          "topics": [],
+          "owner": {
+            "login": "CymulateResearch",
+            "html_url": "https://github.com/CymulateResearch"
+          },
+          "clone_url": "https://github.com/CymulateResearch/React2Shell-Scanner.git"
+        },
+        {
+          "id": 1113972670,
+          "name": "Cerberus-React2Shell-Scanner-Exploit",
+          "full_name": "CerberusMrXi/Cerberus-React2Shell-Scanner-Exploit",
+          "html_url": "https://github.com/CerberusMrXi/Cerberus-React2Shell-Scanner-Exploit",
+          "description": "Elite exploitation toolkit for CVE-2025-55182 (React Server Components RCE). Async polymorphic payloads, advanced WAF/CDN bypass, proxy rotation, Shodan/Censys mass scan, auto-pwn + reverse shells, Nuclei templates, K8s lab \u0026 C2 dashboard. Authored by Sudeepa Wanigarathna – strictly for authorized red team and penetration testing.",
+          "stargazers_count": 2,
+          "forks_count": 1,
+          "language": "Python",
+          "updated_at": "2026-08-22T18:26:21Z",
+          "pushed_at": "2026-08-22T18:24:27Z",
+          "created_at": "2025-12-10T18:09:08Z",
+          "topics": [],
+          "owner": {
+            "login": "CerberusMrXi",
+            "html_url": "https://github.com/CerberusMrXi"
+          },
+          "clone_url": "https://github.com/CerberusMrXi/Cerberus-React2Shell-Scanner-Exploit.git"
         },
         {
           "id": 1118411585,
@@ -43911,25 +44025,6 @@
           "clone_url": "https://github.com/mantvmass/react2shell.git"
         },
         {
-          "id": 1109938914,
-          "name": "React2Shell-Scanner",
-          "full_name": "CymulateResearch/React2Shell-Scanner",
-          "html_url": "https://github.com/CymulateResearch/React2Shell-Scanner",
-          "description": "React2Shell Scanner (CVE-2025-55182 \u0026 CVE-2025-66478)",
-          "stargazers_count": 2,
-          "forks_count": 0,
-          "language": "Python",
-          "updated_at": "2025-12-07T09:12:19Z",
-          "pushed_at": "2025-12-07T09:11:33Z",
-          "created_at": "2025-12-04T13:47:52Z",
-          "topics": [],
-          "owner": {
-            "login": "CymulateResearch",
-            "html_url": "https://github.com/CymulateResearch"
-          },
-          "clone_url": "https://github.com/CymulateResearch/React2Shell-Scanner.git"
-        },
-        {
           "id": 1112217325,
           "name": "react2shell-scanner-CVE-2025-55182",
           "full_name": "Security-Phoenix-demo/react2shell-scanner-CVE-2025-55182",
@@ -43968,28 +44063,6 @@
           "clone_url": "https://github.com/guiimoraes/react2shell-evolved.git"
         },
         {
-          "id": 1120352922,
-          "name": "nextploiter",
-          "full_name": "vonuyvicoo/nextploiter",
-          "html_url": "https://github.com/vonuyvicoo/nextploiter",
-          "description": "NextJS exploiter for CVE-2025-55182 and more. ",
-          "stargazers_count": 2,
-          "forks_count": 0,
-          "language": "TypeScript",
-          "updated_at": "2026-11-21T00:07:46Z",
-          "pushed_at": "2026-01-23T22:18:28Z",
-          "created_at": "2025-12-21T02:57:28Z",
-          "topics": [
-            "nextjs",
-            "oclif"
-          ],
-          "owner": {
-            "login": "vonuyvicoo",
-            "html_url": "https://github.com/vonuyvicoo"
-          },
-          "clone_url": "https://github.com/vonuyvicoo/nextploiter.git"
-        },
-        {
           "id": 1113390318,
           "name": "react2shell",
           "full_name": "dr4xp/react2shell",
@@ -44024,67 +44097,26 @@
           "clone_url": "https://github.com/dr4xp/react2shell.git"
         },
         {
-          "id": 1116656228,
-          "name": "CVE-2025-55182",
-          "full_name": "subhdotsol/CVE-2025-55182",
-          "html_url": "https://github.com/subhdotsol/CVE-2025-55182",
-          "description": "This project provides a fully functional demonstration of CVE-2025-55182 (React2Shell) - a critical Remote Code Execution vulnerability in React Server Components and Next.js.",
+          "id": 1120352922,
+          "name": "nextploiter",
+          "full_name": "vonuyvicoo/nextploiter",
+          "html_url": "https://github.com/vonuyvicoo/nextploiter",
+          "description": "NextJS exploiter for CVE-2025-55182 and more. ",
           "stargazers_count": 2,
           "forks_count": 0,
-          "language": "Go",
-          "updated_at": "2025-12-15T18:17:32Z",
-          "pushed_at": "2025-12-15T08:33:33Z",
-          "created_at": "2025-12-15T07:35:35Z",
-          "topics": [],
-          "owner": {
-            "login": "subhdotsol",
-            "html_url": "https://github.com/subhdotsol"
-          },
-          "clone_url": "https://github.com/subhdotsol/CVE-2025-55182.git"
-        },
-        {
-          "id": 1112075616,
-          "name": "CVE-2025-55182",
-          "full_name": "LucasPDiniz/CVE-2025-55182",
-          "html_url": "https://github.com/LucasPDiniz/CVE-2025-55182",
-          "description": "React2Shell Vulnerability",
-          "stargazers_count": 2,
-          "forks_count": 0,
-          "language": "",
-          "updated_at": "2026-03-29T07:36:17Z",
-          "pushed_at": "2025-12-14T17:26:45Z",
-          "created_at": "2025-12-08T05:43:45Z",
+          "language": "TypeScript",
+          "updated_at": "2026-11-21T00:07:46Z",
+          "pushed_at": "2026-01-23T22:18:28Z",
+          "created_at": "2025-12-21T02:57:28Z",
           "topics": [
-            "cve-2025-55182",
             "nextjs",
-            "rce",
-            "react-native",
-            "vulnerability"
+            "oclif"
           ],
           "owner": {
-            "login": "LucasPDiniz",
-            "html_url": "https://github.com/LucasPDiniz"
+            "login": "vonuyvicoo",
+            "html_url": "https://github.com/vonuyvicoo"
           },
-          "clone_url": "https://github.com/LucasPDiniz/CVE-2025-55182.git"
-        },
-        {
-          "id": 1116149498,
-          "name": "React2Shell",
-          "full_name": "ProwlSec/React2Shell",
-          "html_url": "https://github.com/ProwlSec/React2Shell",
-          "description": "An advanced command-line framework for discovery, validation, and exploitation of  CVE-2025-55182 and CVE-2025-66478 affecting Next.js applications using React Server Components (RSC).",
-          "stargazers_count": 2,
-          "forks_count": 1,
-          "language": "Python",
-          "updated_at": "2026-11-24T07:25:32Z",
-          "pushed_at": "2025-12-14T10:02:50Z",
-          "created_at": "2025-12-14T09:52:41Z",
-          "topics": [],
-          "owner": {
-            "login": "ProwlSec",
-            "html_url": "https://github.com/ProwlSec"
-          },
-          "clone_url": "https://github.com/ProwlSec/React2Shell.git"
+          "clone_url": "https://github.com/vonuyvicoo/nextploiter.git"
         },
         {
           "id": 1111313296,
@@ -44136,30 +44168,6 @@
           "clone_url": "https://github.com/philparzer/nextjs-react2shell-detect.git"
         },
         {
-          "id": 1111211649,
-          "name": "react2shell-test-server",
-          "full_name": "fullhunt/react2shell-test-server",
-          "html_url": "https://github.com/fullhunt/react2shell-test-server",
-          "description": "A test server for demonstrating and testing React2Shell (CVE-2025-55182) vulnerability",
-          "stargazers_count": 2,
-          "forks_count": 2,
-          "language": "TypeScript",
-          "updated_at": "2026-06-05T07:12:01Z",
-          "pushed_at": "2025-12-06T13:51:45Z",
-          "created_at": "2025-12-06T13:51:23Z",
-          "topics": [
-            "cve-2025-55182",
-            "react",
-            "react2shell",
-            "web-security"
-          ],
-          "owner": {
-            "login": "fullhunt",
-            "html_url": "https://github.com/fullhunt"
-          },
-          "clone_url": "https://github.com/fullhunt/react2shell-test-server.git"
-        },
-        {
           "id": 1109640241,
           "name": "CVE-2025-55182-TOOLS",
           "full_name": "mingyisecurity-lab/CVE-2025-55182-TOOLS",
@@ -44198,6 +44206,30 @@
           "clone_url": "https://github.com/ZemarKhos/CVE-2025-55182-Exploit-PoC-Scanner.git"
         },
         {
+          "id": 1111211649,
+          "name": "react2shell-test-server",
+          "full_name": "fullhunt/react2shell-test-server",
+          "html_url": "https://github.com/fullhunt/react2shell-test-server",
+          "description": "A test server for demonstrating and testing React2Shell (CVE-2025-55182) vulnerability",
+          "stargazers_count": 2,
+          "forks_count": 2,
+          "language": "TypeScript",
+          "updated_at": "2026-06-05T07:12:01Z",
+          "pushed_at": "2025-12-06T13:51:45Z",
+          "created_at": "2025-12-06T13:51:23Z",
+          "topics": [
+            "cve-2025-55182",
+            "react",
+            "react2shell",
+            "web-security"
+          ],
+          "owner": {
+            "login": "fullhunt",
+            "html_url": "https://github.com/fullhunt"
+          },
+          "clone_url": "https://github.com/fullhunt/react2shell-test-server.git"
+        },
+        {
           "id": 1111062481,
           "name": "evilact",
           "full_name": "cypholab/evilact",
@@ -44217,23 +44249,48 @@
           "clone_url": "https://github.com/cypholab/evilact.git"
         },
         {
-          "id": 1111975134,
+          "id": 1116656228,
           "name": "CVE-2025-55182",
-          "full_name": "theman001/CVE-2025-55182",
-          "html_url": "https://github.com/theman001/CVE-2025-55182",
-          "description": "CVE-2025-55182 React RCE Test Program",
+          "full_name": "subhdotsol/CVE-2025-55182",
+          "html_url": "https://github.com/subhdotsol/CVE-2025-55182",
+          "description": "This project provides a fully functional demonstration of CVE-2025-55182 (React2Shell) - a critical Remote Code Execution vulnerability in React Server Components and Next.js.",
           "stargazers_count": 2,
           "forks_count": 0,
-          "language": "Shell",
-          "updated_at": "2026-06-26T00:38:21Z",
-          "pushed_at": "2026-06-26T00:38:17Z",
-          "created_at": "2025-12-08T01:01:55Z",
+          "language": "Go",
+          "updated_at": "2025-12-15T18:17:32Z",
+          "pushed_at": "2025-12-15T08:33:33Z",
+          "created_at": "2025-12-15T07:35:35Z",
           "topics": [],
           "owner": {
-            "login": "theman001",
-            "html_url": "https://github.com/theman001"
+            "login": "subhdotsol",
+            "html_url": "https://github.com/subhdotsol"
           },
-          "clone_url": "https://github.com/theman001/CVE-2025-55182.git"
+          "clone_url": "https://github.com/subhdotsol/CVE-2025-55182.git"
+        },
+        {
+          "id": 1112075616,
+          "name": "CVE-2025-55182",
+          "full_name": "LucasPDiniz/CVE-2025-55182",
+          "html_url": "https://github.com/LucasPDiniz/CVE-2025-55182",
+          "description": "React2Shell Vulnerability",
+          "stargazers_count": 2,
+          "forks_count": 0,
+          "language": "",
+          "updated_at": "2026-03-29T07:36:17Z",
+          "pushed_at": "2025-12-14T17:26:45Z",
+          "created_at": "2025-12-08T05:43:45Z",
+          "topics": [
+            "cve-2025-55182",
+            "nextjs",
+            "rce",
+            "react-native",
+            "vulnerability"
+          ],
+          "owner": {
+            "login": "LucasPDiniz",
+            "html_url": "https://github.com/LucasPDiniz"
+          },
+          "clone_url": "https://github.com/LucasPDiniz/CVE-2025-55182.git"
         },
         {
           "id": 1110472099,
@@ -44255,44 +44312,6 @@
           "clone_url": "https://github.com/hoosin/CVE-2025-55182.git"
         },
         {
-          "id": 1114293013,
-          "name": "CVE-2025-55182-EXP",
-          "full_name": "LC-pro/CVE-2025-55182-EXP",
-          "html_url": "https://github.com/LC-pro/CVE-2025-55182-EXP",
-          "description": "",
-          "stargazers_count": 2,
-          "forks_count": 0,
-          "language": "Python",
-          "updated_at": "2026-05-27T09:56:42Z",
-          "pushed_at": "2025-12-11T07:09:21Z",
-          "created_at": "2025-12-11T07:01:15Z",
-          "topics": [],
-          "owner": {
-            "login": "LC-pro",
-            "html_url": "https://github.com/LC-pro"
-          },
-          "clone_url": "https://github.com/LC-pro/CVE-2025-55182-EXP.git"
-        },
-        {
-          "id": 1114732179,
-          "name": "POC_react2shell_CVE-2025-55182",
-          "full_name": "Nkwenti-Severian-Ndongtsop/POC_react2shell_CVE-2025-55182",
-          "html_url": "https://github.com/Nkwenti-Severian-Ndongtsop/POC_react2shell_CVE-2025-55182",
-          "description": "",
-          "stargazers_count": 2,
-          "forks_count": 0,
-          "language": "Python",
-          "updated_at": "2026-03-13T22:09:49Z",
-          "pushed_at": "2025-12-18T11:25:20Z",
-          "created_at": "2025-12-11T20:01:26Z",
-          "topics": [],
-          "owner": {
-            "login": "Nkwenti-Severian-Ndongtsop",
-            "html_url": "https://github.com/Nkwenti-Severian-Ndongtsop"
-          },
-          "clone_url": "https://github.com/Nkwenti-Severian-Ndongtsop/POC_react2shell_CVE-2025-55182.git"
-        },
-        {
           "id": 1109842202,
           "name": "React2shell-CVE-2025-55182-checker",
           "full_name": "oways/React2shell-CVE-2025-55182-checker",
@@ -44312,23 +44331,23 @@
           "clone_url": "https://github.com/oways/React2shell-CVE-2025-55182-checker.git"
         },
         {
-          "id": 1112619711,
-          "name": "cve-2025-55182",
-          "full_name": "vulncheck-oss/cve-2025-55182",
-          "html_url": "https://github.com/vulncheck-oss/cve-2025-55182",
-          "description": "VulnCheck CVE-2025-55182 react2shell",
+          "id": 1116149498,
+          "name": "React2Shell",
+          "full_name": "ProwlSec/React2Shell",
+          "html_url": "https://github.com/ProwlSec/React2Shell",
+          "description": "An advanced command-line framework for discovery, validation, and exploitation of  CVE-2025-55182 and CVE-2025-66478 affecting Next.js applications using React Server Components (RSC).",
           "stargazers_count": 2,
-          "forks_count": 0,
-          "language": "Go",
-          "updated_at": "2026-02-26T19:58:21Z",
-          "pushed_at": "2025-12-08T22:43:05Z",
-          "created_at": "2025-12-08T21:55:19Z",
+          "forks_count": 1,
+          "language": "Python",
+          "updated_at": "2026-11-24T07:25:32Z",
+          "pushed_at": "2025-12-14T10:02:50Z",
+          "created_at": "2025-12-14T09:52:41Z",
           "topics": [],
           "owner": {
-            "login": "vulncheck-oss",
-            "html_url": "https://github.com/vulncheck-oss"
+            "login": "ProwlSec",
+            "html_url": "https://github.com/ProwlSec"
           },
-          "clone_url": "https://github.com/vulncheck-oss/cve-2025-55182.git"
+          "clone_url": "https://github.com/ProwlSec/React2Shell.git"
         },
         {
           "id": 1109696160,
@@ -44350,23 +44369,42 @@
           "clone_url": "https://github.com/sudo-Yangziran/CVE-2025-55182POC.git"
         },
         {
-          "id": 1115826092,
-          "name": "React-Security-CVE-2025-55182-Exploit",
-          "full_name": "sangleshubham/React-Security-CVE-2025-55182-Exploit",
-          "html_url": "https://github.com/sangleshubham/React-Security-CVE-2025-55182-Exploit",
-          "description": "NodeJS-based exploit script and scanner for the React Server Components \"React2Shell\" vulnerability (CVE-2025-55182).",
+          "id": 1111975134,
+          "name": "CVE-2025-55182",
+          "full_name": "theman001/CVE-2025-55182",
+          "html_url": "https://github.com/theman001/CVE-2025-55182",
+          "description": "CVE-2025-55182 React RCE Test Program",
           "stargazers_count": 2,
           "forks_count": 0,
-          "language": "JavaScript",
-          "updated_at": "2026-02-21T07:40:32Z",
-          "pushed_at": "2025-12-13T19:13:28Z",
-          "created_at": "2025-12-13T16:24:23Z",
+          "language": "Shell",
+          "updated_at": "2026-06-26T00:38:21Z",
+          "pushed_at": "2026-06-26T00:38:17Z",
+          "created_at": "2025-12-08T01:01:55Z",
           "topics": [],
           "owner": {
-            "login": "sangleshubham",
-            "html_url": "https://github.com/sangleshubham"
+            "login": "theman001",
+            "html_url": "https://github.com/theman001"
           },
-          "clone_url": "https://github.com/sangleshubham/React-Security-CVE-2025-55182-Exploit.git"
+          "clone_url": "https://github.com/theman001/CVE-2025-55182.git"
+        },
+        {
+          "id": 1114293013,
+          "name": "CVE-2025-55182-EXP",
+          "full_name": "LC-pro/CVE-2025-55182-EXP",
+          "html_url": "https://github.com/LC-pro/CVE-2025-55182-EXP",
+          "description": "",
+          "stargazers_count": 2,
+          "forks_count": 0,
+          "language": "Python",
+          "updated_at": "2026-05-27T09:56:42Z",
+          "pushed_at": "2025-12-11T07:09:21Z",
+          "created_at": "2025-12-11T07:01:15Z",
+          "topics": [],
+          "owner": {
+            "login": "LC-pro",
+            "html_url": "https://github.com/LC-pro"
+          },
+          "clone_url": "https://github.com/LC-pro/CVE-2025-55182-EXP.git"
         },
         {
           "id": 1110856080,
@@ -44388,66 +44426,23 @@
           "clone_url": "https://github.com/kindone09/CVE-2025-55182.git"
         },
         {
-          "id": 1111761743,
-          "name": "CVE-2025-55182-Scanner",
-          "full_name": "SainiONHacks/CVE-2025-55182-Scanner",
-          "html_url": "https://github.com/SainiONHacks/CVE-2025-55182-Scanner",
-          "description": "A standalone GUI tool to detect and demonstrate the **React Server Components Remote Code Execution (RCE)** vulnerability (CVE-2025-55182) in Next.js applications.",
-          "stargazers_count": 2,
-          "forks_count": 0,
-          "language": "",
-          "updated_at": "2025-12-11T16:11:24Z",
-          "pushed_at": "2025-12-07T15:40:37Z",
-          "created_at": "2025-12-07T15:35:01Z",
+          "id": 1114223611,
+          "name": "PunchingBag-for-React2Shell",
+          "full_name": "Machine-farmer/PunchingBag-for-React2Shell",
+          "html_url": "https://github.com/Machine-farmer/PunchingBag-for-React2Shell",
+          "description": "Intentionally vulnerable Next.js app for CVE-2025-55182 security research and CTF challenges",
+          "stargazers_count": 1,
+          "forks_count": 1,
+          "language": "JavaScript",
+          "updated_at": "2026-01-18T15:24:46Z",
+          "pushed_at": "2025-12-22T05:08:24Z",
+          "created_at": "2025-12-11T04:30:33Z",
           "topics": [],
           "owner": {
-            "login": "SainiONHacks",
-            "html_url": "https://github.com/SainiONHacks"
+            "login": "Machine-farmer",
+            "html_url": "https://github.com/Machine-farmer"
           },
-          "clone_url": "https://github.com/SainiONHacks/CVE-2025-55182-Scanner.git"
-        },
-        {
-          "id": 1110776981,
-          "name": "react2shell",
-          "full_name": "xkey8/react2shell",
-          "html_url": "https://github.com/xkey8/react2shell",
-          "description": "PoC for React2Shell (CVE-2025-55182)",
-          "stargazers_count": 1,
-          "forks_count": 0,
-          "language": "Python",
-          "updated_at": "2025-12-07T13:48:24Z",
-          "pushed_at": "2025-12-07T13:48:21Z",
-          "created_at": "2025-12-05T17:47:27Z",
-          "topics": [
-            "cve",
-            "cve-2025-55182",
-            "cve-2025-66478",
-            "react2shell"
-          ],
-          "owner": {
-            "login": "xkey8",
-            "html_url": "https://github.com/xkey8"
-          },
-          "clone_url": "https://github.com/xkey8/react2shell.git"
-        },
-        {
-          "id": 1112406626,
-          "name": "ReactNext2Shell",
-          "full_name": "FurkanKAYAPINAR/ReactNext2Shell",
-          "html_url": "https://github.com/FurkanKAYAPINAR/ReactNext2Shell",
-          "description": "CVE-2025-55182 and CVE-2025-66478",
-          "stargazers_count": 1,
-          "forks_count": 0,
-          "language": "Python",
-          "updated_at": "2025-12-10T11:34:34Z",
-          "pushed_at": "2025-12-10T11:34:30Z",
-          "created_at": "2025-12-08T15:26:43Z",
-          "topics": [],
-          "owner": {
-            "login": "FurkanKAYAPINAR",
-            "html_url": "https://github.com/FurkanKAYAPINAR"
-          },
-          "clone_url": "https://github.com/FurkanKAYAPINAR/ReactNext2Shell.git"
+          "clone_url": "https://github.com/Machine-farmer/PunchingBag-for-React2Shell.git"
         },
         {
           "id": 1111608526,
@@ -44467,25 +44462,6 @@
             "html_url": "https://github.com/UmmItKin"
           },
           "clone_url": "https://github.com/UmmItKin/CVE-2025-55182-PoC.git"
-        },
-        {
-          "id": 1116209194,
-          "name": "CVE-2025-55182",
-          "full_name": "VVVI5HNU/CVE-2025-55182",
-          "html_url": "https://github.com/VVVI5HNU/CVE-2025-55182",
-          "description": "Proof-of-Concept for CVE-2025-55182, a critical unauthenticated RCE in React Server Components.",
-          "stargazers_count": 1,
-          "forks_count": 0,
-          "language": "Python",
-          "updated_at": "2026-01-06T06:24:06Z",
-          "pushed_at": "2025-12-14T13:12:03Z",
-          "created_at": "2025-12-14T12:23:11Z",
-          "topics": [],
-          "owner": {
-            "login": "VVVI5HNU",
-            "html_url": "https://github.com/VVVI5HNU"
-          },
-          "clone_url": "https://github.com/VVVI5HNU/CVE-2025-55182.git"
         },
         {
           "id": 1113626222,
@@ -44526,25 +44502,6 @@
           "clone_url": "https://github.com/sun977/CVE-2025-55182.git"
         },
         {
-          "id": 1114223611,
-          "name": "PunchingBag-for-React2Shell",
-          "full_name": "Machine-farmer/PunchingBag-for-React2Shell",
-          "html_url": "https://github.com/Machine-farmer/PunchingBag-for-React2Shell",
-          "description": "Intentionally vulnerable Next.js app for CVE-2025-55182 security research and CTF challenges",
-          "stargazers_count": 1,
-          "forks_count": 1,
-          "language": "JavaScript",
-          "updated_at": "2026-01-18T15:24:46Z",
-          "pushed_at": "2025-12-22T05:08:24Z",
-          "created_at": "2025-12-11T04:30:33Z",
-          "topics": [],
-          "owner": {
-            "login": "Machine-farmer",
-            "html_url": "https://github.com/Machine-farmer"
-          },
-          "clone_url": "https://github.com/Machine-farmer/PunchingBag-for-React2Shell.git"
-        },
-        {
           "id": 1112189673,
           "name": "CVE-2025-55182",
           "full_name": "0xsj/CVE-2025-55182",
@@ -44562,6 +44519,55 @@
             "html_url": "https://github.com/0xsj"
           },
           "clone_url": "https://github.com/0xsj/CVE-2025-55182.git"
+        },
+        {
+          "id": 1114784521,
+          "name": "react2shell-burp",
+          "full_name": "j0lt-github/react2shell-burp",
+          "html_url": "https://github.com/j0lt-github/react2shell-burp",
+          "description": "Burp Suite extension for identifying the React Server Components unsafe deserialization vulnerability (React2Shell / CVE-2025-55182). It provides a focused UI tab, context-menu actions, active-scanner integration, and optional Burp Collaborator confirmation.",
+          "stargazers_count": 1,
+          "forks_count": 2,
+          "language": "Java",
+          "updated_at": "2026-10-18T19:45:37Z",
+          "pushed_at": "2026-10-18T19:45:36Z",
+          "created_at": "2025-12-11T22:05:27Z",
+          "topics": [],
+          "owner": {
+            "login": "j0lt-github",
+            "html_url": "https://github.com/j0lt-github"
+          },
+          "clone_url": "https://github.com/j0lt-github/react2shell-burp.git"
+        },
+        {
+          "id": 1113309572,
+          "name": "React2Shell-CVE-2025-55182",
+          "full_name": "ihsansencan/React2Shell-CVE-2025-55182",
+          "html_url": "https://github.com/ihsansencan/React2Shell-CVE-2025-55182",
+          "description": "* React2Shell-CVE-2025-55182",
+          "stargazers_count": 1,
+          "forks_count": 0,
+          "language": "JavaScript",
+          "updated_at": "2026-01-12T23:09:27Z",
+          "pushed_at": "2025-12-09T19:58:27Z",
+          "created_at": "2025-12-09T19:57:02Z",
+          "topics": [
+            "cve-2025-55182",
+            "cve-2025-66478",
+            "cybersecurity",
+            "docker",
+            "hacking",
+            "nextjs",
+            "reach2shell",
+            "react",
+            "react2",
+            "vulnerability"
+          ],
+          "owner": {
+            "login": "ihsansencan",
+            "html_url": "https://github.com/ihsansencan"
+          },
+          "clone_url": "https://github.com/ihsansencan/React2Shell-CVE-2025-55182.git"
         },
         {
           "id": 1111479808,
@@ -44609,34 +44615,23 @@
           "clone_url": "https://github.com/Qixinlee/CVE-2025-55182-Scanner.git"
         },
         {
-          "id": 1113309572,
-          "name": "React2Shell-CVE-2025-55182",
-          "full_name": "ihsansencan/React2Shell-CVE-2025-55182",
-          "html_url": "https://github.com/ihsansencan/React2Shell-CVE-2025-55182",
-          "description": "* React2Shell-CVE-2025-55182",
+          "id": 1114044589,
+          "name": "CVE-2025-55182",
+          "full_name": "J4ck3LSyN-Gen2/CVE-2025-55182",
+          "html_url": "https://github.com/J4ck3LSyN-Gen2/CVE-2025-55182",
+          "description": "A simple toolkit to validate, exploit \u0026 gain an interactive shell via the react2Shell Next.js RCE.",
           "stargazers_count": 1,
-          "forks_count": 0,
-          "language": "JavaScript",
-          "updated_at": "2026-01-12T23:09:27Z",
-          "pushed_at": "2025-12-09T19:58:27Z",
-          "created_at": "2025-12-09T19:57:02Z",
-          "topics": [
-            "cve-2025-55182",
-            "cve-2025-66478",
-            "cybersecurity",
-            "docker",
-            "hacking",
-            "nextjs",
-            "reach2shell",
-            "react",
-            "react2",
-            "vulnerability"
-          ],
+          "forks_count": 1,
+          "language": "Python",
+          "updated_at": "2026-10-22T10:45:17Z",
+          "pushed_at": "2026-03-21T12:43:05Z",
+          "created_at": "2025-12-10T20:25:51Z",
+          "topics": [],
           "owner": {
-            "login": "ihsansencan",
-            "html_url": "https://github.com/ihsansencan"
+            "login": "J4ck3LSyN-Gen2",
+            "html_url": "https://github.com/J4ck3LSyN-Gen2"
           },
-          "clone_url": "https://github.com/ihsansencan/React2Shell-CVE-2025-55182.git"
+          "clone_url": "https://github.com/J4ck3LSyN-Gen2/CVE-2025-55182.git"
         },
         {
           "id": 1111418140,
@@ -44658,23 +44653,23 @@
           "clone_url": "https://github.com/sohaibeb/CVE-2025-55182.git"
         },
         {
-          "id": 1114784521,
-          "name": "react2shell-burp",
-          "full_name": "j0lt-github/react2shell-burp",
-          "html_url": "https://github.com/j0lt-github/react2shell-burp",
-          "description": "Burp Suite extension for identifying the React Server Components unsafe deserialization vulnerability (React2Shell / CVE-2025-55182). It provides a focused UI tab, context-menu actions, active-scanner integration, and optional Burp Collaborator confirmation.",
+          "id": 1120138291,
+          "name": "React2Shell-CVE-Lab",
+          "full_name": "xxxTectationxxx/React2Shell-CVE-Lab",
+          "html_url": "https://github.com/xxxTectationxxx/React2Shell-CVE-Lab",
+          "description": "A self-hosted vulnerable Next.js environment running on Docker for simulating CVE-2025-55182. Built for educational security research and CTF practice.",
           "stargazers_count": 1,
-          "forks_count": 2,
-          "language": "Java",
-          "updated_at": "2026-10-18T19:45:37Z",
-          "pushed_at": "2026-10-18T19:45:36Z",
-          "created_at": "2025-12-11T22:05:27Z",
+          "forks_count": 0,
+          "language": "",
+          "updated_at": "2025-12-21T00:11:37Z",
+          "pushed_at": "2025-12-20T18:08:04Z",
+          "created_at": "2025-12-20T15:11:44Z",
           "topics": [],
           "owner": {
-            "login": "j0lt-github",
-            "html_url": "https://github.com/j0lt-github"
+            "login": "xxxTectationxxx",
+            "html_url": "https://github.com/xxxTectationxxx"
           },
-          "clone_url": "https://github.com/j0lt-github/react2shell-burp.git"
+          "clone_url": "https://github.com/xxxTectationxxx/React2Shell-CVE-Lab.git"
         },
         {
           "id": 1111337524,
@@ -44696,42 +44691,23 @@
           "clone_url": "https://github.com/0xN7y/CVE-2025-55182.git"
         },
         {
-          "id": 1115877231,
-          "name": "CHECK-CVE-2025-55182-AND-CVE-2025-66478",
-          "full_name": "mounta11n/CHECK-CVE-2025-55182-AND-CVE-2025-66478",
-          "html_url": "https://github.com/mounta11n/CHECK-CVE-2025-55182-AND-CVE-2025-66478",
-          "description": "Check if your server is affected by CVE-2025-55182 \u0026 CVE-2025-66478",
+          "id": 1119511009,
+          "name": "CVE-2025-55182-Toolbox",
+          "full_name": "lamaper/CVE-2025-55182-Toolbox",
+          "html_url": "https://github.com/lamaper/CVE-2025-55182-Toolbox",
+          "description": "",
           "stargazers_count": 1,
           "forks_count": 0,
-          "language": "Shell",
-          "updated_at": "2025-12-13T23:41:25Z",
-          "pushed_at": "2025-12-13T21:42:15Z",
-          "created_at": "2025-12-13T18:28:21Z",
-          "topics": [],
-          "owner": {
-            "login": "mounta11n",
-            "html_url": "https://github.com/mounta11n"
-          },
-          "clone_url": "https://github.com/mounta11n/CHECK-CVE-2025-55182-AND-CVE-2025-66478.git"
-        },
-        {
-          "id": 1114044589,
-          "name": "CVE-2025-55182",
-          "full_name": "J4ck3LSyN-Gen2/CVE-2025-55182",
-          "html_url": "https://github.com/J4ck3LSyN-Gen2/CVE-2025-55182",
-          "description": "A simple toolkit to validate, exploit \u0026 gain an interactive shell via the react2Shell Next.js RCE.",
-          "stargazers_count": 1,
-          "forks_count": 1,
           "language": "Python",
-          "updated_at": "2026-10-22T10:45:17Z",
-          "pushed_at": "2026-03-21T12:43:05Z",
-          "created_at": "2025-12-10T20:25:51Z",
+          "updated_at": "2025-12-28T07:52:44Z",
+          "pushed_at": "2025-12-19T11:42:53Z",
+          "created_at": "2025-12-19T11:40:01Z",
           "topics": [],
           "owner": {
-            "login": "J4ck3LSyN-Gen2",
-            "html_url": "https://github.com/J4ck3LSyN-Gen2"
+            "login": "lamaper",
+            "html_url": "https://github.com/lamaper"
           },
-          "clone_url": "https://github.com/J4ck3LSyN-Gen2/CVE-2025-55182.git"
+          "clone_url": "https://github.com/lamaper/CVE-2025-55182-Toolbox.git"
         },
         {
           "id": 1112981900,
@@ -44751,6 +44727,25 @@
             "html_url": "https://github.com/keshavyaduvans"
           },
           "clone_url": "https://github.com/keshavyaduvans/cve-2025-55182.git"
+        },
+        {
+          "id": 1110969924,
+          "name": "ore_react2shell_scanner",
+          "full_name": "rapticore/ore_react2shell_scanner",
+          "html_url": "https://github.com/rapticore/ore_react2shell_scanner",
+          "description": "CVE-2025-55182 (React2Shell) Scanner",
+          "stargazers_count": 1,
+          "forks_count": 0,
+          "language": "Python",
+          "updated_at": "2026-08-31T13:38:51Z",
+          "pushed_at": "2026-03-06T05:27:24Z",
+          "created_at": "2025-12-06T02:39:40Z",
+          "topics": [],
+          "owner": {
+            "login": "rapticore",
+            "html_url": "https://github.com/rapticore"
+          },
+          "clone_url": "https://github.com/rapticore/ore_react2shell_scanner.git"
         },
         {
           "id": 1111251466,
@@ -44781,25 +44776,6 @@
           "clone_url": "https://github.com/alessiodos/react2shell-scanner.git"
         },
         {
-          "id": 1120138291,
-          "name": "React2Shell-CVE-Lab",
-          "full_name": "xxxTectationxxx/React2Shell-CVE-Lab",
-          "html_url": "https://github.com/xxxTectationxxx/React2Shell-CVE-Lab",
-          "description": "A self-hosted vulnerable Next.js environment running on Docker for simulating CVE-2025-55182. Built for educational security research and CTF practice.",
-          "stargazers_count": 1,
-          "forks_count": 0,
-          "language": "",
-          "updated_at": "2025-12-21T00:11:37Z",
-          "pushed_at": "2025-12-20T18:08:04Z",
-          "created_at": "2025-12-20T15:11:44Z",
-          "topics": [],
-          "owner": {
-            "login": "xxxTectationxxx",
-            "html_url": "https://github.com/xxxTectationxxx"
-          },
-          "clone_url": "https://github.com/xxxTectationxxx/React2Shell-CVE-Lab.git"
-        },
-        {
           "id": 1112867275,
           "name": "CVE-2025-55182-React2Shell",
           "full_name": "rsch-io/CVE-2025-55182-React2Shell",
@@ -44825,23 +44801,32 @@
           "clone_url": "https://github.com/rsch-io/CVE-2025-55182-React2Shell.git"
         },
         {
-          "id": 1119511009,
-          "name": "CVE-2025-55182-Toolbox",
-          "full_name": "lamaper/CVE-2025-55182-Toolbox",
-          "html_url": "https://github.com/lamaper/CVE-2025-55182-Toolbox",
-          "description": "",
+          "id": 1110470458,
+          "name": "CVE-2025-55182-react2shell",
+          "full_name": "Saturate/CVE-2025-55182-react2shell",
+          "html_url": "https://github.com/Saturate/CVE-2025-55182-react2shell",
+          "description": "A bash scanner for detecting CVE-2025-55182 vulnerability in Next.js applications. And a PoC nodejs script",
           "stargazers_count": 1,
           "forks_count": 0,
-          "language": "Python",
-          "updated_at": "2025-12-28T07:52:44Z",
-          "pushed_at": "2025-12-19T11:42:53Z",
-          "created_at": "2025-12-19T11:40:01Z",
-          "topics": [],
+          "language": "JavaScript",
+          "updated_at": "2026-07-16T13:34:07Z",
+          "pushed_at": "2026-07-16T13:33:04Z",
+          "created_at": "2025-12-05T08:40:18Z",
+          "topics": [
+            "bash-script",
+            "cve-2025-55182",
+            "cve-2025-66478",
+            "nextjs",
+            "react2shell",
+            "react2shell-exploitation",
+            "react2shell-exploitation-tool",
+            "security-tools"
+          ],
           "owner": {
-            "login": "lamaper",
-            "html_url": "https://github.com/lamaper"
+            "login": "Saturate",
+            "html_url": "https://github.com/Saturate"
           },
-          "clone_url": "https://github.com/lamaper/CVE-2025-55182-Toolbox.git"
+          "clone_url": "https://github.com/Saturate/CVE-2025-55182-react2shell.git"
         },
         {
           "id": 1112782080,
@@ -44912,72 +44897,6 @@
           "clone_url": "https://github.com/ancs21/react2shell-scanner-rust.git"
         },
         {
-          "id": 1110969924,
-          "name": "ore_react2shell_scanner",
-          "full_name": "rapticore/ore_react2shell_scanner",
-          "html_url": "https://github.com/rapticore/ore_react2shell_scanner",
-          "description": "CVE-2025-55182 (React2Shell) Scanner",
-          "stargazers_count": 1,
-          "forks_count": 0,
-          "language": "Python",
-          "updated_at": "2026-08-31T13:38:51Z",
-          "pushed_at": "2026-03-06T05:27:24Z",
-          "created_at": "2025-12-06T02:39:40Z",
-          "topics": [],
-          "owner": {
-            "login": "rapticore",
-            "html_url": "https://github.com/rapticore"
-          },
-          "clone_url": "https://github.com/rapticore/ore_react2shell_scanner.git"
-        },
-        {
-          "id": 1110470458,
-          "name": "CVE-2025-55182-react2shell",
-          "full_name": "Saturate/CVE-2025-55182-react2shell",
-          "html_url": "https://github.com/Saturate/CVE-2025-55182-react2shell",
-          "description": "A bash scanner for detecting CVE-2025-55182 vulnerability in Next.js applications. And a PoC nodejs script",
-          "stargazers_count": 1,
-          "forks_count": 0,
-          "language": "JavaScript",
-          "updated_at": "2026-07-16T13:34:07Z",
-          "pushed_at": "2026-07-16T13:33:04Z",
-          "created_at": "2025-12-05T08:40:18Z",
-          "topics": [
-            "bash-script",
-            "cve-2025-55182",
-            "cve-2025-66478",
-            "nextjs",
-            "react2shell",
-            "react2shell-exploitation",
-            "react2shell-exploitation-tool",
-            "security-tools"
-          ],
-          "owner": {
-            "login": "Saturate",
-            "html_url": "https://github.com/Saturate"
-          },
-          "clone_url": "https://github.com/Saturate/CVE-2025-55182-react2shell.git"
-        },
-        {
-          "id": 1112620187,
-          "name": "react2shell-scanner",
-          "full_name": "Shield-Cyber/react2shell-scanner",
-          "html_url": "https://github.com/Shield-Cyber/react2shell-scanner",
-          "description": "Scanner to detect the presence of CVE-2025-55182 \u0026 CVE-2025-66478 on targeted web services.",
-          "stargazers_count": 1,
-          "forks_count": 0,
-          "language": "Python",
-          "updated_at": "2026-01-28T04:54:50Z",
-          "pushed_at": "2025-12-08T22:02:10Z",
-          "created_at": "2025-12-08T21:56:29Z",
-          "topics": [],
-          "owner": {
-            "login": "Shield-Cyber",
-            "html_url": "https://github.com/Shield-Cyber"
-          },
-          "clone_url": "https://github.com/Shield-Cyber/react2shell-scanner.git"
-        },
-        {
           "id": 1110251242,
           "name": "CVE-2025-55182-Dockerized",
           "full_name": "clevernyyyy/CVE-2025-55182-Dockerized",
@@ -45014,6 +44933,82 @@
             "html_url": "https://github.com/Y3B3L4Y3"
           },
           "clone_url": "https://github.com/Y3B3L4Y3/CVE-2025-55182-test.git"
+        },
+        {
+          "id": 1112620187,
+          "name": "react2shell-scanner",
+          "full_name": "Shield-Cyber/react2shell-scanner",
+          "html_url": "https://github.com/Shield-Cyber/react2shell-scanner",
+          "description": "Scanner to detect the presence of CVE-2025-55182 \u0026 CVE-2025-66478 on targeted web services.",
+          "stargazers_count": 1,
+          "forks_count": 0,
+          "language": "Python",
+          "updated_at": "2026-01-28T04:54:50Z",
+          "pushed_at": "2025-12-08T22:02:10Z",
+          "created_at": "2025-12-08T21:56:29Z",
+          "topics": [],
+          "owner": {
+            "login": "Shield-Cyber",
+            "html_url": "https://github.com/Shield-Cyber"
+          },
+          "clone_url": "https://github.com/Shield-Cyber/react2shell-scanner.git"
+        },
+        {
+          "id": 1110584648,
+          "name": "CVE-2025-55182-analysis",
+          "full_name": "Airis101/CVE-2025-55182-analysis",
+          "html_url": "https://github.com/Airis101/CVE-2025-55182-analysis",
+          "description": "浅谈React Server Components RCE 漏洞分析",
+          "stargazers_count": 1,
+          "forks_count": 0,
+          "language": "",
+          "updated_at": "2026-02-26T08:10:46Z",
+          "pushed_at": "2026-02-26T08:10:43Z",
+          "created_at": "2025-12-05T12:16:14Z",
+          "topics": [],
+          "owner": {
+            "login": "Airis101",
+            "html_url": "https://github.com/Airis101"
+          },
+          "clone_url": "https://github.com/Airis101/CVE-2025-55182-analysis.git"
+        },
+        {
+          "id": 1114865333,
+          "name": "CVE-2025-55182-MassPayloadAttack",
+          "full_name": "IrsyadSEC/CVE-2025-55182-MassPayloadAttack",
+          "html_url": "https://github.com/IrsyadSEC/CVE-2025-55182-MassPayloadAttack",
+          "description": "CVE-2025-55182 payload",
+          "stargazers_count": 1,
+          "forks_count": 2,
+          "language": "Shell",
+          "updated_at": "2025-12-12T13:31:07Z",
+          "pushed_at": "2025-12-12T10:55:56Z",
+          "created_at": "2025-12-12T02:13:20Z",
+          "topics": [],
+          "owner": {
+            "login": "IrsyadSEC",
+            "html_url": "https://github.com/IrsyadSEC"
+          },
+          "clone_url": "https://github.com/IrsyadSEC/CVE-2025-55182-MassPayloadAttack.git"
+        },
+        {
+          "id": 1123454788,
+          "name": "React-Server-Components-Remote-Code-Execution-CVE-2025-55182-",
+          "full_name": "kanyokoo/React-Server-Components-Remote-Code-Execution-CVE-2025-55182-",
+          "html_url": "https://github.com/kanyokoo/React-Server-Components-Remote-Code-Execution-CVE-2025-55182-",
+          "description": "script to help solve the lab on hackviser covering (CVE-2025-55182)",
+          "stargazers_count": 1,
+          "forks_count": 0,
+          "language": "Python",
+          "updated_at": "2025-12-29T15:42:55Z",
+          "pushed_at": "2025-12-26T23:02:55Z",
+          "created_at": "2025-12-26T22:58:53Z",
+          "topics": [],
+          "owner": {
+            "login": "kanyokoo",
+            "html_url": "https://github.com/kanyokoo"
+          },
+          "clone_url": "https://github.com/kanyokoo/React-Server-Components-Remote-Code-Execution-CVE-2025-55182-.git"
         },
         {
           "id": 1110742735,
@@ -45054,23 +45049,25 @@
           "clone_url": "https://github.com/ceortiz33/CVE-2025-55182.git"
         },
         {
-          "id": 1114865333,
-          "name": "CVE-2025-55182-MassPayloadAttack",
-          "full_name": "IrsyadSEC/CVE-2025-55182-MassPayloadAttack",
-          "html_url": "https://github.com/IrsyadSEC/CVE-2025-55182-MassPayloadAttack",
-          "description": "CVE-2025-55182 payload",
+          "id": 1111118297,
+          "name": "React2Shell",
+          "full_name": "I3r1h0n/React2Shell",
+          "html_url": "https://github.com/I3r1h0n/React2Shell",
+          "description": "My research on CVE-2025-55182",
           "stargazers_count": 1,
-          "forks_count": 2,
-          "language": "Shell",
-          "updated_at": "2025-12-12T13:31:07Z",
-          "pushed_at": "2025-12-12T10:55:56Z",
-          "created_at": "2025-12-12T02:13:20Z",
-          "topics": [],
+          "forks_count": 0,
+          "language": "TypeScript",
+          "updated_at": "2026-11-11T00:32:51Z",
+          "pushed_at": "2025-12-08T16:58:03Z",
+          "created_at": "2025-12-06T10:02:32Z",
+          "topics": [
+            "cve-2025-55182"
+          ],
           "owner": {
-            "login": "IrsyadSEC",
-            "html_url": "https://github.com/IrsyadSEC"
+            "login": "I3r1h0n",
+            "html_url": "https://github.com/I3r1h0n"
           },
-          "clone_url": "https://github.com/IrsyadSEC/CVE-2025-55182-MassPayloadAttack.git"
+          "clone_url": "https://github.com/I3r1h0n/React2Shell.git"
         },
         {
           "id": 1110705797,
@@ -45111,27 +45108,6 @@
           "clone_url": "https://github.com/Atlantis02-sec/Vulnerability-assessment.git"
         },
         {
-          "id": 1111118297,
-          "name": "React2Shell",
-          "full_name": "I3r1h0n/React2Shell",
-          "html_url": "https://github.com/I3r1h0n/React2Shell",
-          "description": "My research on CVE-2025-55182",
-          "stargazers_count": 1,
-          "forks_count": 0,
-          "language": "TypeScript",
-          "updated_at": "2026-11-11T00:32:51Z",
-          "pushed_at": "2025-12-08T16:58:03Z",
-          "created_at": "2025-12-06T10:02:32Z",
-          "topics": [
-            "cve-2025-55182"
-          ],
-          "owner": {
-            "login": "I3r1h0n",
-            "html_url": "https://github.com/I3r1h0n"
-          },
-          "clone_url": "https://github.com/I3r1h0n/React2Shell.git"
-        },
-        {
           "id": 1112405942,
           "name": "cve-2025-55182-node",
           "full_name": "racall/cve-2025-55182-node",
@@ -45170,23 +45146,42 @@
           "clone_url": "https://github.com/Benrich127N/react2shell_analyzer.git"
         },
         {
-          "id": 1110584648,
-          "name": "CVE-2025-55182-analysis",
-          "full_name": "Airis101/CVE-2025-55182-analysis",
-          "html_url": "https://github.com/Airis101/CVE-2025-55182-analysis",
-          "description": "浅谈React Server Components RCE 漏洞分析",
+          "id": 1112255751,
+          "name": "CVE-2025-55182",
+          "full_name": "0xSalm0n/CVE-2025-55182",
+          "html_url": "https://github.com/0xSalm0n/CVE-2025-55182",
+          "description": "",
           "stargazers_count": 1,
           "forks_count": 0,
-          "language": "",
-          "updated_at": "2026-02-26T08:10:46Z",
-          "pushed_at": "2026-02-26T08:10:43Z",
-          "created_at": "2025-12-05T12:16:14Z",
+          "language": "Python",
+          "updated_at": "2026-03-26T21:14:21Z",
+          "pushed_at": "2025-12-17T11:04:33Z",
+          "created_at": "2025-12-08T11:20:33Z",
           "topics": [],
           "owner": {
-            "login": "Airis101",
-            "html_url": "https://github.com/Airis101"
+            "login": "0xSalm0n",
+            "html_url": "https://github.com/0xSalm0n"
           },
-          "clone_url": "https://github.com/Airis101/CVE-2025-55182-analysis.git"
+          "clone_url": "https://github.com/0xSalm0n/CVE-2025-55182.git"
+        },
+        {
+          "id": 1117701709,
+          "name": "CVE-2025-55182-React2Shell-Exploit",
+          "full_name": "M4rgs/CVE-2025-55182-React2Shell-Exploit",
+          "html_url": "https://github.com/M4rgs/CVE-2025-55182-React2Shell-Exploit",
+          "description": "A proof-of-concept tool for demonstrating the critical React2Shell vulnerability",
+          "stargazers_count": 1,
+          "forks_count": 1,
+          "language": "Shell",
+          "updated_at": "2025-12-17T09:35:07Z",
+          "pushed_at": "2025-12-17T08:21:01Z",
+          "created_at": "2025-12-16T17:32:27Z",
+          "topics": [],
+          "owner": {
+            "login": "M4rgs",
+            "html_url": "https://github.com/M4rgs"
+          },
+          "clone_url": "https://github.com/M4rgs/CVE-2025-55182-React2Shell-Exploit.git"
         },
         {
           "id": 1110569233,
@@ -45208,25 +45203,6 @@
           "clone_url": "https://github.com/ABCFabian/React2Shell-CVE-2025-55182-Testing-Environment.git"
         },
         {
-          "id": 1123454788,
-          "name": "React-Server-Components-Remote-Code-Execution-CVE-2025-55182-",
-          "full_name": "kanyokoo/React-Server-Components-Remote-Code-Execution-CVE-2025-55182-",
-          "html_url": "https://github.com/kanyokoo/React-Server-Components-Remote-Code-Execution-CVE-2025-55182-",
-          "description": "script to help solve the lab on hackviser covering (CVE-2025-55182)",
-          "stargazers_count": 1,
-          "forks_count": 0,
-          "language": "Python",
-          "updated_at": "2025-12-29T15:42:55Z",
-          "pushed_at": "2025-12-26T23:02:55Z",
-          "created_at": "2025-12-26T22:58:53Z",
-          "topics": [],
-          "owner": {
-            "login": "kanyokoo",
-            "html_url": "https://github.com/kanyokoo"
-          },
-          "clone_url": "https://github.com/kanyokoo/React-Server-Components-Remote-Code-Execution-CVE-2025-55182-.git"
-        },
-        {
           "id": 1112141890,
           "name": "CVE-2025-55182-PoC",
           "full_name": "Night-have-dreams/CVE-2025-55182-PoC",
@@ -45246,23 +45222,23 @@
           "clone_url": "https://github.com/Night-have-dreams/CVE-2025-55182-PoC.git"
         },
         {
-          "id": 1112255751,
+          "id": 1117351921,
           "name": "CVE-2025-55182",
-          "full_name": "0xSalm0n/CVE-2025-55182",
-          "html_url": "https://github.com/0xSalm0n/CVE-2025-55182",
-          "description": "",
+          "full_name": "EQSTLab/CVE-2025-55182",
+          "html_url": "https://github.com/EQSTLab/CVE-2025-55182",
+          "description": "React2Shell",
           "stargazers_count": 1,
           "forks_count": 0,
-          "language": "Python",
-          "updated_at": "2026-03-26T21:14:21Z",
-          "pushed_at": "2025-12-17T11:04:33Z",
-          "created_at": "2025-12-08T11:20:33Z",
+          "language": "TypeScript",
+          "updated_at": "2026-04-14T04:41:41Z",
+          "pushed_at": "2025-12-16T07:50:18Z",
+          "created_at": "2025-12-16T07:35:55Z",
           "topics": [],
           "owner": {
-            "login": "0xSalm0n",
-            "html_url": "https://github.com/0xSalm0n"
+            "login": "EQSTLab",
+            "html_url": "https://github.com/EQSTLab"
           },
-          "clone_url": "https://github.com/0xSalm0n/CVE-2025-55182.git"
+          "clone_url": "https://github.com/EQSTLab/CVE-2025-55182.git"
         },
         {
           "id": 1112302625,
@@ -45284,23 +45260,23 @@
           "clone_url": "https://github.com/cahyod/react2shell.git"
         },
         {
-          "id": 1117701709,
-          "name": "CVE-2025-55182-React2Shell-Exploit",
-          "full_name": "M4rgs/CVE-2025-55182-React2Shell-Exploit",
-          "html_url": "https://github.com/M4rgs/CVE-2025-55182-React2Shell-Exploit",
-          "description": "A proof-of-concept tool for demonstrating the critical React2Shell vulnerability",
+          "id": 1123268855,
+          "name": "Bot-exploit-CVE-2025-55182",
+          "full_name": "itsismarcos/Bot-exploit-CVE-2025-55182",
+          "html_url": "https://github.com/itsismarcos/Bot-exploit-CVE-2025-55182",
+          "description": "Mass Bot Exploit",
           "stargazers_count": 1,
-          "forks_count": 1,
-          "language": "Shell",
-          "updated_at": "2025-12-17T09:35:07Z",
-          "pushed_at": "2025-12-17T08:21:01Z",
-          "created_at": "2025-12-16T17:32:27Z",
+          "forks_count": 0,
+          "language": "Python",
+          "updated_at": "2026-08-24T14:52:58Z",
+          "pushed_at": "2025-12-26T14:23:59Z",
+          "created_at": "2025-12-26T14:19:35Z",
           "topics": [],
           "owner": {
-            "login": "M4rgs",
-            "html_url": "https://github.com/M4rgs"
+            "login": "itsismarcos",
+            "html_url": "https://github.com/itsismarcos"
           },
-          "clone_url": "https://github.com/M4rgs/CVE-2025-55182-React2Shell-Exploit.git"
+          "clone_url": "https://github.com/itsismarcos/Bot-exploit-CVE-2025-55182.git"
         },
         {
           "id": 1112270784,
@@ -45360,25 +45336,6 @@
           "clone_url": "https://github.com/Archerkong/CVE-2025-55182.git"
         },
         {
-          "id": 1117351921,
-          "name": "CVE-2025-55182",
-          "full_name": "EQSTLab/CVE-2025-55182",
-          "html_url": "https://github.com/EQSTLab/CVE-2025-55182",
-          "description": "React2Shell",
-          "stargazers_count": 1,
-          "forks_count": 0,
-          "language": "TypeScript",
-          "updated_at": "2026-04-14T04:41:41Z",
-          "pushed_at": "2025-12-16T07:50:18Z",
-          "created_at": "2025-12-16T07:35:55Z",
-          "topics": [],
-          "owner": {
-            "login": "EQSTLab",
-            "html_url": "https://github.com/EQSTLab"
-          },
-          "clone_url": "https://github.com/EQSTLab/CVE-2025-55182.git"
-        },
-        {
           "id": 1114240295,
           "name": "React2Shell-CVE-2025-55182",
           "full_name": "mrmtwoj/React2Shell-CVE-2025-55182",
@@ -45409,23 +45366,61 @@
           "clone_url": "https://github.com/mrmtwoj/React2Shell-CVE-2025-55182.git"
         },
         {
-          "id": 1123268855,
-          "name": "Bot-exploit-CVE-2025-55182",
-          "full_name": "itsismarcos/Bot-exploit-CVE-2025-55182",
-          "html_url": "https://github.com/itsismarcos/Bot-exploit-CVE-2025-55182",
-          "description": "Mass Bot Exploit",
+          "id": 1111868192,
+          "name": "CVE-2025-55182",
+          "full_name": "cyberleelawat/CVE-2025-55182",
+          "html_url": "https://github.com/cyberleelawat/CVE-2025-55182",
+          "description": "A critical Remote Code Execution (RCE) vulnerability affecting the React Server Components (RSC) implementation within multiple packages including.",
           "stargazers_count": 1,
-          "forks_count": 0,
-          "language": "Python",
-          "updated_at": "2026-08-24T14:52:58Z",
-          "pushed_at": "2025-12-26T14:23:59Z",
-          "created_at": "2025-12-26T14:19:35Z",
+          "forks_count": 1,
+          "language": "Shell",
+          "updated_at": "2026-06-27T14:36:30Z",
+          "pushed_at": "2026-06-27T14:36:26Z",
+          "created_at": "2025-12-07T19:29:43Z",
           "topics": [],
           "owner": {
-            "login": "itsismarcos",
-            "html_url": "https://github.com/itsismarcos"
+            "login": "cyberleelawat",
+            "html_url": "https://github.com/cyberleelawat"
           },
-          "clone_url": "https://github.com/itsismarcos/Bot-exploit-CVE-2025-55182.git"
+          "clone_url": "https://github.com/cyberleelawat/CVE-2025-55182.git"
+        },
+        {
+          "id": 1110830069,
+          "name": "React2Shell-CVE-2025-55182-Detector",
+          "full_name": "GarethMSheldon/React2Shell-CVE-2025-55182-Detector",
+          "html_url": "https://github.com/GarethMSheldon/React2Shell-CVE-2025-55182-Detector",
+          "description": "",
+          "stargazers_count": 1,
+          "forks_count": 0,
+          "language": "Shell",
+          "updated_at": "2025-12-25T19:56:59Z",
+          "pushed_at": "2025-12-23T10:22:17Z",
+          "created_at": "2025-12-05T19:37:26Z",
+          "topics": [],
+          "owner": {
+            "login": "GarethMSheldon",
+            "html_url": "https://github.com/GarethMSheldon"
+          },
+          "clone_url": "https://github.com/GarethMSheldon/React2Shell-CVE-2025-55182-Detector.git"
+        },
+        {
+          "id": 1121373831,
+          "name": "React4Shell",
+          "full_name": "S3cr3t-SDN/React4Shell",
+          "html_url": "https://github.com/S3cr3t-SDN/React4Shell",
+          "description": "Exploit Code for React2Shell RCE vulnerability (CVE-2025-55182) affecting React Server Components 19.0.0-19.2.0. Exploits unsafe deserialization for unauthenticated remote code execution.",
+          "stargazers_count": 1,
+          "forks_count": 0,
+          "language": "Go",
+          "updated_at": "2026-01-06T13:43:07Z",
+          "pushed_at": "2025-12-22T22:24:09Z",
+          "created_at": "2025-12-22T22:18:02Z",
+          "topics": [],
+          "owner": {
+            "login": "S3cr3t-SDN",
+            "html_url": "https://github.com/S3cr3t-SDN"
+          },
+          "clone_url": "https://github.com/S3cr3t-SDN/React4Shell.git"
         },
         {
           "id": 1110316340,
@@ -45447,25 +45442,6 @@
           "clone_url": "https://github.com/emadshanab/POC-for-CVE-2025-55182.git"
         },
         {
-          "id": 1111868192,
-          "name": "CVE-2025-55182",
-          "full_name": "cyberleelawat/CVE-2025-55182",
-          "html_url": "https://github.com/cyberleelawat/CVE-2025-55182",
-          "description": "A critical Remote Code Execution (RCE) vulnerability affecting the React Server Components (RSC) implementation within multiple packages including.",
-          "stargazers_count": 1,
-          "forks_count": 1,
-          "language": "Shell",
-          "updated_at": "2026-06-27T14:36:30Z",
-          "pushed_at": "2026-06-27T14:36:26Z",
-          "created_at": "2025-12-07T19:29:43Z",
-          "topics": [],
-          "owner": {
-            "login": "cyberleelawat",
-            "html_url": "https://github.com/cyberleelawat"
-          },
-          "clone_url": "https://github.com/cyberleelawat/CVE-2025-55182.git"
-        },
-        {
           "id": 1112034696,
           "name": "CVE-2025-55182-CVE-2025-66478",
           "full_name": "arashiyans/CVE-2025-55182-CVE-2025-66478",
@@ -45485,23 +45461,42 @@
           "clone_url": "https://github.com/arashiyans/CVE-2025-55182-CVE-2025-66478.git"
         },
         {
-          "id": 1110830069,
-          "name": "React2Shell-CVE-2025-55182-Detector",
-          "full_name": "GarethMSheldon/React2Shell-CVE-2025-55182-Detector",
-          "html_url": "https://github.com/GarethMSheldon/React2Shell-CVE-2025-55182-Detector",
+          "id": 1113246427,
+          "name": "CVE-2025-55182",
+          "full_name": "Yyax13/CVE-2025-55182",
+          "html_url": "https://github.com/Yyax13/CVE-2025-55182",
+          "description": "RCE exploitation tool targeting CVE-2025-55182, a critical vulnerability in React Server Components (RSC) affecting React 19.0.0 - 19.2.0 and Next.js applications.",
+          "stargazers_count": 1,
+          "forks_count": 0,
+          "language": "Go",
+          "updated_at": "2025-12-10T20:46:00Z",
+          "pushed_at": "2025-12-10T20:45:56Z",
+          "created_at": "2025-12-09T18:04:59Z",
+          "topics": [],
+          "owner": {
+            "login": "Yyax13",
+            "html_url": "https://github.com/Yyax13"
+          },
+          "clone_url": "https://github.com/Yyax13/CVE-2025-55182.git"
+        },
+        {
+          "id": 1114034783,
+          "name": "CVE-2025-55182",
+          "full_name": "Gymnott1/CVE-2025-55182",
+          "html_url": "https://github.com/Gymnott1/CVE-2025-55182",
           "description": "",
           "stargazers_count": 1,
           "forks_count": 0,
-          "language": "Shell",
-          "updated_at": "2025-12-25T19:56:59Z",
-          "pushed_at": "2025-12-23T10:22:17Z",
-          "created_at": "2025-12-05T19:37:26Z",
+          "language": "JavaScript",
+          "updated_at": "2025-12-19T13:23:56Z",
+          "pushed_at": "2025-12-10T20:06:00Z",
+          "created_at": "2025-12-10T20:04:28Z",
           "topics": [],
           "owner": {
-            "login": "GarethMSheldon",
-            "html_url": "https://github.com/GarethMSheldon"
+            "login": "Gymnott1",
+            "html_url": "https://github.com/Gymnott1"
           },
-          "clone_url": "https://github.com/GarethMSheldon/React2Shell-CVE-2025-55182-Detector.git"
+          "clone_url": "https://github.com/Gymnott1/CVE-2025-55182.git"
         },
         {
           "id": 1110158141,
@@ -45528,23 +45523,23 @@
           "clone_url": "https://github.com/MedusaSH/POC-CVE-2025-55182.git"
         },
         {
-          "id": 1113246427,
+          "id": 1116499042,
           "name": "CVE-2025-55182",
-          "full_name": "Yyax13/CVE-2025-55182",
-          "html_url": "https://github.com/Yyax13/CVE-2025-55182",
-          "description": "RCE exploitation tool targeting CVE-2025-55182, a critical vulnerability in React Server Components (RSC) affecting React 19.0.0 - 19.2.0 and Next.js applications.",
+          "full_name": "mivmi/CVE-2025-55182",
+          "html_url": "https://github.com/mivmi/CVE-2025-55182",
+          "description": "",
           "stargazers_count": 1,
           "forks_count": 0,
-          "language": "Go",
-          "updated_at": "2025-12-10T20:46:00Z",
-          "pushed_at": "2025-12-10T20:45:56Z",
-          "created_at": "2025-12-09T18:04:59Z",
+          "language": "Python",
+          "updated_at": "2025-12-15T06:09:57Z",
+          "pushed_at": "2025-12-15T00:57:24Z",
+          "created_at": "2025-12-15T00:50:26Z",
           "topics": [],
           "owner": {
-            "login": "Yyax13",
-            "html_url": "https://github.com/Yyax13"
+            "login": "mivmi",
+            "html_url": "https://github.com/mivmi"
           },
-          "clone_url": "https://github.com/Yyax13/CVE-2025-55182.git"
+          "clone_url": "https://github.com/mivmi/CVE-2025-55182.git"
         },
         {
           "id": 1110078814,
@@ -45566,63 +45561,6 @@
           "clone_url": "https://github.com/Emiyelbarto/CVE-2025-55182-PoC.git"
         },
         {
-          "id": 1114034783,
-          "name": "CVE-2025-55182",
-          "full_name": "Gymnott1/CVE-2025-55182",
-          "html_url": "https://github.com/Gymnott1/CVE-2025-55182",
-          "description": "",
-          "stargazers_count": 1,
-          "forks_count": 0,
-          "language": "JavaScript",
-          "updated_at": "2025-12-19T13:23:56Z",
-          "pushed_at": "2025-12-10T20:06:00Z",
-          "created_at": "2025-12-10T20:04:28Z",
-          "topics": [],
-          "owner": {
-            "login": "Gymnott1",
-            "html_url": "https://github.com/Gymnott1"
-          },
-          "clone_url": "https://github.com/Gymnott1/CVE-2025-55182.git"
-        },
-        {
-          "id": 1121373831,
-          "name": "React4Shell",
-          "full_name": "S3cr3t-SDN/React4Shell",
-          "html_url": "https://github.com/S3cr3t-SDN/React4Shell",
-          "description": "Exploit Code for React2Shell RCE vulnerability (CVE-2025-55182) affecting React Server Components 19.0.0-19.2.0. Exploits unsafe deserialization for unauthenticated remote code execution.",
-          "stargazers_count": 1,
-          "forks_count": 0,
-          "language": "Go",
-          "updated_at": "2026-01-06T13:43:07Z",
-          "pushed_at": "2025-12-22T22:24:09Z",
-          "created_at": "2025-12-22T22:18:02Z",
-          "topics": [],
-          "owner": {
-            "login": "S3cr3t-SDN",
-            "html_url": "https://github.com/S3cr3t-SDN"
-          },
-          "clone_url": "https://github.com/S3cr3t-SDN/React4Shell.git"
-        },
-        {
-          "id": 1109868511,
-          "name": "React19-fix-vibecoders",
-          "full_name": "ivaavimusic/React19-fix-vibecoders",
-          "html_url": "https://github.com/ivaavimusic/React19-fix-vibecoders",
-          "description": "CVE-2025-55182 Fix for Vibe Coders",
-          "stargazers_count": 1,
-          "forks_count": 0,
-          "language": "",
-          "updated_at": "2025-12-04T11:52:37Z",
-          "pushed_at": "2025-12-04T11:51:49Z",
-          "created_at": "2025-12-04T11:51:11Z",
-          "topics": [],
-          "owner": {
-            "login": "ivaavimusic",
-            "html_url": "https://github.com/ivaavimusic"
-          },
-          "clone_url": "https://github.com/ivaavimusic/React19-fix-vibecoders.git"
-        },
-        {
           "id": 1109726348,
           "name": "CVE-2025-55182-checker",
           "full_name": "harness-security-labs/CVE-2025-55182-checker",
@@ -45640,25 +45578,6 @@
             "html_url": "https://github.com/harness-security-labs"
           },
           "clone_url": "https://github.com/harness-security-labs/CVE-2025-55182-checker.git"
-        },
-        {
-          "id": 1111771866,
-          "name": "react-vuln-scanner",
-          "full_name": "umairahmadh/react-vuln-scanner",
-          "html_url": "https://github.com/umairahmadh/react-vuln-scanner",
-          "description": "A bash script to scan your server for React applications vulnerable to **CVE-2025-55182** — a critical remote code execution vulnerability (CVSS 10.0) in React Server Components.",
-          "stargazers_count": 1,
-          "forks_count": 0,
-          "language": "Shell",
-          "updated_at": "2026-09-04T09:12:40Z",
-          "pushed_at": "2025-12-07T16:01:26Z",
-          "created_at": "2025-12-07T15:55:59Z",
-          "topics": [],
-          "owner": {
-            "login": "umairahmadh",
-            "html_url": "https://github.com/umairahmadh"
-          },
-          "clone_url": "https://github.com/umairahmadh/react-vuln-scanner.git"
         },
         {
           "id": 1113896011,
@@ -45680,6 +45599,67 @@
           "clone_url": "https://github.com/JahazielLem/NSE_CVE-2025-55182.git"
         },
         {
+          "id": 1109868511,
+          "name": "React19-fix-vibecoders",
+          "full_name": "ivaavimusic/React19-fix-vibecoders",
+          "html_url": "https://github.com/ivaavimusic/React19-fix-vibecoders",
+          "description": "CVE-2025-55182 Fix for Vibe Coders",
+          "stargazers_count": 1,
+          "forks_count": 0,
+          "language": "",
+          "updated_at": "2025-12-04T11:52:37Z",
+          "pushed_at": "2025-12-04T11:51:49Z",
+          "created_at": "2025-12-04T11:51:11Z",
+          "topics": [],
+          "owner": {
+            "login": "ivaavimusic",
+            "html_url": "https://github.com/ivaavimusic"
+          },
+          "clone_url": "https://github.com/ivaavimusic/React19-fix-vibecoders.git"
+        },
+        {
+          "id": 1111771866,
+          "name": "react-vuln-scanner",
+          "full_name": "umairahmadh/react-vuln-scanner",
+          "html_url": "https://github.com/umairahmadh/react-vuln-scanner",
+          "description": "A bash script to scan your server for React applications vulnerable to **CVE-2025-55182** — a critical remote code execution vulnerability (CVSS 10.0) in React Server Components.",
+          "stargazers_count": 1,
+          "forks_count": 0,
+          "language": "Shell",
+          "updated_at": "2026-09-04T09:12:40Z",
+          "pushed_at": "2025-12-07T16:01:26Z",
+          "created_at": "2025-12-07T15:55:59Z",
+          "topics": [],
+          "owner": {
+            "login": "umairahmadh",
+            "html_url": "https://github.com/umairahmadh"
+          },
+          "clone_url": "https://github.com/umairahmadh/react-vuln-scanner.git"
+        },
+        {
+          "id": 1115279424,
+          "name": "tot-react-rce-CVE-2025-55182",
+          "full_name": "gagaltotal/tot-react-rce-CVE-2025-55182",
+          "html_url": "https://github.com/gagaltotal/tot-react-rce-CVE-2025-55182",
+          "description": "CVE-2025-55182 – CVE-2025-66478 – React2Shell",
+          "stargazers_count": 1,
+          "forks_count": 0,
+          "language": "Python",
+          "updated_at": "2026-04-07T09:27:18Z",
+          "pushed_at": "2026-04-07T09:27:14Z",
+          "created_at": "2025-12-12T15:57:08Z",
+          "topics": [
+            "nextjs",
+            "react",
+            "reactjs"
+          ],
+          "owner": {
+            "login": "gagaltotal",
+            "html_url": "https://github.com/gagaltotal"
+          },
+          "clone_url": "https://github.com/gagaltotal/tot-react-rce-CVE-2025-55182.git"
+        },
+        {
           "id": 1111237011,
           "name": "React2Shell_Hunter",
           "full_name": "rocklambros/React2Shell_Hunter",
@@ -45699,23 +45679,42 @@
           "clone_url": "https://github.com/rocklambros/React2Shell_Hunter.git"
         },
         {
-          "id": 1116499042,
+          "id": 1116209194,
           "name": "CVE-2025-55182",
-          "full_name": "mivmi/CVE-2025-55182",
-          "html_url": "https://github.com/mivmi/CVE-2025-55182",
-          "description": "",
+          "full_name": "VVVI5HNU/CVE-2025-55182",
+          "html_url": "https://github.com/VVVI5HNU/CVE-2025-55182",
+          "description": "Proof-of-Concept for CVE-2025-55182, a critical unauthenticated RCE in React Server Components.",
           "stargazers_count": 1,
           "forks_count": 0,
           "language": "Python",
-          "updated_at": "2025-12-15T06:09:57Z",
-          "pushed_at": "2025-12-15T00:57:24Z",
-          "created_at": "2025-12-15T00:50:26Z",
+          "updated_at": "2026-01-06T06:24:06Z",
+          "pushed_at": "2025-12-14T13:12:03Z",
+          "created_at": "2025-12-14T12:23:11Z",
           "topics": [],
           "owner": {
-            "login": "mivmi",
-            "html_url": "https://github.com/mivmi"
+            "login": "VVVI5HNU",
+            "html_url": "https://github.com/VVVI5HNU"
           },
-          "clone_url": "https://github.com/mivmi/CVE-2025-55182.git"
+          "clone_url": "https://github.com/VVVI5HNU/CVE-2025-55182.git"
+        },
+        {
+          "id": 1112406626,
+          "name": "ReactNext2Shell",
+          "full_name": "FurkanKAYAPINAR/ReactNext2Shell",
+          "html_url": "https://github.com/FurkanKAYAPINAR/ReactNext2Shell",
+          "description": "CVE-2025-55182 and CVE-2025-66478",
+          "stargazers_count": 1,
+          "forks_count": 0,
+          "language": "Python",
+          "updated_at": "2025-12-10T11:34:34Z",
+          "pushed_at": "2025-12-10T11:34:30Z",
+          "created_at": "2025-12-08T15:26:43Z",
+          "topics": [],
+          "owner": {
+            "login": "FurkanKAYAPINAR",
+            "html_url": "https://github.com/FurkanKAYAPINAR"
+          },
+          "clone_url": "https://github.com/FurkanKAYAPINAR/ReactNext2Shell.git"
         },
         {
           "id": 1109574412,
@@ -45756,27 +45755,28 @@
           "clone_url": "https://github.com/songsanggggg/CVE-2025-55182.git"
         },
         {
-          "id": 1115279424,
-          "name": "tot-react-rce-CVE-2025-55182",
-          "full_name": "gagaltotal/tot-react-rce-CVE-2025-55182",
-          "html_url": "https://github.com/gagaltotal/tot-react-rce-CVE-2025-55182",
-          "description": "CVE-2025-55182 – CVE-2025-66478 – React2Shell",
+          "id": 1110776981,
+          "name": "react2shell",
+          "full_name": "xkey8/react2shell",
+          "html_url": "https://github.com/xkey8/react2shell",
+          "description": "PoC for React2Shell (CVE-2025-55182)",
           "stargazers_count": 1,
           "forks_count": 0,
           "language": "Python",
-          "updated_at": "2026-04-07T09:27:18Z",
-          "pushed_at": "2026-04-07T09:27:14Z",
-          "created_at": "2025-12-12T15:57:08Z",
+          "updated_at": "2025-12-07T13:48:24Z",
+          "pushed_at": "2025-12-07T13:48:21Z",
+          "created_at": "2025-12-05T17:47:27Z",
           "topics": [
-            "nextjs",
-            "react",
-            "reactjs"
+            "cve",
+            "cve-2025-55182",
+            "cve-2025-66478",
+            "react2shell"
           ],
           "owner": {
-            "login": "gagaltotal",
-            "html_url": "https://github.com/gagaltotal"
+            "login": "xkey8",
+            "html_url": "https://github.com/xkey8"
           },
-          "clone_url": "https://github.com/gagaltotal/tot-react-rce-CVE-2025-55182.git"
+          "clone_url": "https://github.com/xkey8/react2shell.git"
         },
         {
           "id": 1112310183,
@@ -59811,10 +59811,10 @@
           "full_name": "assetnote/react2shell-scanner",
           "html_url": "https://github.com/assetnote/react2shell-scanner",
           "description": "High Fidelity Detection Mechanism for RSC/Next.js RCE (CVE-2025-55182 \u0026 CVE-2025-66478)",
-          "stargazers_count": 2451,
+          "stargazers_count": 2452,
           "forks_count": 272,
           "language": "Python",
-          "updated_at": "2026-11-28T16:32:29Z",
+          "updated_at": "2026-11-28T23:37:43Z",
           "pushed_at": "2025-12-07T04:16:46Z",
           "created_at": "2025-12-04T06:55:04Z",
           "topics": [],
@@ -60653,23 +60653,23 @@
           "clone_url": "https://github.com/anuththara2007-W/CVE-2025-55182-Exploit-extension.git"
         },
         {
-          "id": 1109938914,
-          "name": "React2Shell-Scanner",
-          "full_name": "CymulateResearch/React2Shell-Scanner",
-          "html_url": "https://github.com/CymulateResearch/React2Shell-Scanner",
-          "description": "React2Shell Scanner (CVE-2025-55182 \u0026 CVE-2025-66478)",
+          "id": 1115877231,
+          "name": "CHECK-CVE-2025-55182-AND-CVE-2025-66478",
+          "full_name": "mounta11n/CHECK-CVE-2025-55182-AND-CVE-2025-66478",
+          "html_url": "https://github.com/mounta11n/CHECK-CVE-2025-55182-AND-CVE-2025-66478",
+          "description": "Check if your server is affected by CVE-2025-55182 \u0026 CVE-2025-66478",
           "stargazers_count": 2,
           "forks_count": 0,
-          "language": "Python",
-          "updated_at": "2025-12-07T09:12:19Z",
-          "pushed_at": "2025-12-07T09:11:33Z",
-          "created_at": "2025-12-04T13:47:52Z",
+          "language": "Shell",
+          "updated_at": "2026-11-29T00:43:55Z",
+          "pushed_at": "2025-12-13T21:42:15Z",
+          "created_at": "2025-12-13T18:28:21Z",
           "topics": [],
           "owner": {
-            "login": "CymulateResearch",
-            "html_url": "https://github.com/CymulateResearch"
+            "login": "mounta11n",
+            "html_url": "https://github.com/mounta11n"
           },
-          "clone_url": "https://github.com/CymulateResearch/React2Shell-Scanner.git"
+          "clone_url": "https://github.com/mounta11n/CHECK-CVE-2025-55182-AND-CVE-2025-66478.git"
         },
         {
           "id": 1115607868,
@@ -60695,23 +60695,23 @@
           "clone_url": "https://github.com/mantvmass/react2shell.git"
         },
         {
-          "id": 1111062481,
-          "name": "evilact",
-          "full_name": "cypholab/evilact",
-          "html_url": "https://github.com/cypholab/evilact",
-          "description": "Fast scanner for detecting and confirming Next.js RCE vulnerabilities (CVE-2025-55182 \u0026 CVE-2025-66478).",
+          "id": 1109938914,
+          "name": "React2Shell-Scanner",
+          "full_name": "CymulateResearch/React2Shell-Scanner",
+          "html_url": "https://github.com/CymulateResearch/React2Shell-Scanner",
+          "description": "React2Shell Scanner (CVE-2025-55182 \u0026 CVE-2025-66478)",
           "stargazers_count": 2,
           "forks_count": 0,
-          "language": "Go",
-          "updated_at": "2025-12-08T18:19:55Z",
-          "pushed_at": "2025-12-06T11:30:01Z",
-          "created_at": "2025-12-06T07:32:46Z",
+          "language": "Python",
+          "updated_at": "2025-12-07T09:12:19Z",
+          "pushed_at": "2025-12-07T09:11:33Z",
+          "created_at": "2025-12-04T13:47:52Z",
           "topics": [],
           "owner": {
-            "login": "cypholab",
-            "html_url": "https://github.com/cypholab"
+            "login": "CymulateResearch",
+            "html_url": "https://github.com/CymulateResearch"
           },
-          "clone_url": "https://github.com/cypholab/evilact.git"
+          "clone_url": "https://github.com/CymulateResearch/React2Shell-Scanner.git"
         },
         {
           "id": 1116149498,
@@ -60733,46 +60733,23 @@
           "clone_url": "https://github.com/ProwlSec/React2Shell.git"
         },
         {
-          "id": 1112024960,
-          "name": "CVE-2025-66478",
-          "full_name": "ExpTechTW/CVE-2025-66478",
-          "html_url": "https://github.com/ExpTechTW/CVE-2025-66478",
-          "description": "",
+          "id": 1111062481,
+          "name": "evilact",
+          "full_name": "cypholab/evilact",
+          "html_url": "https://github.com/cypholab/evilact",
+          "description": "Fast scanner for detecting and confirming Next.js RCE vulnerabilities (CVE-2025-55182 \u0026 CVE-2025-66478).",
           "stargazers_count": 2,
           "forks_count": 0,
-          "language": "Shell",
-          "updated_at": "2026-06-11T00:49:40Z",
-          "pushed_at": "2025-12-08T03:45:33Z",
-          "created_at": "2025-12-08T03:30:20Z",
+          "language": "Go",
+          "updated_at": "2025-12-08T18:19:55Z",
+          "pushed_at": "2025-12-06T11:30:01Z",
+          "created_at": "2025-12-06T07:32:46Z",
           "topics": [],
           "owner": {
-            "login": "ExpTechTW",
-            "html_url": "https://github.com/ExpTechTW"
+            "login": "cypholab",
+            "html_url": "https://github.com/cypholab"
           },
-          "clone_url": "https://github.com/ExpTechTW/CVE-2025-66478.git"
-        },
-        {
-          "id": 1116529032,
-          "name": "CVE-2025-66478-Exploit-PoC",
-          "full_name": "zhixiangyao/CVE-2025-66478-Exploit-PoC",
-          "html_url": "https://github.com/zhixiangyao/CVE-2025-66478-Exploit-PoC",
-          "description": "Proof-of-concept exploit demo for CVE-2025-66478 using Node.js",
-          "stargazers_count": 2,
-          "forks_count": 0,
-          "language": "JavaScript",
-          "updated_at": "2026-11-21T00:07:57Z",
-          "pushed_at": "2025-12-16T08:40:57Z",
-          "created_at": "2025-12-15T02:27:02Z",
-          "topics": [
-            "cve-2025-66478",
-            "nextjs",
-            "nodejs"
-          ],
-          "owner": {
-            "login": "zhixiangyao",
-            "html_url": "https://github.com/zhixiangyao"
-          },
-          "clone_url": "https://github.com/zhixiangyao/CVE-2025-66478-Exploit-PoC.git"
+          "clone_url": "https://github.com/cypholab/evilact.git"
         },
         {
           "id": 1113390318,
@@ -60809,89 +60786,69 @@
           "clone_url": "https://github.com/dr4xp/react2shell.git"
         },
         {
-          "id": 1111251466,
-          "name": "react2shell-scanner",
-          "full_name": "alessiodos/react2shell-scanner",
-          "html_url": "https://github.com/alessiodos/react2shell-scanner",
-          "description": "CVE-2025-55182 \u0026 CVE-2025-66478 Detection Tool for Next.js RSC RCE",
-          "stargazers_count": 1,
-          "forks_count": 2,
-          "language": "Python",
-          "updated_at": "2025-12-08T08:14:01Z",
-          "pushed_at": "2025-12-06T15:21:09Z",
-          "created_at": "2025-12-06T15:20:59Z",
+          "id": 1116529032,
+          "name": "CVE-2025-66478-Exploit-PoC",
+          "full_name": "zhixiangyao/CVE-2025-66478-Exploit-PoC",
+          "html_url": "https://github.com/zhixiangyao/CVE-2025-66478-Exploit-PoC",
+          "description": "Proof-of-concept exploit demo for CVE-2025-66478 using Node.js",
+          "stargazers_count": 2,
+          "forks_count": 0,
+          "language": "JavaScript",
+          "updated_at": "2026-11-21T00:07:57Z",
+          "pushed_at": "2025-12-16T08:40:57Z",
+          "created_at": "2025-12-15T02:27:02Z",
           "topics": [
-            "cve-2025-55182",
             "cve-2025-66478",
             "nextjs",
-            "penetration-testing",
-            "python",
-            "rce",
-            "security",
-            "vulnerability-scanner"
+            "nodejs"
           ],
           "owner": {
-            "login": "alessiodos",
-            "html_url": "https://github.com/alessiodos"
+            "login": "zhixiangyao",
+            "html_url": "https://github.com/zhixiangyao"
           },
-          "clone_url": "https://github.com/alessiodos/react2shell-scanner.git"
+          "clone_url": "https://github.com/zhixiangyao/CVE-2025-66478-Exploit-PoC.git"
         },
         {
-          "id": 1112406626,
-          "name": "ReactNext2Shell",
-          "full_name": "FurkanKAYAPINAR/ReactNext2Shell",
-          "html_url": "https://github.com/FurkanKAYAPINAR/ReactNext2Shell",
-          "description": "CVE-2025-55182 and CVE-2025-66478",
+          "id": 1112024960,
+          "name": "CVE-2025-66478",
+          "full_name": "ExpTechTW/CVE-2025-66478",
+          "html_url": "https://github.com/ExpTechTW/CVE-2025-66478",
+          "description": "",
+          "stargazers_count": 2,
+          "forks_count": 0,
+          "language": "Shell",
+          "updated_at": "2026-06-11T00:49:40Z",
+          "pushed_at": "2025-12-08T03:45:33Z",
+          "created_at": "2025-12-08T03:30:20Z",
+          "topics": [],
+          "owner": {
+            "login": "ExpTechTW",
+            "html_url": "https://github.com/ExpTechTW"
+          },
+          "clone_url": "https://github.com/ExpTechTW/CVE-2025-66478.git"
+        },
+        {
+          "id": 1115279424,
+          "name": "tot-react-rce-CVE-2025-55182",
+          "full_name": "gagaltotal/tot-react-rce-CVE-2025-55182",
+          "html_url": "https://github.com/gagaltotal/tot-react-rce-CVE-2025-55182",
+          "description": "CVE-2025-55182 – CVE-2025-66478 – React2Shell",
           "stargazers_count": 1,
           "forks_count": 0,
           "language": "Python",
-          "updated_at": "2025-12-10T11:34:34Z",
-          "pushed_at": "2025-12-10T11:34:30Z",
-          "created_at": "2025-12-08T15:26:43Z",
-          "topics": [],
+          "updated_at": "2026-04-07T09:27:18Z",
+          "pushed_at": "2026-04-07T09:27:14Z",
+          "created_at": "2025-12-12T15:57:08Z",
+          "topics": [
+            "nextjs",
+            "react",
+            "reactjs"
+          ],
           "owner": {
-            "login": "FurkanKAYAPINAR",
-            "html_url": "https://github.com/FurkanKAYAPINAR"
+            "login": "gagaltotal",
+            "html_url": "https://github.com/gagaltotal"
           },
-          "clone_url": "https://github.com/FurkanKAYAPINAR/ReactNext2Shell.git"
-        },
-        {
-          "id": 1115242689,
-          "name": "poc-cve-next",
-          "full_name": "viperh/poc-cve-next",
-          "html_url": "https://github.com/viperh/poc-cve-next",
-          "description": "PoC for Next.js RCE Vulnerability  CVE-2025-66478",
-          "stargazers_count": 1,
-          "forks_count": 1,
-          "language": "Go",
-          "updated_at": "2026-10-19T12:05:32Z",
-          "pushed_at": "2025-12-12T14:57:35Z",
-          "created_at": "2025-12-12T14:54:11Z",
-          "topics": [],
-          "owner": {
-            "login": "viperh",
-            "html_url": "https://github.com/viperh"
-          },
-          "clone_url": "https://github.com/viperh/poc-cve-next.git"
-        },
-        {
-          "id": 1115877231,
-          "name": "CHECK-CVE-2025-55182-AND-CVE-2025-66478",
-          "full_name": "mounta11n/CHECK-CVE-2025-55182-AND-CVE-2025-66478",
-          "html_url": "https://github.com/mounta11n/CHECK-CVE-2025-55182-AND-CVE-2025-66478",
-          "description": "Check if your server is affected by CVE-2025-55182 \u0026 CVE-2025-66478",
-          "stargazers_count": 1,
-          "forks_count": 0,
-          "language": "Shell",
-          "updated_at": "2025-12-13T23:41:25Z",
-          "pushed_at": "2025-12-13T21:42:15Z",
-          "created_at": "2025-12-13T18:28:21Z",
-          "topics": [],
-          "owner": {
-            "login": "mounta11n",
-            "html_url": "https://github.com/mounta11n"
-          },
-          "clone_url": "https://github.com/mounta11n/CHECK-CVE-2025-55182-AND-CVE-2025-66478.git"
+          "clone_url": "https://github.com/gagaltotal/tot-react-rce-CVE-2025-55182.git"
         },
         {
           "id": 1113309572,
@@ -60924,6 +60881,25 @@
           "clone_url": "https://github.com/ihsansencan/React2Shell-CVE-2025-55182.git"
         },
         {
+          "id": 1115242689,
+          "name": "poc-cve-next",
+          "full_name": "viperh/poc-cve-next",
+          "html_url": "https://github.com/viperh/poc-cve-next",
+          "description": "PoC for Next.js RCE Vulnerability  CVE-2025-66478",
+          "stargazers_count": 1,
+          "forks_count": 1,
+          "language": "Go",
+          "updated_at": "2026-10-19T12:05:32Z",
+          "pushed_at": "2025-12-12T14:57:35Z",
+          "created_at": "2025-12-12T14:54:11Z",
+          "topics": [],
+          "owner": {
+            "login": "viperh",
+            "html_url": "https://github.com/viperh"
+          },
+          "clone_url": "https://github.com/viperh/poc-cve-next.git"
+        },
+        {
           "id": 1112034696,
           "name": "CVE-2025-55182-CVE-2025-66478",
           "full_name": "arashiyans/CVE-2025-55182-CVE-2025-66478",
@@ -60941,29 +60917,6 @@
             "html_url": "https://github.com/arashiyans"
           },
           "clone_url": "https://github.com/arashiyans/CVE-2025-55182-CVE-2025-66478.git"
-        },
-        {
-          "id": 1115279424,
-          "name": "tot-react-rce-CVE-2025-55182",
-          "full_name": "gagaltotal/tot-react-rce-CVE-2025-55182",
-          "html_url": "https://github.com/gagaltotal/tot-react-rce-CVE-2025-55182",
-          "description": "CVE-2025-55182 – CVE-2025-66478 – React2Shell",
-          "stargazers_count": 1,
-          "forks_count": 0,
-          "language": "Python",
-          "updated_at": "2026-04-07T09:27:18Z",
-          "pushed_at": "2026-04-07T09:27:14Z",
-          "created_at": "2025-12-12T15:57:08Z",
-          "topics": [
-            "nextjs",
-            "react",
-            "reactjs"
-          ],
-          "owner": {
-            "login": "gagaltotal",
-            "html_url": "https://github.com/gagaltotal"
-          },
-          "clone_url": "https://github.com/gagaltotal/tot-react-rce-CVE-2025-55182.git"
         },
         {
           "id": 1112782080,
@@ -60996,6 +60949,25 @@
           "clone_url": "https://github.com/MoisesTapia/http-react2shell.git"
         },
         {
+          "id": 1112766753,
+          "name": "react2shell-scanner-rust",
+          "full_name": "ancs21/react2shell-scanner-rust",
+          "html_url": "https://github.com/ancs21/react2shell-scanner-rust",
+          "description": "Detect CVE-2025-55182 \u0026 CVE-2025-66478 in Next.js/RSC applications (Rust)",
+          "stargazers_count": 1,
+          "forks_count": 0,
+          "language": "Rust",
+          "updated_at": "2025-12-09T05:23:29Z",
+          "pushed_at": "2025-12-09T04:31:16Z",
+          "created_at": "2025-12-09T04:25:56Z",
+          "topics": [],
+          "owner": {
+            "login": "ancs21",
+            "html_url": "https://github.com/ancs21"
+          },
+          "clone_url": "https://github.com/ancs21/react2shell-scanner-rust.git"
+        },
+        {
           "id": 1111237011,
           "name": "React2Shell_Hunter",
           "full_name": "rocklambros/React2Shell_Hunter",
@@ -61015,23 +60987,23 @@
           "clone_url": "https://github.com/rocklambros/React2Shell_Hunter.git"
         },
         {
-          "id": 1112766753,
-          "name": "react2shell-scanner-rust",
-          "full_name": "ancs21/react2shell-scanner-rust",
-          "html_url": "https://github.com/ancs21/react2shell-scanner-rust",
-          "description": "Detect CVE-2025-55182 \u0026 CVE-2025-66478 in Next.js/RSC applications (Rust)",
+          "id": 1112406626,
+          "name": "ReactNext2Shell",
+          "full_name": "FurkanKAYAPINAR/ReactNext2Shell",
+          "html_url": "https://github.com/FurkanKAYAPINAR/ReactNext2Shell",
+          "description": "CVE-2025-55182 and CVE-2025-66478",
           "stargazers_count": 1,
           "forks_count": 0,
-          "language": "Rust",
-          "updated_at": "2025-12-09T05:23:29Z",
-          "pushed_at": "2025-12-09T04:31:16Z",
-          "created_at": "2025-12-09T04:25:56Z",
+          "language": "Python",
+          "updated_at": "2025-12-10T11:34:34Z",
+          "pushed_at": "2025-12-10T11:34:30Z",
+          "created_at": "2025-12-08T15:26:43Z",
           "topics": [],
           "owner": {
-            "login": "ancs21",
-            "html_url": "https://github.com/ancs21"
+            "login": "FurkanKAYAPINAR",
+            "html_url": "https://github.com/FurkanKAYAPINAR"
           },
-          "clone_url": "https://github.com/ancs21/react2shell-scanner-rust.git"
+          "clone_url": "https://github.com/FurkanKAYAPINAR/ReactNext2Shell.git"
         },
         {
           "id": 1110776981,
@@ -61056,6 +61028,25 @@
             "html_url": "https://github.com/xkey8"
           },
           "clone_url": "https://github.com/xkey8/react2shell.git"
+        },
+        {
+          "id": 1112620187,
+          "name": "react2shell-scanner",
+          "full_name": "Shield-Cyber/react2shell-scanner",
+          "html_url": "https://github.com/Shield-Cyber/react2shell-scanner",
+          "description": "Scanner to detect the presence of CVE-2025-55182 \u0026 CVE-2025-66478 on targeted web services.",
+          "stargazers_count": 1,
+          "forks_count": 0,
+          "language": "Python",
+          "updated_at": "2026-01-28T04:54:50Z",
+          "pushed_at": "2025-12-08T22:02:10Z",
+          "created_at": "2025-12-08T21:56:29Z",
+          "topics": [],
+          "owner": {
+            "login": "Shield-Cyber",
+            "html_url": "https://github.com/Shield-Cyber"
+          },
+          "clone_url": "https://github.com/Shield-Cyber/react2shell-scanner.git"
         },
         {
           "id": 1110470458,
@@ -61086,23 +61077,32 @@
           "clone_url": "https://github.com/Saturate/CVE-2025-55182-react2shell.git"
         },
         {
-          "id": 1112620187,
+          "id": 1111251466,
           "name": "react2shell-scanner",
-          "full_name": "Shield-Cyber/react2shell-scanner",
-          "html_url": "https://github.com/Shield-Cyber/react2shell-scanner",
-          "description": "Scanner to detect the presence of CVE-2025-55182 \u0026 CVE-2025-66478 on targeted web services.",
+          "full_name": "alessiodos/react2shell-scanner",
+          "html_url": "https://github.com/alessiodos/react2shell-scanner",
+          "description": "CVE-2025-55182 \u0026 CVE-2025-66478 Detection Tool for Next.js RSC RCE",
           "stargazers_count": 1,
-          "forks_count": 0,
+          "forks_count": 2,
           "language": "Python",
-          "updated_at": "2026-01-28T04:54:50Z",
-          "pushed_at": "2025-12-08T22:02:10Z",
-          "created_at": "2025-12-08T21:56:29Z",
-          "topics": [],
+          "updated_at": "2025-12-08T08:14:01Z",
+          "pushed_at": "2025-12-06T15:21:09Z",
+          "created_at": "2025-12-06T15:20:59Z",
+          "topics": [
+            "cve-2025-55182",
+            "cve-2025-66478",
+            "nextjs",
+            "penetration-testing",
+            "python",
+            "rce",
+            "security",
+            "vulnerability-scanner"
+          ],
           "owner": {
-            "login": "Shield-Cyber",
-            "html_url": "https://github.com/Shield-Cyber"
+            "login": "alessiodos",
+            "html_url": "https://github.com/alessiodos"
           },
-          "clone_url": "https://github.com/Shield-Cyber/react2shell-scanner.git"
+          "clone_url": "https://github.com/alessiodos/react2shell-scanner.git"
         },
         {
           "id": 1109578659,
