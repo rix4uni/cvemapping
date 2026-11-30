@@ -1769,10 +1769,10 @@
           "full_name": "SHIFox8/synology-dsm-vuln-scanner",
           "html_url": "https://github.com/SHIFox8/synology-dsm-vuln-scanner",
           "description": "Detection-only vulnerability scanner for Synology DSM — CVE-2024-10441 (SA-24:20, ransomware-exploited) and CVE-2026-13684/13639 (SA-26:13). Read-only fingerprinting, no exploits. Python 3.9+, zero dependencies.",
-          "stargazers_count": 3,
+          "stargazers_count": 4,
           "forks_count": 0,
           "language": "Python",
-          "updated_at": "2026-11-25T06:25:05Z",
+          "updated_at": "2026-11-30T09:19:27Z",
           "pushed_at": "2026-10-30T09:49:41Z",
           "created_at": "2026-10-30T09:39:29Z",
           "topics": [
@@ -2463,7 +2463,7 @@
           "forks_count": 0,
           "language": "Python",
           "updated_at": "2026-11-12T06:17:47Z",
-          "pushed_at": "2026-11-29T04:58:34Z",
+          "pushed_at": "2026-11-30T05:38:08Z",
           "created_at": "2026-09-26T18:21:49Z",
           "topics": [
             "attack-surface-reduction",
@@ -14762,10 +14762,10 @@
           "full_name": "watchtowrlabs/CVE-2024-27130",
           "html_url": "https://github.com/watchtowrlabs/CVE-2024-27130",
           "description": "PoC for CVE-2024-27130",
-          "stargazers_count": 39,
+          "stargazers_count": 40,
           "forks_count": 13,
           "language": "Python",
-          "updated_at": "2026-10-24T22:33:26Z",
+          "updated_at": "2026-11-30T10:29:30Z",
           "pushed_at": "2024-05-17T10:27:07Z",
           "created_at": "2024-05-17T07:58:01Z",
           "topics": [],
@@ -43168,10 +43168,10 @@
           "full_name": "TAM-K592/CVE-2024-6387",
           "html_url": "https://github.com/TAM-K592/CVE-2024-6387",
           "description": "Recently, the OpenSSH maintainers released security updates to fix a critical vulnerability that could lead to unauthenticated remote code execution (RCE) with root privileges. This vulnerability, identified as CVE-2024-6387, resides in the OpenSSH server component (sshd), which is designed to listen for connections from client applications.",
-          "stargazers_count": 15,
+          "stargazers_count": 14,
           "forks_count": 1,
           "language": "Python",
-          "updated_at": "2026-10-19T22:40:40Z",
+          "updated_at": "2026-11-30T06:19:46Z",
           "pushed_at": "2024-07-02T03:23:00Z",
           "created_at": "2024-07-02T02:51:37Z",
           "topics": [],
@@ -43252,60 +43252,31 @@
           "clone_url": "https://github.com/l-urk/CVE-2024-6387.git"
         },
         {
-          "id": 822856797,
-          "name": "CVE-2024-6387",
-          "full_name": "P4x1s/CVE-2024-6387",
-          "html_url": "https://github.com/P4x1s/CVE-2024-6387",
-          "description": "SSH RCE PoC CVE-2024-6387",
+          "id": 823296113,
+          "name": "regreSSHion-checker",
+          "full_name": "xonoxitron/regreSSHion-checker",
+          "html_url": "https://github.com/xonoxitron/regreSSHion-checker",
+          "description": "Quickly identifies servers vulnerable to OpenSSH 'regreSSHion' (CVE-2024-6387).",
           "stargazers_count": 10,
-          "forks_count": 10,
-          "language": "C",
-          "updated_at": "2026-11-25T19:00:08Z",
-          "pushed_at": "2024-07-02T01:13:22Z",
-          "created_at": "2024-07-02T01:08:05Z",
-          "topics": [],
-          "owner": {
-            "login": "P4x1s",
-            "html_url": "https://github.com/P4x1s"
-          },
-          "clone_url": "https://github.com/P4x1s/CVE-2024-6387.git"
-        },
-        {
-          "id": 823118069,
-          "name": "ssh_exploiter_CVE-2024-6387",
-          "full_name": "AiGptCode/ssh_exploiter_CVE-2024-6387",
-          "html_url": "https://github.com/AiGptCode/ssh_exploiter_CVE-2024-6387",
-          "description": "CVE-2024-6387 with auto ip scanner and auto expliot ",
-          "stargazers_count": 10,
-          "forks_count": 3,
-          "language": "Python",
-          "updated_at": "2026-07-28T13:41:43Z",
-          "pushed_at": "2024-07-04T01:55:26Z",
-          "created_at": "2024-07-02T12:57:35Z",
+          "forks_count": 6,
+          "language": "Go",
+          "updated_at": "2025-12-27T21:24:46Z",
+          "pushed_at": "2024-07-02T19:06:01Z",
+          "created_at": "2024-07-02T18:59:54Z",
           "topics": [
-            "android",
-            "cve",
             "cve-2024-6387",
-            "exploit",
-            "ftp",
-            "hack",
-            "hacktoberfest",
-            "kali",
-            "kali-linux",
+            "glibc",
+            "golang",
             "linux",
             "openssh",
-            "python",
-            "python3",
-            "root",
-            "shell",
-            "ssh",
-            "windows"
+            "regresshion",
+            "sshd"
           ],
           "owner": {
-            "login": "AiGptCode",
-            "html_url": "https://github.com/AiGptCode"
+            "login": "xonoxitron",
+            "html_url": "https://github.com/xonoxitron"
           },
-          "clone_url": "https://github.com/AiGptCode/ssh_exploiter_CVE-2024-6387.git"
+          "clone_url": "https://github.com/xonoxitron/regreSSHion-checker.git"
         },
         {
           "id": 824382817,
@@ -43333,31 +43304,23 @@
           "clone_url": "https://github.com/0x4D31/cve-2024-6387_hassh.git"
         },
         {
-          "id": 823296113,
-          "name": "regreSSHion-checker",
-          "full_name": "xonoxitron/regreSSHion-checker",
-          "html_url": "https://github.com/xonoxitron/regreSSHion-checker",
-          "description": "Quickly identifies servers vulnerable to OpenSSH 'regreSSHion' (CVE-2024-6387).",
+          "id": 822856797,
+          "name": "CVE-2024-6387",
+          "full_name": "P4x1s/CVE-2024-6387",
+          "html_url": "https://github.com/P4x1s/CVE-2024-6387",
+          "description": "SSH RCE PoC CVE-2024-6387",
           "stargazers_count": 10,
-          "forks_count": 6,
-          "language": "Go",
-          "updated_at": "2025-12-27T21:24:46Z",
-          "pushed_at": "2024-07-02T19:06:01Z",
-          "created_at": "2024-07-02T18:59:54Z",
-          "topics": [
-            "cve-2024-6387",
-            "glibc",
-            "golang",
-            "linux",
-            "openssh",
-            "regresshion",
-            "sshd"
-          ],
+          "forks_count": 10,
+          "language": "C",
+          "updated_at": "2026-11-25T19:00:08Z",
+          "pushed_at": "2024-07-02T01:13:22Z",
+          "created_at": "2024-07-02T01:08:05Z",
+          "topics": [],
           "owner": {
-            "login": "xonoxitron",
-            "html_url": "https://github.com/xonoxitron"
+            "login": "P4x1s",
+            "html_url": "https://github.com/P4x1s"
           },
-          "clone_url": "https://github.com/xonoxitron/regreSSHion-checker.git"
+          "clone_url": "https://github.com/P4x1s/CVE-2024-6387.git"
         },
         {
           "id": 822824673,
@@ -43436,44 +43399,6 @@
           "clone_url": "https://github.com/MrR0b0t19/CVE-2024-6387-Exploit-POC.git"
         },
         {
-          "id": 824156825,
-          "name": "CVE-2024-6387",
-          "full_name": "lala-amber/CVE-2024-6387",
-          "html_url": "https://github.com/lala-amber/CVE-2024-6387",
-          "description": "",
-          "stargazers_count": 4,
-          "forks_count": 0,
-          "language": "Python",
-          "updated_at": "2025-04-30T22:30:51Z",
-          "pushed_at": "2024-07-04T13:35:57Z",
-          "created_at": "2024-07-04T13:28:53Z",
-          "topics": [],
-          "owner": {
-            "login": "lala-amber",
-            "html_url": "https://github.com/lala-amber"
-          },
-          "clone_url": "https://github.com/lala-amber/CVE-2024-6387.git"
-        },
-        {
-          "id": 822993766,
-          "name": "CVE-2024-6387-nmap",
-          "full_name": "paradessia/CVE-2024-6387-nmap",
-          "html_url": "https://github.com/paradessia/CVE-2024-6387-nmap",
-          "description": "CVE-2024-6387-nmap",
-          "stargazers_count": 4,
-          "forks_count": 1,
-          "language": "Lua",
-          "updated_at": "2025-05-25T21:24:02Z",
-          "pushed_at": "2024-07-02T08:26:46Z",
-          "created_at": "2024-07-02T08:19:55Z",
-          "topics": [],
-          "owner": {
-            "login": "paradessia",
-            "html_url": "https://github.com/paradessia"
-          },
-          "clone_url": "https://github.com/paradessia/CVE-2024-6387-nmap.git"
-        },
-        {
           "id": 823593765,
           "name": "sentinelssh",
           "full_name": "harshinsecurity/sentinelssh",
@@ -43497,6 +43422,44 @@
             "html_url": "https://github.com/harshinsecurity"
           },
           "clone_url": "https://github.com/harshinsecurity/sentinelssh.git"
+        },
+        {
+          "id": 822993766,
+          "name": "CVE-2024-6387-nmap",
+          "full_name": "paradessia/CVE-2024-6387-nmap",
+          "html_url": "https://github.com/paradessia/CVE-2024-6387-nmap",
+          "description": "CVE-2024-6387-nmap",
+          "stargazers_count": 4,
+          "forks_count": 1,
+          "language": "Lua",
+          "updated_at": "2025-05-25T21:24:02Z",
+          "pushed_at": "2024-07-02T08:26:46Z",
+          "created_at": "2024-07-02T08:19:55Z",
+          "topics": [],
+          "owner": {
+            "login": "paradessia",
+            "html_url": "https://github.com/paradessia"
+          },
+          "clone_url": "https://github.com/paradessia/CVE-2024-6387-nmap.git"
+        },
+        {
+          "id": 824156825,
+          "name": "CVE-2024-6387",
+          "full_name": "lala-amber/CVE-2024-6387",
+          "html_url": "https://github.com/lala-amber/CVE-2024-6387",
+          "description": "",
+          "stargazers_count": 4,
+          "forks_count": 0,
+          "language": "Python",
+          "updated_at": "2025-04-30T22:30:51Z",
+          "pushed_at": "2024-07-04T13:35:57Z",
+          "created_at": "2024-07-04T13:28:53Z",
+          "topics": [],
+          "owner": {
+            "login": "lala-amber",
+            "html_url": "https://github.com/lala-amber"
+          },
+          "clone_url": "https://github.com/lala-amber/CVE-2024-6387.git"
         },
         {
           "id": 823291064,
@@ -43556,6 +43519,25 @@
           "clone_url": "https://github.com/PrincipalAnthony/CVE-2024-6387-Updated-x64bit.git"
         },
         {
+          "id": 829031934,
+          "name": "CVE-2024-6387",
+          "full_name": "Ap0dexMe0/CVE-2024-6387",
+          "html_url": "https://github.com/Ap0dexMe0/CVE-2024-6387",
+          "description": "OpenSSH RCE Massive Vulnerable Scanner",
+          "stargazers_count": 3,
+          "forks_count": 1,
+          "language": "Python",
+          "updated_at": "2026-07-27T16:33:22Z",
+          "pushed_at": "2024-07-15T16:06:41Z",
+          "created_at": "2024-07-15T16:04:57Z",
+          "topics": [],
+          "owner": {
+            "login": "Ap0dexMe0",
+            "html_url": "https://github.com/Ap0dexMe0"
+          },
+          "clone_url": "https://github.com/Ap0dexMe0/CVE-2024-6387.git"
+        },
+        {
           "id": 823542110,
           "name": "CVE-2024-6387",
           "full_name": "Symbolexe/CVE-2024-6387",
@@ -43580,25 +43562,6 @@
             "html_url": "https://github.com/Symbolexe"
           },
           "clone_url": "https://github.com/Symbolexe/CVE-2024-6387.git"
-        },
-        {
-          "id": 829031934,
-          "name": "CVE-2024-6387",
-          "full_name": "Ap0dexMe0/CVE-2024-6387",
-          "html_url": "https://github.com/Ap0dexMe0/CVE-2024-6387",
-          "description": "OpenSSH RCE Massive Vulnerable Scanner",
-          "stargazers_count": 3,
-          "forks_count": 1,
-          "language": "Python",
-          "updated_at": "2026-07-27T16:33:22Z",
-          "pushed_at": "2024-07-15T16:06:41Z",
-          "created_at": "2024-07-15T16:04:57Z",
-          "topics": [],
-          "owner": {
-            "login": "Ap0dexMe0",
-            "html_url": "https://github.com/Ap0dexMe0"
-          },
-          "clone_url": "https://github.com/Ap0dexMe0/CVE-2024-6387.git"
         },
         {
           "id": 905684125,
@@ -43791,23 +43754,23 @@
           "clone_url": "https://github.com/teamos-hub/regreSSHion.git"
         },
         {
-          "id": 824544385,
-          "name": "CVE-2024-6387-template",
-          "full_name": "sardine-web/CVE-2024-6387-template",
-          "html_url": "https://github.com/sardine-web/CVE-2024-6387-template",
-          "description": "Quick regreSSHion checker (based on software version) for nuclei CVE-2024-6387",
+          "id": 836283983,
+          "name": "ssh_poc2024",
+          "full_name": "alex14324/ssh_poc2024",
+          "html_url": "https://github.com/alex14324/ssh_poc2024",
+          "description": "An exploit for CVE-2024-6387, targeting a signal handler race condition in OpenSSH's server ",
           "stargazers_count": 1,
           "forks_count": 0,
-          "language": "",
-          "updated_at": "2026-09-09T13:47:46Z",
-          "pushed_at": "2024-07-06T17:26:21Z",
-          "created_at": "2024-07-05T11:05:26Z",
+          "language": "C",
+          "updated_at": "2026-04-08T22:28:55Z",
+          "pushed_at": "2024-07-31T14:19:44Z",
+          "created_at": "2024-07-31T14:19:19Z",
           "topics": [],
           "owner": {
-            "login": "sardine-web",
-            "html_url": "https://github.com/sardine-web"
+            "login": "alex14324",
+            "html_url": "https://github.com/alex14324"
           },
-          "clone_url": "https://github.com/sardine-web/CVE-2024-6387-template.git"
+          "clone_url": "https://github.com/alex14324/ssh_poc2024.git"
         },
         {
           "id": 823065840,
@@ -43867,23 +43830,23 @@
           "clone_url": "https://github.com/passwa11/cve-2024-6387-poc.git"
         },
         {
-          "id": 827444140,
-          "name": "mitigate_ssh",
-          "full_name": "redux-sibi-jose/mitigate_ssh",
-          "html_url": "https://github.com/redux-sibi-jose/mitigate_ssh",
-          "description": " OpenSSH vulnerability CVE-2024-6387",
+          "id": 824544385,
+          "name": "CVE-2024-6387-template",
+          "full_name": "sardine-web/CVE-2024-6387-template",
+          "html_url": "https://github.com/sardine-web/CVE-2024-6387-template",
+          "description": "Quick regreSSHion checker (based on software version) for nuclei CVE-2024-6387",
           "stargazers_count": 1,
           "forks_count": 0,
-          "language": "Shell",
-          "updated_at": "2024-07-29T17:48:05Z",
-          "pushed_at": "2024-07-11T16:55:52Z",
-          "created_at": "2024-07-11T16:54:41Z",
+          "language": "",
+          "updated_at": "2026-09-09T13:47:46Z",
+          "pushed_at": "2024-07-06T17:26:21Z",
+          "created_at": "2024-07-05T11:05:26Z",
           "topics": [],
           "owner": {
-            "login": "redux-sibi-jose",
-            "html_url": "https://github.com/redux-sibi-jose"
+            "login": "sardine-web",
+            "html_url": "https://github.com/sardine-web"
           },
-          "clone_url": "https://github.com/redux-sibi-jose/mitigate_ssh.git"
+          "clone_url": "https://github.com/sardine-web/CVE-2024-6387-template.git"
         },
         {
           "id": 822953002,
@@ -43972,6 +43935,25 @@
           "clone_url": "https://github.com/identity-threat-labs/Article-RegreSSHion-CVE-2024-6387.git"
         },
         {
+          "id": 827444140,
+          "name": "mitigate_ssh",
+          "full_name": "redux-sibi-jose/mitigate_ssh",
+          "html_url": "https://github.com/redux-sibi-jose/mitigate_ssh",
+          "description": " OpenSSH vulnerability CVE-2024-6387",
+          "stargazers_count": 1,
+          "forks_count": 0,
+          "language": "Shell",
+          "updated_at": "2024-07-29T17:48:05Z",
+          "pushed_at": "2024-07-11T16:55:52Z",
+          "created_at": "2024-07-11T16:54:41Z",
+          "topics": [],
+          "owner": {
+            "login": "redux-sibi-jose",
+            "html_url": "https://github.com/redux-sibi-jose"
+          },
+          "clone_url": "https://github.com/redux-sibi-jose/mitigate_ssh.git"
+        },
+        {
           "id": 823940931,
           "name": "CVE-2024-6387-OpenSSH-Vulnerability-Checker",
           "full_name": "turbobit/CVE-2024-6387-OpenSSH-Vulnerability-Checker",
@@ -43991,25 +43973,6 @@
             "html_url": "https://github.com/turbobit"
           },
           "clone_url": "https://github.com/turbobit/CVE-2024-6387-OpenSSH-Vulnerability-Checker.git"
-        },
-        {
-          "id": 836283983,
-          "name": "ssh_poc2024",
-          "full_name": "alex14324/ssh_poc2024",
-          "html_url": "https://github.com/alex14324/ssh_poc2024",
-          "description": "An exploit for CVE-2024-6387, targeting a signal handler race condition in OpenSSH's server ",
-          "stargazers_count": 1,
-          "forks_count": 0,
-          "language": "C",
-          "updated_at": "2026-04-08T22:28:55Z",
-          "pushed_at": "2024-07-31T14:19:44Z",
-          "created_at": "2024-07-31T14:19:19Z",
-          "topics": [],
-          "owner": {
-            "login": "alex14324",
-            "html_url": "https://github.com/alex14324"
-          },
-          "clone_url": "https://github.com/alex14324/ssh_poc2024.git"
         },
         {
           "id": 823151186,
@@ -44050,23 +44013,23 @@
           "clone_url": "https://github.com/hssmo/cve-2024-6387_AImade.git"
         },
         {
-          "id": 823979710,
-          "name": "CVE-2024-6387",
-          "full_name": "sms2056/CVE-2024-6387",
-          "html_url": "https://github.com/sms2056/CVE-2024-6387",
-          "description": "",
+          "id": 825734560,
+          "name": "regreSSHion",
+          "full_name": "vkaushik-chef/regreSSHion",
+          "html_url": "https://github.com/vkaushik-chef/regreSSHion",
+          "description": "Chef Inspec profile for checking regreSSHion vulnerability CVE-2024-6387",
           "stargazers_count": 0,
           "forks_count": 0,
-          "language": "Python",
-          "updated_at": "2024-07-04T06:16:22Z",
-          "pushed_at": "2024-07-04T06:16:19Z",
-          "created_at": "2024-07-04T06:10:56Z",
+          "language": "",
+          "updated_at": "2024-07-08T12:04:36Z",
+          "pushed_at": "2024-07-08T12:04:33Z",
+          "created_at": "2024-07-08T11:48:15Z",
           "topics": [],
           "owner": {
-            "login": "sms2056",
-            "html_url": "https://github.com/sms2056"
+            "login": "vkaushik-chef",
+            "html_url": "https://github.com/vkaushik-chef"
           },
-          "clone_url": "https://github.com/sms2056/CVE-2024-6387.git"
+          "clone_url": "https://github.com/vkaushik-chef/regreSSHion.git"
         },
         {
           "id": 823067387,
@@ -44107,6 +44070,25 @@
           "clone_url": "https://github.com/daniel-odrinski/CVE-2024-6387-Mitigation-Ansible-Playbook.git"
         },
         {
+          "id": 823979710,
+          "name": "CVE-2024-6387",
+          "full_name": "sms2056/CVE-2024-6387",
+          "html_url": "https://github.com/sms2056/CVE-2024-6387",
+          "description": "",
+          "stargazers_count": 0,
+          "forks_count": 0,
+          "language": "Python",
+          "updated_at": "2024-07-04T06:16:22Z",
+          "pushed_at": "2024-07-04T06:16:19Z",
+          "created_at": "2024-07-04T06:10:56Z",
+          "topics": [],
+          "owner": {
+            "login": "sms2056",
+            "html_url": "https://github.com/sms2056"
+          },
+          "clone_url": "https://github.com/sms2056/CVE-2024-6387.git"
+        },
+        {
           "id": 823735743,
           "name": "CVE-2024-6387_poc",
           "full_name": "jocker2410/CVE-2024-6387_poc",
@@ -44124,25 +44106,6 @@
             "html_url": "https://github.com/jocker2410"
           },
           "clone_url": "https://github.com/jocker2410/CVE-2024-6387_poc.git"
-        },
-        {
-          "id": 823939765,
-          "name": "ssh-CVE-2024-6387-poc",
-          "full_name": "JackSparrowhk/ssh-CVE-2024-6387-poc",
-          "html_url": "https://github.com/JackSparrowhk/ssh-CVE-2024-6387-poc",
-          "description": "CVE-2024-6387_Check 是一款轻量级、高效的工具，旨在识别运行易受攻击的 OpenSSH 版本的服务器，专门针对最近发现的regreSSHion漏洞 (CVE-2024-6387)。此脚本有助于快速扫描多个 IP 地址、域名和 CIDR 网络范围，以检测潜在漏洞并确保您的基础设施安全。",
-          "stargazers_count": 0,
-          "forks_count": 0,
-          "language": "",
-          "updated_at": "2024-07-04T03:51:16Z",
-          "pushed_at": "2024-07-04T03:51:16Z",
-          "created_at": "2024-07-04T03:51:16Z",
-          "topics": [],
-          "owner": {
-            "login": "JackSparrowhk",
-            "html_url": "https://github.com/JackSparrowhk"
-          },
-          "clone_url": "https://github.com/JackSparrowhk/ssh-CVE-2024-6387-poc.git"
         },
         {
           "id": 822978721,
@@ -44164,23 +44127,23 @@
           "clone_url": "https://github.com/CiderAndWhisky/regression-scanner.git"
         },
         {
-          "id": 828627988,
-          "name": "CVE-2024-6387",
-          "full_name": "dream434/CVE-2024-6387",
-          "html_url": "https://github.com/dream434/CVE-2024-6387",
-          "description": " OpenSSH a publié un avis de sécurité concernant la vulnérabilité critique CVE-2024-6387. Cette vulnérabilité permet à un attaquant non authentifié d'exécuter du  code arbitraire",
+          "id": 823939765,
+          "name": "ssh-CVE-2024-6387-poc",
+          "full_name": "JackSparrowhk/ssh-CVE-2024-6387-poc",
+          "html_url": "https://github.com/JackSparrowhk/ssh-CVE-2024-6387-poc",
+          "description": "CVE-2024-6387_Check 是一款轻量级、高效的工具，旨在识别运行易受攻击的 OpenSSH 版本的服务器，专门针对最近发现的regreSSHion漏洞 (CVE-2024-6387)。此脚本有助于快速扫描多个 IP 地址、域名和 CIDR 网络范围，以检测潜在漏洞并确保您的基础设施安全。",
           "stargazers_count": 0,
           "forks_count": 0,
-          "language": "Shell",
-          "updated_at": "2025-02-22T19:30:06Z",
-          "pushed_at": "2025-02-22T19:30:02Z",
-          "created_at": "2024-07-14T18:00:49Z",
+          "language": "",
+          "updated_at": "2024-07-04T03:51:16Z",
+          "pushed_at": "2024-07-04T03:51:16Z",
+          "created_at": "2024-07-04T03:51:16Z",
           "topics": [],
           "owner": {
-            "login": "dream434",
-            "html_url": "https://github.com/dream434"
+            "login": "JackSparrowhk",
+            "html_url": "https://github.com/JackSparrowhk"
           },
-          "clone_url": "https://github.com/dream434/CVE-2024-6387.git"
+          "clone_url": "https://github.com/JackSparrowhk/ssh-CVE-2024-6387-poc.git"
         },
         {
           "id": 823665546,
@@ -44221,23 +44184,23 @@
           "clone_url": "https://github.com/CognisysGroup/CVE-2024-6387-Checker.git"
         },
         {
-          "id": 1434592636,
+          "id": 828627988,
           "name": "CVE-2024-6387",
-          "full_name": "axisops/CVE-2024-6387",
-          "html_url": "https://github.com/axisops/CVE-2024-6387",
-          "description": "regreSSHion CVE-2024-6387 Mitigation work (Ansible Role)",
+          "full_name": "dream434/CVE-2024-6387",
+          "html_url": "https://github.com/dream434/CVE-2024-6387",
+          "description": " OpenSSH a publié un avis de sécurité concernant la vulnérabilité critique CVE-2024-6387. Cette vulnérabilité permet à un attaquant non authentifié d'exécuter du  code arbitraire",
           "stargazers_count": 0,
           "forks_count": 0,
-          "language": "Python",
-          "updated_at": "2026-10-30T18:27:55Z",
-          "pushed_at": "2026-10-30T18:26:53Z",
-          "created_at": "2026-10-26T15:46:36Z",
+          "language": "Shell",
+          "updated_at": "2025-02-22T19:30:06Z",
+          "pushed_at": "2025-02-22T19:30:02Z",
+          "created_at": "2024-07-14T18:00:49Z",
           "topics": [],
           "owner": {
-            "login": "axisops",
-            "html_url": "https://github.com/axisops"
+            "login": "dream434",
+            "html_url": "https://github.com/dream434"
           },
-          "clone_url": "https://github.com/axisops/CVE-2024-6387.git"
+          "clone_url": "https://github.com/dream434/CVE-2024-6387.git"
         },
         {
           "id": 822898666,
@@ -44259,23 +44222,23 @@
           "clone_url": "https://github.com/Mufti22/CVE-2024-6387-checkher.git"
         },
         {
-          "id": 826836993,
-          "name": "cve-2024-6387-poc",
-          "full_name": "DimaMend/cve-2024-6387-poc",
-          "html_url": "https://github.com/DimaMend/cve-2024-6387-poc",
-          "description": "",
+          "id": 1434592636,
+          "name": "CVE-2024-6387",
+          "full_name": "axisops/CVE-2024-6387",
+          "html_url": "https://github.com/axisops/CVE-2024-6387",
+          "description": "regreSSHion CVE-2024-6387 Mitigation work (Ansible Role)",
           "stargazers_count": 0,
           "forks_count": 0,
-          "language": "C",
-          "updated_at": "2024-07-10T13:33:54Z",
-          "pushed_at": "2024-07-10T13:33:50Z",
-          "created_at": "2024-07-10T13:27:23Z",
+          "language": "Python",
+          "updated_at": "2026-10-30T18:27:55Z",
+          "pushed_at": "2026-10-30T18:26:53Z",
+          "created_at": "2026-10-26T15:46:36Z",
           "topics": [],
           "owner": {
-            "login": "DimaMend",
-            "html_url": "https://github.com/DimaMend"
+            "login": "axisops",
+            "html_url": "https://github.com/axisops"
           },
-          "clone_url": "https://github.com/DimaMend/cve-2024-6387-poc.git"
+          "clone_url": "https://github.com/axisops/CVE-2024-6387.git"
         },
         {
           "id": 823328220,
@@ -44295,6 +44258,25 @@
             "html_url": "https://github.com/edsonjt81"
           },
           "clone_url": "https://github.com/edsonjt81/CVE-2024-6387_Check.git"
+        },
+        {
+          "id": 826836993,
+          "name": "cve-2024-6387-poc",
+          "full_name": "DimaMend/cve-2024-6387-poc",
+          "html_url": "https://github.com/DimaMend/cve-2024-6387-poc",
+          "description": "",
+          "stargazers_count": 0,
+          "forks_count": 0,
+          "language": "C",
+          "updated_at": "2024-07-10T13:33:54Z",
+          "pushed_at": "2024-07-10T13:33:50Z",
+          "created_at": "2024-07-10T13:27:23Z",
+          "topics": [],
+          "owner": {
+            "login": "DimaMend",
+            "html_url": "https://github.com/DimaMend"
+          },
+          "clone_url": "https://github.com/DimaMend/cve-2024-6387-poc.git"
         },
         {
           "id": 826508816,
@@ -44335,25 +44317,6 @@
           "clone_url": "https://github.com/imv7/CVE-2024-6387.git"
         },
         {
-          "id": 826287983,
-          "name": "mitigate-CVE-2024-6387",
-          "full_name": "dgourillon/mitigate-CVE-2024-6387",
-          "html_url": "https://github.com/dgourillon/mitigate-CVE-2024-6387",
-          "description": "",
-          "stargazers_count": 0,
-          "forks_count": 0,
-          "language": "Shell",
-          "updated_at": "2024-07-09T16:03:07Z",
-          "pushed_at": "2024-07-09T16:03:03Z",
-          "created_at": "2024-07-09T12:16:44Z",
-          "topics": [],
-          "owner": {
-            "login": "dgourillon",
-            "html_url": "https://github.com/dgourillon"
-          },
-          "clone_url": "https://github.com/dgourillon/mitigate-CVE-2024-6387.git"
-        },
-        {
           "id": 822746375,
           "name": "CVE-2024-6387",
           "full_name": "jack0we/CVE-2024-6387",
@@ -44373,23 +44336,23 @@
           "clone_url": "https://github.com/jack0we/CVE-2024-6387.git"
         },
         {
-          "id": 824151224,
-          "name": "regreSSHion-CVE-2024-6387-",
-          "full_name": "invaderslabs/regreSSHion-CVE-2024-6387-",
-          "html_url": "https://github.com/invaderslabs/regreSSHion-CVE-2024-6387-",
-          "description": "Provides instructions for using the script to check if your OpenSSH installation is vulnerable to CVE-2024-6387",
+          "id": 826287983,
+          "name": "mitigate-CVE-2024-6387",
+          "full_name": "dgourillon/mitigate-CVE-2024-6387",
+          "html_url": "https://github.com/dgourillon/mitigate-CVE-2024-6387",
+          "description": "",
           "stargazers_count": 0,
           "forks_count": 0,
           "language": "Shell",
-          "updated_at": "2024-07-04T22:22:18Z",
-          "pushed_at": "2024-07-04T22:22:15Z",
-          "created_at": "2024-07-04T13:15:54Z",
+          "updated_at": "2024-07-09T16:03:07Z",
+          "pushed_at": "2024-07-09T16:03:03Z",
+          "created_at": "2024-07-09T12:16:44Z",
           "topics": [],
           "owner": {
-            "login": "invaderslabs",
-            "html_url": "https://github.com/invaderslabs"
+            "login": "dgourillon",
+            "html_url": "https://github.com/dgourillon"
           },
-          "clone_url": "https://github.com/invaderslabs/regreSSHion-CVE-2024-6387-.git"
+          "clone_url": "https://github.com/dgourillon/mitigate-CVE-2024-6387.git"
         },
         {
           "id": 822620870,
@@ -44409,6 +44372,25 @@
             "html_url": "https://github.com/FerasAlrimali"
           },
           "clone_url": "https://github.com/FerasAlrimali/CVE-2024-6387-POC.git"
+        },
+        {
+          "id": 824151224,
+          "name": "regreSSHion-CVE-2024-6387-",
+          "full_name": "invaderslabs/regreSSHion-CVE-2024-6387-",
+          "html_url": "https://github.com/invaderslabs/regreSSHion-CVE-2024-6387-",
+          "description": "Provides instructions for using the script to check if your OpenSSH installation is vulnerable to CVE-2024-6387",
+          "stargazers_count": 0,
+          "forks_count": 0,
+          "language": "Shell",
+          "updated_at": "2024-07-04T22:22:18Z",
+          "pushed_at": "2024-07-04T22:22:15Z",
+          "created_at": "2024-07-04T13:15:54Z",
+          "topics": [],
+          "owner": {
+            "login": "invaderslabs",
+            "html_url": "https://github.com/invaderslabs"
+          },
+          "clone_url": "https://github.com/invaderslabs/regreSSHion-CVE-2024-6387-.git"
         },
         {
           "id": 824318880,
@@ -44456,25 +44438,6 @@
           "clone_url": "https://github.com/mrmtwoj/CVE-2024-6387.git"
         },
         {
-          "id": 1433546458,
-          "name": "CVE-2024-6387-how-to-fix",
-          "full_name": "ohackercego/CVE-2024-6387-how-to-fix",
-          "html_url": "https://github.com/ohackercego/CVE-2024-6387-how-to-fix",
-          "description": "Guia de correcao e mitigacao da CVE-2024-6387 (regreSSHion / OpenSSH) (recuperado)",
-          "stargazers_count": 0,
-          "forks_count": 0,
-          "language": "",
-          "updated_at": "2026-10-25T19:16:36Z",
-          "pushed_at": "2026-10-25T19:16:32Z",
-          "created_at": "2026-10-25T19:16:27Z",
-          "topics": [],
-          "owner": {
-            "login": "ohackercego",
-            "html_url": "https://github.com/ohackercego"
-          },
-          "clone_url": "https://github.com/ohackercego/CVE-2024-6387-how-to-fix.git"
-        },
-        {
           "id": 823199952,
           "name": "CVE-2024-6387",
           "full_name": "dawnl3ss/CVE-2024-6387",
@@ -44513,33 +44476,23 @@
           "clone_url": "https://github.com/no-one-sec/CVE-2024-6387.git"
         },
         {
-          "id": 824185491,
-          "name": "regreSSHive",
-          "full_name": "4lxprime/regreSSHive",
-          "html_url": "https://github.com/4lxprime/regreSSHive",
-          "description": "rewrited SSH Exploit for CVE-2024-6387 (regreSSHion)",
+          "id": 1433546458,
+          "name": "CVE-2024-6387-how-to-fix",
+          "full_name": "ohackercego/CVE-2024-6387-how-to-fix",
+          "html_url": "https://github.com/ohackercego/CVE-2024-6387-how-to-fix",
+          "description": "Guia de correcao e mitigacao da CVE-2024-6387 (regreSSHion / OpenSSH) (recuperado)",
           "stargazers_count": 0,
-          "forks_count": 3,
-          "language": "C",
-          "updated_at": "2024-07-04T15:27:03Z",
-          "pushed_at": "2024-07-04T14:34:23Z",
-          "created_at": "2024-07-04T14:34:21Z",
-          "topics": [
-            "6387",
-            "c",
-            "cve",
-            "cve-2024-6387",
-            "exploit",
-            "poc",
-            "regresshion",
-            "ssh",
-            "sshd"
-          ],
+          "forks_count": 0,
+          "language": "",
+          "updated_at": "2026-10-25T19:16:36Z",
+          "pushed_at": "2026-10-25T19:16:32Z",
+          "created_at": "2026-10-25T19:16:27Z",
+          "topics": [],
           "owner": {
-            "login": "4lxprime",
-            "html_url": "https://github.com/4lxprime"
+            "login": "ohackercego",
+            "html_url": "https://github.com/ohackercego"
           },
-          "clone_url": "https://github.com/4lxprime/regreSSHive.git"
+          "clone_url": "https://github.com/ohackercego/CVE-2024-6387-how-to-fix.git"
         },
         {
           "id": 847548583,
@@ -44637,23 +44590,33 @@
           "clone_url": "https://github.com/YassDEV221608/CVE-2024-6387.git"
         },
         {
-          "id": 825734560,
-          "name": "regreSSHion",
-          "full_name": "vkaushik-chef/regreSSHion",
-          "html_url": "https://github.com/vkaushik-chef/regreSSHion",
-          "description": "Chef Inspec profile for checking regreSSHion vulnerability CVE-2024-6387",
+          "id": 824185491,
+          "name": "regreSSHive",
+          "full_name": "4lxprime/regreSSHive",
+          "html_url": "https://github.com/4lxprime/regreSSHive",
+          "description": "rewrited SSH Exploit for CVE-2024-6387 (regreSSHion)",
           "stargazers_count": 0,
-          "forks_count": 0,
-          "language": "",
-          "updated_at": "2024-07-08T12:04:36Z",
-          "pushed_at": "2024-07-08T12:04:33Z",
-          "created_at": "2024-07-08T11:48:15Z",
-          "topics": [],
+          "forks_count": 3,
+          "language": "C",
+          "updated_at": "2024-07-04T15:27:03Z",
+          "pushed_at": "2024-07-04T14:34:23Z",
+          "created_at": "2024-07-04T14:34:21Z",
+          "topics": [
+            "6387",
+            "c",
+            "cve",
+            "cve-2024-6387",
+            "exploit",
+            "poc",
+            "regresshion",
+            "ssh",
+            "sshd"
+          ],
           "owner": {
-            "login": "vkaushik-chef",
-            "html_url": "https://github.com/vkaushik-chef"
+            "login": "4lxprime",
+            "html_url": "https://github.com/4lxprime"
           },
-          "clone_url": "https://github.com/vkaushik-chef/regreSSHion.git"
+          "clone_url": "https://github.com/4lxprime/regreSSHive.git"
         }
       ]
     },
@@ -47508,45 +47471,6 @@
           "clone_url": "https://github.com/blkph0x/CVE_2024_30078_POC_WIFI.git"
         },
         {
-          "id": 800537570,
-          "name": "AiGPT-WordPress-Exploitation-Framework",
-          "full_name": "AiGptCode/AiGPT-WordPress-Exploitation-Framework",
-          "html_url": "https://github.com/AiGptCode/AiGPT-WordPress-Exploitation-Framework",
-          "description": "AiGPT started from the concept of CVE‑2024‑27956 , the WP Automatic CSV injection — but has been completely rebuilt into a multi‑vector, unauthenticated WordPress exploitation engine. It now chains 13 real‑world CVEs to create an administrator account or drop a web shell directly, then automatically injects a reverse shell into the active theme",
-          "stargazers_count": 136,
-          "forks_count": 34,
-          "language": "Python",
-          "updated_at": "2026-11-21T00:04:31Z",
-          "pushed_at": "2026-05-29T14:24:41Z",
-          "created_at": "2024-05-14T14:21:49Z",
-          "topics": [
-            "android",
-            "backdoor",
-            "backdoors",
-            "cve",
-            "exploit",
-            "hack",
-            "hacking",
-            "html",
-            "nuclei",
-            "nuclei-templates",
-            "php",
-            "ransomware",
-            "rce",
-            "reverse-shell",
-            "shell",
-            "website",
-            "windows",
-            "wordpress",
-            "wordpress-plugin"
-          ],
-          "owner": {
-            "login": "AiGptCode",
-            "html_url": "https://github.com/AiGptCode"
-          },
-          "clone_url": "https://github.com/AiGptCode/AiGPT-WordPress-Exploitation-Framework.git"
-        },
-        {
           "id": 893258733,
           "name": "CVE-2024-Collection",
           "full_name": "gh-ost00/CVE-2024-Collection",
@@ -47631,25 +47555,6 @@
           "clone_url": "https://github.com/robertdebock/ansible-role-cve_2024_3094.git"
         },
         {
-          "id": 740395432,
-          "name": "CVE20240108",
-          "full_name": "NUDTTAN91/CVE20240108",
-          "html_url": "https://github.com/NUDTTAN91/CVE20240108",
-          "description": "",
-          "stargazers_count": 3,
-          "forks_count": 0,
-          "language": "",
-          "updated_at": "2024-04-08T02:43:37Z",
-          "pushed_at": "2024-01-08T09:05:11Z",
-          "created_at": "2024-01-08T09:02:56Z",
-          "topics": [],
-          "owner": {
-            "login": "NUDTTAN91",
-            "html_url": "https://github.com/NUDTTAN91"
-          },
-          "clone_url": "https://github.com/NUDTTAN91/CVE20240108.git"
-        },
-        {
           "id": 740738916,
           "name": "CVE20240109",
           "full_name": "NUDTTAN91/CVE20240109",
@@ -47669,23 +47574,42 @@
           "clone_url": "https://github.com/NUDTTAN91/CVE20240109.git"
         },
         {
-          "id": 752851116,
-          "name": "Proyecto-Modular-2024",
-          "full_name": "Anet450/Proyecto-Modular-2024",
-          "html_url": "https://github.com/Anet450/Proyecto-Modular-2024",
-          "description": "CVE-2024-SinNombre",
-          "stargazers_count": 1,
+          "id": 740395432,
+          "name": "CVE20240108",
+          "full_name": "NUDTTAN91/CVE20240108",
+          "html_url": "https://github.com/NUDTTAN91/CVE20240108",
+          "description": "",
+          "stargazers_count": 3,
           "forks_count": 0,
-          "language": "C#",
-          "updated_at": "2024-06-03T17:43:57Z",
-          "pushed_at": "2024-05-07T18:42:41Z",
-          "created_at": "2024-02-05T00:32:55Z",
+          "language": "",
+          "updated_at": "2024-04-08T02:43:37Z",
+          "pushed_at": "2024-01-08T09:05:11Z",
+          "created_at": "2024-01-08T09:02:56Z",
           "topics": [],
           "owner": {
-            "login": "Anet450",
-            "html_url": "https://github.com/Anet450"
+            "login": "NUDTTAN91",
+            "html_url": "https://github.com/NUDTTAN91"
           },
-          "clone_url": "https://github.com/Anet450/Proyecto-Modular-2024.git"
+          "clone_url": "https://github.com/NUDTTAN91/CVE20240108.git"
+        },
+        {
+          "id": 750233302,
+          "name": "I-Find-CVE-2024",
+          "full_name": "CpyRe/I-Find-CVE-2024",
+          "html_url": "https://github.com/CpyRe/I-Find-CVE-2024",
+          "description": "CVE",
+          "stargazers_count": 1,
+          "forks_count": 0,
+          "language": "",
+          "updated_at": "2025-02-20T02:16:33Z",
+          "pushed_at": "2025-02-20T02:16:30Z",
+          "created_at": "2024-01-30T08:45:47Z",
+          "topics": [],
+          "owner": {
+            "login": "CpyRe",
+            "html_url": "https://github.com/CpyRe"
+          },
+          "clone_url": "https://github.com/CpyRe/I-Find-CVE-2024.git"
         },
         {
           "id": 825336973,
@@ -47707,23 +47631,42 @@
           "clone_url": "https://github.com/ildefonso0/php-7.2.34-CVE-2024.git"
         },
         {
-          "id": 750233302,
-          "name": "I-Find-CVE-2024",
-          "full_name": "CpyRe/I-Find-CVE-2024",
-          "html_url": "https://github.com/CpyRe/I-Find-CVE-2024",
-          "description": "CVE",
+          "id": 752851116,
+          "name": "Proyecto-Modular-2024",
+          "full_name": "Anet450/Proyecto-Modular-2024",
+          "html_url": "https://github.com/Anet450/Proyecto-Modular-2024",
+          "description": "CVE-2024-SinNombre",
           "stargazers_count": 1,
           "forks_count": 0,
-          "language": "",
-          "updated_at": "2025-02-20T02:16:33Z",
-          "pushed_at": "2025-02-20T02:16:30Z",
-          "created_at": "2024-01-30T08:45:47Z",
+          "language": "C#",
+          "updated_at": "2024-06-03T17:43:57Z",
+          "pushed_at": "2024-05-07T18:42:41Z",
+          "created_at": "2024-02-05T00:32:55Z",
           "topics": [],
           "owner": {
-            "login": "CpyRe",
-            "html_url": "https://github.com/CpyRe"
+            "login": "Anet450",
+            "html_url": "https://github.com/Anet450"
           },
-          "clone_url": "https://github.com/CpyRe/I-Find-CVE-2024.git"
+          "clone_url": "https://github.com/Anet450/Proyecto-Modular-2024.git"
+        },
+        {
+          "id": 753298446,
+          "name": "cve-202421626",
+          "full_name": "JayBeale/cve-202421626",
+          "html_url": "https://github.com/JayBeale/cve-202421626",
+          "description": "",
+          "stargazers_count": 0,
+          "forks_count": 0,
+          "language": "",
+          "updated_at": "2024-02-05T21:05:03Z",
+          "pushed_at": "2024-02-05T21:05:03Z",
+          "created_at": "2024-02-05T21:05:02Z",
+          "topics": [],
+          "owner": {
+            "login": "JayBeale",
+            "html_url": "https://github.com/JayBeale"
+          },
+          "clone_url": "https://github.com/JayBeale/cve-202421626.git"
         },
         {
           "id": 779642857,
@@ -47840,25 +47783,6 @@
           "clone_url": "https://github.com/buluma/ansible-role-cve_2024_3094.git"
         },
         {
-          "id": 741507605,
-          "name": "CVE-2024",
-          "full_name": "haxpunk1337/CVE-2024",
-          "html_url": "https://github.com/haxpunk1337/CVE-2024",
-          "description": "",
-          "stargazers_count": 0,
-          "forks_count": 0,
-          "language": "",
-          "updated_at": "2024-01-10T14:40:33Z",
-          "pushed_at": "2024-01-14T12:33:12Z",
-          "created_at": "2024-01-10T14:40:33Z",
-          "topics": [],
-          "owner": {
-            "login": "haxpunk1337",
-            "html_url": "https://github.com/haxpunk1337"
-          },
-          "clone_url": "https://github.com/haxpunk1337/CVE-2024.git"
-        },
-        {
           "id": 807351121,
           "name": "Rootkit-cve2024",
           "full_name": "SnoopyTools/Rootkit-cve2024",
@@ -47973,23 +47897,23 @@
           "clone_url": "https://github.com/cvendedorpro2024/cvendedorpro2024.git"
         },
         {
-          "id": 1449408820,
-          "name": "cups-cve-2024-scapy",
-          "full_name": "leila02ibrahim-dot/cups-cve-2024-scapy",
-          "html_url": "https://github.com/leila02ibrahim-dot/cups-cve-2024-scapy",
-          "description": "DAT505 CUPS Printer Discovery Exploitation and Attack Detection Using Scapy",
+          "id": 741507605,
+          "name": "CVE-2024",
+          "full_name": "haxpunk1337/CVE-2024",
+          "html_url": "https://github.com/haxpunk1337/CVE-2024",
+          "description": "",
           "stargazers_count": 0,
           "forks_count": 0,
-          "language": "Python",
-          "updated_at": "2026-11-11T09:15:01Z",
-          "pushed_at": "2026-11-11T08:14:57Z",
-          "created_at": "2026-11-07T14:00:30Z",
+          "language": "",
+          "updated_at": "2024-01-10T14:40:33Z",
+          "pushed_at": "2024-01-14T12:33:12Z",
+          "created_at": "2024-01-10T14:40:33Z",
           "topics": [],
           "owner": {
-            "login": "leila02ibrahim-dot",
-            "html_url": "https://github.com/leila02ibrahim-dot"
+            "login": "haxpunk1337",
+            "html_url": "https://github.com/haxpunk1337"
           },
-          "clone_url": "https://github.com/leila02ibrahim-dot/cups-cve-2024-scapy.git"
+          "clone_url": "https://github.com/haxpunk1337/CVE-2024.git"
         },
         {
           "id": 820952133,
@@ -48182,23 +48106,23 @@
           "clone_url": "https://github.com/a-roshbaik/CVE_2024_30078_POC_WIFI.git"
         },
         {
-          "id": 1453564419,
-          "name": "android-cve-2024-research",
-          "full_name": "okskaok3-hub/android-cve-2024-research",
-          "html_url": "https://github.com/okskaok3-hub/android-cve-2024-research",
-          "description": "Android CVE 2024 Zero-Click Exploit Chain Research - 16 CVEs combined into a zero-click chain on Android 13 (AOSP). Includes PoC code, chain mechanism, and test results.",
+          "id": 1449408820,
+          "name": "cups-cve-2024-scapy",
+          "full_name": "leila02ibrahim-dot/cups-cve-2024-scapy",
+          "html_url": "https://github.com/leila02ibrahim-dot/cups-cve-2024-scapy",
+          "description": "DAT505 CUPS Printer Discovery Exploitation and Attack Detection Using Scapy",
           "stargazers_count": 0,
           "forks_count": 0,
-          "language": "Java",
-          "updated_at": "2026-11-11T06:48:03Z",
-          "pushed_at": "2026-11-11T05:48:00Z",
-          "created_at": "2026-11-11T05:32:51Z",
+          "language": "Python",
+          "updated_at": "2026-11-11T09:15:01Z",
+          "pushed_at": "2026-11-11T08:14:57Z",
+          "created_at": "2026-11-07T14:00:30Z",
           "topics": [],
           "owner": {
-            "login": "okskaok3-hub",
-            "html_url": "https://github.com/okskaok3-hub"
+            "login": "leila02ibrahim-dot",
+            "html_url": "https://github.com/leila02ibrahim-dot"
           },
-          "clone_url": "https://github.com/okskaok3-hub/android-cve-2024-research.git"
+          "clone_url": "https://github.com/leila02ibrahim-dot/cups-cve-2024-scapy.git"
         },
         {
           "id": 828735239,
@@ -48258,23 +48182,23 @@
           "clone_url": "https://github.com/tequilasunsh1ne/CVE_2024_27292.git"
         },
         {
-          "id": 1444197015,
-          "name": "acb-giturl-cve2024-hook",
-          "full_name": "origabriel/acb-giturl-cve2024-hook",
-          "html_url": "https://github.com/origabriel/acb-giturl-cve2024-hook",
-          "description": "Authorized MSRC ACR Tasks research fixture submodule; benign one-shot listener marker; do not clone recursively outside the owned test.",
+          "id": 1453564419,
+          "name": "android-cve-2024-research",
+          "full_name": "okskaok3-hub/android-cve-2024-research",
+          "html_url": "https://github.com/okskaok3-hub/android-cve-2024-research",
+          "description": "Android CVE 2024 Zero-Click Exploit Chain Research - 16 CVEs combined into a zero-click chain on Android 13 (AOSP). Includes PoC code, chain mechanism, and test results.",
           "stargazers_count": 0,
           "forks_count": 0,
-          "language": "Shell",
-          "updated_at": "2026-11-03T11:29:25Z",
-          "pushed_at": "2026-11-03T11:29:21Z",
-          "created_at": "2026-11-03T11:29:14Z",
+          "language": "Java",
+          "updated_at": "2026-11-11T06:48:03Z",
+          "pushed_at": "2026-11-11T05:48:00Z",
+          "created_at": "2026-11-11T05:32:51Z",
           "topics": [],
           "owner": {
-            "login": "origabriel",
-            "html_url": "https://github.com/origabriel"
+            "login": "okskaok3-hub",
+            "html_url": "https://github.com/okskaok3-hub"
           },
-          "clone_url": "https://github.com/origabriel/acb-giturl-cve2024-hook.git"
+          "clone_url": "https://github.com/okskaok3-hub/android-cve-2024-research.git"
         },
         {
           "id": 823984442,
@@ -48543,23 +48467,23 @@
           "clone_url": "https://github.com/a-roshbaik/cve_2024_0044.git"
         },
         {
-          "id": 753298446,
-          "name": "cve-202421626",
-          "full_name": "JayBeale/cve-202421626",
-          "html_url": "https://github.com/JayBeale/cve-202421626",
-          "description": "",
+          "id": 1444197015,
+          "name": "acb-giturl-cve2024-hook",
+          "full_name": "origabriel/acb-giturl-cve2024-hook",
+          "html_url": "https://github.com/origabriel/acb-giturl-cve2024-hook",
+          "description": "Authorized MSRC ACR Tasks research fixture submodule; benign one-shot listener marker; do not clone recursively outside the owned test.",
           "stargazers_count": 0,
           "forks_count": 0,
-          "language": "",
-          "updated_at": "2024-02-05T21:05:03Z",
-          "pushed_at": "2024-02-05T21:05:03Z",
-          "created_at": "2024-02-05T21:05:02Z",
+          "language": "Shell",
+          "updated_at": "2026-11-03T11:29:25Z",
+          "pushed_at": "2026-11-03T11:29:21Z",
+          "created_at": "2026-11-03T11:29:14Z",
           "topics": [],
           "owner": {
-            "login": "JayBeale",
-            "html_url": "https://github.com/JayBeale"
+            "login": "origabriel",
+            "html_url": "https://github.com/origabriel"
           },
-          "clone_url": "https://github.com/JayBeale/cve-202421626.git"
+          "clone_url": "https://github.com/origabriel/acb-giturl-cve2024-hook.git"
         },
         {
           "id": 885977158,
