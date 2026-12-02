@@ -1339,23 +1339,34 @@
           "clone_url": "https://github.com/j4k0m/CVE-2016-10033.git"
         },
         {
-          "id": 1310916936,
+          "id": 1473149057,
           "name": "CVE-2016-10033",
-          "full_name": "blue-chocolates/CVE-2016-10033",
-          "html_url": "https://github.com/blue-chocolates/CVE-2016-10033",
-          "description": "",
+          "full_name": "googlesky/CVE-2016-10033",
+          "html_url": "https://github.com/googlesky/CVE-2016-10033",
+          "description": "PHPMailer isMail transport injects mail() arguments through Sender. Fixed in 5.2.18. Differential: arguments injected on vuln, refused on fixed",
           "stargazers_count": 0,
           "forks_count": 0,
           "language": "Python",
-          "updated_at": "2026-07-24T10:34:41Z",
-          "pushed_at": "2026-07-24T10:34:37Z",
-          "created_at": "2026-07-24T10:28:59Z",
-          "topics": [],
+          "updated_at": "2026-11-26T12:44:24Z",
+          "pushed_at": "2026-11-26T12:53:16Z",
+          "created_at": "2026-11-26T12:44:09Z",
+          "topics": [
+            "argument-injection",
+            "cve-2026-2016-10033",
+            "cwe-88",
+            "phpmailer",
+            "poc",
+            "proof-of-concept",
+            "python",
+            "rce",
+            "security-research",
+            "vulnerability-research"
+          ],
           "owner": {
-            "login": "blue-chocolates",
-            "html_url": "https://github.com/blue-chocolates"
+            "login": "googlesky",
+            "html_url": "https://github.com/googlesky"
           },
-          "clone_url": "https://github.com/blue-chocolates/CVE-2016-10033.git"
+          "clone_url": "https://github.com/googlesky/CVE-2016-10033.git"
         },
         {
           "id": 166266258,
@@ -1375,6 +1386,25 @@
             "html_url": "https://github.com/cved-sources"
           },
           "clone_url": "https://github.com/cved-sources/cve-2016-10033.git"
+        },
+        {
+          "id": 1310916936,
+          "name": "CVE-2016-10033",
+          "full_name": "blue-chocolates/CVE-2016-10033",
+          "html_url": "https://github.com/blue-chocolates/CVE-2016-10033",
+          "description": "",
+          "stargazers_count": 0,
+          "forks_count": 0,
+          "language": "Python",
+          "updated_at": "2026-07-24T10:34:41Z",
+          "pushed_at": "2026-07-24T10:34:37Z",
+          "created_at": "2026-07-24T10:28:59Z",
+          "topics": [],
+          "owner": {
+            "login": "blue-chocolates",
+            "html_url": "https://github.com/blue-chocolates"
+          },
+          "clone_url": "https://github.com/blue-chocolates/CVE-2016-10033.git"
         },
         {
           "id": 972751954,
@@ -1439,25 +1469,6 @@
           "clone_url": "https://github.com/Astrowmist/POC-CVE-2016-10033.git"
         },
         {
-          "id": 801707781,
-          "name": "CVE-2016-10033",
-          "full_name": "ElnurBDa/CVE-2016-10033",
-          "html_url": "https://github.com/ElnurBDa/CVE-2016-10033",
-          "description": "CVE-2016-10033 Wordpress 4.6 Exploit",
-          "stargazers_count": 0,
-          "forks_count": 0,
-          "language": "Shell",
-          "updated_at": "2024-05-16T18:56:50Z",
-          "pushed_at": "2024-05-16T18:56:47Z",
-          "created_at": "2024-05-16T18:56:39Z",
-          "topics": [],
-          "owner": {
-            "login": "ElnurBDa",
-            "html_url": "https://github.com/ElnurBDa"
-          },
-          "clone_url": "https://github.com/ElnurBDa/CVE-2016-10033.git"
-        },
-        {
           "id": 95639951,
           "name": "CVE-2016-10033",
           "full_name": "qwertyuiop12138/CVE-2016-10033",
@@ -1477,34 +1488,23 @@
           "clone_url": "https://github.com/qwertyuiop12138/CVE-2016-10033.git"
         },
         {
-          "id": 1473149057,
+          "id": 801707781,
           "name": "CVE-2016-10033",
-          "full_name": "googlesky/CVE-2016-10033",
-          "html_url": "https://github.com/googlesky/CVE-2016-10033",
-          "description": "PHPMailer isMail transport injects mail() arguments through Sender. Fixed in 5.2.18. Differential: arguments injected on vuln, refused on fixed",
+          "full_name": "ElnurBDa/CVE-2016-10033",
+          "html_url": "https://github.com/ElnurBDa/CVE-2016-10033",
+          "description": "CVE-2016-10033 Wordpress 4.6 Exploit",
           "stargazers_count": 0,
           "forks_count": 0,
-          "language": "Python",
-          "updated_at": "2026-11-26T12:44:24Z",
-          "pushed_at": "2026-11-26T12:53:16Z",
-          "created_at": "2026-11-26T12:44:09Z",
-          "topics": [
-            "argument-injection",
-            "cve-2026-2016-10033",
-            "cwe-88",
-            "phpmailer",
-            "poc",
-            "proof-of-concept",
-            "python",
-            "rce",
-            "security-research",
-            "vulnerability-research"
-          ],
+          "language": "Shell",
+          "updated_at": "2024-05-16T18:56:50Z",
+          "pushed_at": "2026-12-01T15:10:37Z",
+          "created_at": "2024-05-16T18:56:39Z",
+          "topics": [],
           "owner": {
-            "login": "googlesky",
-            "html_url": "https://github.com/googlesky"
+            "login": "ElnurBDa",
+            "html_url": "https://github.com/ElnurBDa"
           },
-          "clone_url": "https://github.com/googlesky/CVE-2016-10033.git"
+          "clone_url": "https://github.com/ElnurBDa/CVE-2016-10033.git"
         },
         {
           "id": 91805498,
@@ -5452,10 +5452,10 @@
           "full_name": "Mr-Ochobot/CVE-2016-5195",
           "html_url": "https://github.com/Mr-Ochobot/CVE-2016-5195",
           "description": "",
-          "stargazers_count": 32,
-          "forks_count": 0,
+          "stargazers_count": 35,
+          "forks_count": 1,
           "language": "C",
-          "updated_at": "2026-11-19T07:25:31Z",
+          "updated_at": "2026-12-02T08:49:30Z",
           "pushed_at": "2026-10-21T10:13:24Z",
           "created_at": "2026-10-14T09:56:23Z",
           "topics": [],

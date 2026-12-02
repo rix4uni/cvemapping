@@ -350,7 +350,7 @@
           "forks_count": 0,
           "language": "",
           "updated_at": "2026-10-21T16:39:04Z",
-          "pushed_at": "2026-11-30T13:47:09Z",
+          "pushed_at": "2026-12-01T21:12:22Z",
           "created_at": "2026-10-07T15:40:37Z",
           "topics": [],
           "owner": {
@@ -2933,7 +2933,7 @@
           "html_url": "https://github.com/pwnipc/BadParcel",
           "description": "CVE-2023-20963 PoC (Android WorkSource parcel/unparcel logic mismatch)",
           "stargazers_count": 81,
-          "forks_count": 14,
+          "forks_count": 15,
           "language": "Java",
           "updated_at": "2026-10-28T15:38:14Z",
           "pushed_at": "2024-04-27T20:15:24Z",
@@ -14874,6 +14874,25 @@
             "html_url": "https://github.com/BenEdridge"
           },
           "clone_url": "https://github.com/BenEdridge/CVE-2023-30533.git"
+        },
+        {
+          "id": 1162139589,
+          "name": "xlsx",
+          "full_name": "weareu/xlsx",
+          "html_url": "https://github.com/weareu/xlsx",
+          "description": "SheetJS xlsx 0.18.5 fork with CVE-2023-30533 and CVE-2024-22363 fixes",
+          "stargazers_count": 0,
+          "forks_count": 0,
+          "language": "JavaScript",
+          "updated_at": "2026-02-19T23:03:38Z",
+          "pushed_at": "2026-12-02T09:31:35Z",
+          "created_at": "2026-02-19T23:03:18Z",
+          "topics": [],
+          "owner": {
+            "login": "weareu",
+            "html_url": "https://github.com/weareu"
+          },
+          "clone_url": "https://github.com/weareu/xlsx.git"
         }
       ]
     },
@@ -25137,6 +25156,25 @@
           "clone_url": "https://github.com/SpamixOfficial/CVE-2023-38831.git"
         },
         {
+          "id": 1480715960,
+          "name": "CVE-Amadey-Detection-Labs",
+          "full_name": "DangGPhuc/CVE-Amadey-Detection-Labs",
+          "html_url": "https://github.com/DangGPhuc/CVE-Amadey-Detection-Labs",
+          "description": "CVE-2023-38831 Suricata IDS/IPS detection engineering and Amadey Bot v5.55 SANS FOR610 malware analysis portfolio",
+          "stargazers_count": 0,
+          "forks_count": 0,
+          "language": "Python",
+          "updated_at": "2026-12-02T12:44:55Z",
+          "pushed_at": "2026-12-02T12:39:21Z",
+          "created_at": "2026-12-02T12:39:12Z",
+          "topics": [],
+          "owner": {
+            "login": "DangGPhuc",
+            "html_url": "https://github.com/DangGPhuc"
+          },
+          "clone_url": "https://github.com/DangGPhuc/CVE-Amadey-Detection-Labs.git"
+        },
+        {
           "id": 688341659,
           "name": "CVE-2023-38831-winrar",
           "full_name": "GOTonyGO/CVE-2023-38831-winrar",
@@ -25194,23 +25232,35 @@
           "clone_url": "https://github.com/asepsaepdin/CVE-2023-38831.git"
         },
         {
-          "id": 685047347,
+          "id": 1473280084,
           "name": "CVE-2023-38831",
-          "full_name": "sh770/CVE-2023-38831",
-          "html_url": "https://github.com/sh770/CVE-2023-38831",
-          "description": "winrar exploit 6.22 \u003c=",
+          "full_name": "googlesky/CVE-2023-38831",
+          "html_url": "https://github.com/googlesky/CVE-2023-38831",
+          "description": "WinRAR duplicate-name folder trick executes a hidden script. Fixed in 6.23. Differential: script extracted on vuln, archive refused on fixed",
           "stargazers_count": 0,
           "forks_count": 0,
-          "language": "",
-          "updated_at": "2023-08-30T12:02:36Z",
-          "pushed_at": "2023-08-30T10:23:24Z",
-          "created_at": "2023-08-30T12:02:36Z",
-          "topics": [],
+          "language": "Python",
+          "updated_at": "2026-11-26T14:35:53Z",
+          "pushed_at": "2026-11-26T14:38:42Z",
+          "created_at": "2026-11-26T14:35:38Z",
+          "topics": [
+            "archive",
+            "cve-2026-2023-38831",
+            "cwe-22",
+            "poc",
+            "proof-of-concept",
+            "python",
+            "rce",
+            "security-research",
+            "spoofing",
+            "vulnerability-research",
+            "winrar"
+          ],
           "owner": {
-            "login": "sh770",
-            "html_url": "https://github.com/sh770"
+            "login": "googlesky",
+            "html_url": "https://github.com/googlesky"
           },
-          "clone_url": "https://github.com/sh770/CVE-2023-38831.git"
+          "clone_url": "https://github.com/googlesky/CVE-2023-38831.git"
         },
         {
           "id": 709081442,
@@ -25251,23 +25301,42 @@
           "clone_url": "https://github.com/Nielk74/CVE-2023-38831.git"
         },
         {
-          "id": 684673194,
-          "name": "CVE-2023-38831-Exploit-and-Detection",
-          "full_name": "ML-K-eng/CVE-2023-38831-Exploit-and-Detection",
-          "html_url": "https://github.com/ML-K-eng/CVE-2023-38831-Exploit-and-Detection",
-          "description": "This repository has both an attack detection tool and a Proof-of-Concept (PoC) Python script for the WinRAR CVE-2023-38831 vulnerability. ",
+          "id": 685008470,
+          "name": "CVE-2023-38831",
+          "full_name": "sudo-py-dev/CVE-2023-38831",
+          "html_url": "https://github.com/sudo-py-dev/CVE-2023-38831",
+          "description": "winrar exploit 6.22 \u003c=",
           "stargazers_count": 0,
           "forks_count": 0,
           "language": "Python",
-          "updated_at": "2023-08-29T16:16:01Z",
-          "pushed_at": "2023-08-29T16:15:56Z",
-          "created_at": "2023-08-29T16:12:20Z",
+          "updated_at": "2025-11-18T06:15:57Z",
+          "pushed_at": "2023-08-31T07:03:02Z",
+          "created_at": "2023-08-30T10:11:16Z",
           "topics": [],
           "owner": {
-            "login": "ML-K-eng",
-            "html_url": "https://github.com/ML-K-eng"
+            "login": "sudo-py-dev",
+            "html_url": "https://github.com/sudo-py-dev"
           },
-          "clone_url": "https://github.com/ML-K-eng/CVE-2023-38831-Exploit-and-Detection.git"
+          "clone_url": "https://github.com/sudo-py-dev/CVE-2023-38831.git"
+        },
+        {
+          "id": 1468891111,
+          "name": "re-portfolio",
+          "full_name": "Chanakya-GH/re-portfolio",
+          "html_url": "https://github.com/Chanakya-GH/re-portfolio",
+          "description": "Windows Security Reverse Engineering Lab \u0026 Defensive Memory Scanner — Static \u0026 dynamic analysis (SmokeLoader, RedLine, LockBit 3.0), Win32 C injection scanner, YARA/Sigma rules, and CVE-2023-38831 research.",
+          "stargazers_count": 0,
+          "forks_count": 0,
+          "language": "Python",
+          "updated_at": "2026-11-23T14:42:40Z",
+          "pushed_at": "2026-11-23T14:42:35Z",
+          "created_at": "2026-11-23T14:42:28Z",
+          "topics": [],
+          "owner": {
+            "login": "Chanakya-GH",
+            "html_url": "https://github.com/Chanakya-GH"
+          },
+          "clone_url": "https://github.com/Chanakya-GH/re-portfolio.git"
         },
         {
           "id": 692636502,
@@ -25287,37 +25356,6 @@
             "html_url": "https://github.com/ngothienan"
           },
           "clone_url": "https://github.com/ngothienan/CVE-2023-38831.git"
-        },
-        {
-          "id": 1473280084,
-          "name": "CVE-2023-38831",
-          "full_name": "googlesky/CVE-2023-38831",
-          "html_url": "https://github.com/googlesky/CVE-2023-38831",
-          "description": "WinRAR duplicate-name folder trick executes a hidden script. Fixed in 6.23. Differential: script extracted on vuln, archive refused on fixed",
-          "stargazers_count": 0,
-          "forks_count": 0,
-          "language": "Python",
-          "updated_at": "2026-11-26T14:35:53Z",
-          "pushed_at": "2026-11-26T14:38:42Z",
-          "created_at": "2026-11-26T14:35:38Z",
-          "topics": [
-            "archive",
-            "cve-2026-2023-38831",
-            "cwe-22",
-            "poc",
-            "proof-of-concept",
-            "python",
-            "rce",
-            "security-research",
-            "spoofing",
-            "vulnerability-research",
-            "winrar"
-          ],
-          "owner": {
-            "login": "googlesky",
-            "html_url": "https://github.com/googlesky"
-          },
-          "clone_url": "https://github.com/googlesky/CVE-2023-38831.git"
         },
         {
           "id": 712814993,
@@ -25358,42 +25396,42 @@
           "clone_url": "https://github.com/MyStuffYT/CVE-2023-38831-POC.git"
         },
         {
-          "id": 685008470,
+          "id": 685047347,
           "name": "CVE-2023-38831",
-          "full_name": "sudo-py-dev/CVE-2023-38831",
-          "html_url": "https://github.com/sudo-py-dev/CVE-2023-38831",
+          "full_name": "sh770/CVE-2023-38831",
+          "html_url": "https://github.com/sh770/CVE-2023-38831",
           "description": "winrar exploit 6.22 \u003c=",
           "stargazers_count": 0,
           "forks_count": 0,
-          "language": "Python",
-          "updated_at": "2025-11-18T06:15:57Z",
-          "pushed_at": "2023-08-31T07:03:02Z",
-          "created_at": "2023-08-30T10:11:16Z",
+          "language": "",
+          "updated_at": "2023-08-30T12:02:36Z",
+          "pushed_at": "2023-08-30T10:23:24Z",
+          "created_at": "2023-08-30T12:02:36Z",
           "topics": [],
           "owner": {
-            "login": "sudo-py-dev",
-            "html_url": "https://github.com/sudo-py-dev"
+            "login": "sh770",
+            "html_url": "https://github.com/sh770"
           },
-          "clone_url": "https://github.com/sudo-py-dev/CVE-2023-38831.git"
+          "clone_url": "https://github.com/sh770/CVE-2023-38831.git"
         },
         {
-          "id": 1468891111,
-          "name": "re-portfolio",
-          "full_name": "Chanakya-GH/re-portfolio",
-          "html_url": "https://github.com/Chanakya-GH/re-portfolio",
-          "description": "Windows Security Reverse Engineering Lab \u0026 Defensive Memory Scanner — Static \u0026 dynamic analysis (SmokeLoader, RedLine, LockBit 3.0), Win32 C injection scanner, YARA/Sigma rules, and CVE-2023-38831 research.",
+          "id": 684673194,
+          "name": "CVE-2023-38831-Exploit-and-Detection",
+          "full_name": "ML-K-eng/CVE-2023-38831-Exploit-and-Detection",
+          "html_url": "https://github.com/ML-K-eng/CVE-2023-38831-Exploit-and-Detection",
+          "description": "This repository has both an attack detection tool and a Proof-of-Concept (PoC) Python script for the WinRAR CVE-2023-38831 vulnerability. ",
           "stargazers_count": 0,
           "forks_count": 0,
           "language": "Python",
-          "updated_at": "2026-11-23T14:42:40Z",
-          "pushed_at": "2026-11-23T14:42:35Z",
-          "created_at": "2026-11-23T14:42:28Z",
+          "updated_at": "2023-08-29T16:16:01Z",
+          "pushed_at": "2023-08-29T16:15:56Z",
+          "created_at": "2023-08-29T16:12:20Z",
           "topics": [],
           "owner": {
-            "login": "Chanakya-GH",
-            "html_url": "https://github.com/Chanakya-GH"
+            "login": "ML-K-eng",
+            "html_url": "https://github.com/ML-K-eng"
           },
-          "clone_url": "https://github.com/Chanakya-GH/re-portfolio.git"
+          "clone_url": "https://github.com/ML-K-eng/CVE-2023-38831-Exploit-and-Detection.git"
         }
       ]
     },
@@ -36258,25 +36296,6 @@
       "cve_id": "CVE-2023-54391",
       "repositories": [
         {
-          "id": 1406986668,
-          "name": "CVE-2023-54391-RCE",
-          "full_name": "a0www/CVE-2023-54391-RCE",
-          "html_url": "https://github.com/a0www/CVE-2023-54391-RCE",
-          "description": "CVE-2023-54391: Proxmox VE Authentication Bypass RCE Exploit",
-          "stargazers_count": 2,
-          "forks_count": 0,
-          "language": "Python",
-          "updated_at": "2026-10-09T15:26:01Z",
-          "pushed_at": "2026-10-08T21:06:04Z",
-          "created_at": "2026-10-06T08:49:34Z",
-          "topics": [],
-          "owner": {
-            "login": "a0www",
-            "html_url": "https://github.com/a0www"
-          },
-          "clone_url": "https://github.com/a0www/CVE-2023-54391-RCE.git"
-        },
-        {
           "id": 1425299172,
           "name": "CVE-2023-54391-POC",
           "full_name": "Lewis1766/CVE-2023-54391-POC",
@@ -36560,10 +36579,10 @@
           "full_name": "R0rt1z2/CVE-2023-6241-JM",
           "html_url": "https://github.com/R0rt1z2/CVE-2023-6241-JM",
           "description": "CVE-2023-6241 (kbase_jit_free race) PoC",
-          "stargazers_count": 3,
+          "stargazers_count": 4,
           "forks_count": 1,
           "language": "C",
-          "updated_at": "2026-11-11T14:15:36Z",
+          "updated_at": "2026-12-02T03:31:27Z",
           "pushed_at": "2026-11-07T19:44:50Z",
           "created_at": "2026-11-07T19:25:31Z",
           "topics": [],
@@ -36880,7 +36899,7 @@
           "forks_count": 129,
           "language": "Shell",
           "updated_at": "2026-11-25T03:07:03Z",
-          "pushed_at": "2026-11-30T05:53:04Z",
+          "pushed_at": "2026-12-02T19:51:21Z",
           "created_at": "2022-03-19T01:54:15Z",
           "topics": [
             "bugbounty",
