@@ -2291,23 +2291,34 @@
           "clone_url": "https://github.com/Shadowshusky/CVE-2017-11882-.git"
         },
         {
-          "id": 1277421485,
-          "name": "Office-Malware-Forensics-Lab-REMnux-Static-Analysis",
-          "full_name": "Mo200909/Office-Malware-Forensics-Lab-REMnux-Static-Analysis",
-          "html_url": "https://github.com/Mo200909/Office-Malware-Forensics-Lab-REMnux-Static-Analysis",
-          "description": "Static analysis of 2 suspicious Office documents on REMnux using oletools; one matched CVE-2017-11882, the other was inconclusive.",
+          "id": 1473248913,
+          "name": "CVE-2017-11882",
+          "full_name": "googlesky/CVE-2017-11882",
+          "html_url": "https://github.com/googlesky/CVE-2017-11882",
+          "description": "Office Equation Editor stack overflow from a crafted OLE equation gives RCE. Fixed in November 2017 update. Differential: overflow on vuln, refused on fixed",
           "stargazers_count": 0,
           "forks_count": 0,
-          "language": "",
-          "updated_at": "2026-11-08T04:27:49Z",
-          "pushed_at": "2026-11-08T04:27:46Z",
-          "created_at": "2026-06-22T22:07:00Z",
-          "topics": [],
+          "language": "Python",
+          "updated_at": "2026-11-26T14:10:00Z",
+          "pushed_at": "2026-11-26T14:13:40Z",
+          "created_at": "2026-11-26T14:09:45Z",
+          "topics": [
+            "buffer-overflow",
+            "cve-2026-2017-11882",
+            "cwe-120",
+            "equation-editor",
+            "microsoft-office",
+            "poc",
+            "proof-of-concept",
+            "python",
+            "security-research",
+            "vulnerability-research"
+          ],
           "owner": {
-            "login": "Mo200909",
-            "html_url": "https://github.com/Mo200909"
+            "login": "googlesky",
+            "html_url": "https://github.com/googlesky"
           },
-          "clone_url": "https://github.com/Mo200909/Office-Malware-Forensics-Lab-REMnux-Static-Analysis.git"
+          "clone_url": "https://github.com/googlesky/CVE-2017-11882.git"
         },
         {
           "id": 1438695609,
@@ -2451,6 +2462,25 @@
           "clone_url": "https://github.com/HZachev/ABC.git"
         },
         {
+          "id": 1277421485,
+          "name": "Office-Malware-Forensics-Lab-REMnux-Static-Analysis",
+          "full_name": "Mo200909/Office-Malware-Forensics-Lab-REMnux-Static-Analysis",
+          "html_url": "https://github.com/Mo200909/Office-Malware-Forensics-Lab-REMnux-Static-Analysis",
+          "description": "Static analysis of 2 suspicious Office documents on REMnux using oletools; one matched CVE-2017-11882, the other was inconclusive.",
+          "stargazers_count": 0,
+          "forks_count": 0,
+          "language": "",
+          "updated_at": "2026-11-08T04:27:49Z",
+          "pushed_at": "2026-12-13T05:51:04Z",
+          "created_at": "2026-06-22T22:07:00Z",
+          "topics": [],
+          "owner": {
+            "login": "Mo200909",
+            "html_url": "https://github.com/Mo200909"
+          },
+          "clone_url": "https://github.com/Mo200909/Office-Malware-Forensics-Lab-REMnux-Static-Analysis.git"
+        },
+        {
           "id": 1476004479,
           "name": "SOC114-Phishing-Malware-Containment",
           "full_name": "ugartificalg8djpg/SOC114-Phishing-Malware-Containment",
@@ -2468,36 +2498,6 @@
             "html_url": "https://github.com/ugartificalg8djpg"
           },
           "clone_url": "https://github.com/ugartificalg8djpg/SOC114-Phishing-Malware-Containment.git"
-        },
-        {
-          "id": 1473248913,
-          "name": "CVE-2017-11882",
-          "full_name": "googlesky/CVE-2017-11882",
-          "html_url": "https://github.com/googlesky/CVE-2017-11882",
-          "description": "Office Equation Editor stack overflow from a crafted OLE equation gives RCE. Fixed in November 2017 update. Differential: overflow on vuln, refused on fixed",
-          "stargazers_count": 0,
-          "forks_count": 0,
-          "language": "Python",
-          "updated_at": "2026-11-26T14:10:00Z",
-          "pushed_at": "2026-11-26T14:13:40Z",
-          "created_at": "2026-11-26T14:09:45Z",
-          "topics": [
-            "buffer-overflow",
-            "cve-2026-2017-11882",
-            "cwe-120",
-            "equation-editor",
-            "microsoft-office",
-            "poc",
-            "proof-of-concept",
-            "python",
-            "security-research",
-            "vulnerability-research"
-          ],
-          "owner": {
-            "login": "googlesky",
-            "html_url": "https://github.com/googlesky"
-          },
-          "clone_url": "https://github.com/googlesky/CVE-2017-11882.git"
         }
       ]
     },
@@ -2664,7 +2664,7 @@
           "html_url": "https://github.com/lizhianyuguangming/TomcatScanPro",
           "description": "tomcat自动化漏洞扫描利用工具，支持批量弱口令检测、后台部署war包getshell、CVE-2017-12615 文件上传、CVE-2020-1938/CNVD-2020-10487 文件包含",
           "stargazers_count": 298,
-          "forks_count": 24,
+          "forks_count": 23,
           "language": "Python",
           "updated_at": "2026-11-27T11:50:06Z",
           "pushed_at": "2026-06-16T13:16:53Z",
