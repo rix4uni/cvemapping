@@ -1755,36 +1755,6 @@
       "cve_id": "CVE-2024-10441",
       "repositories": [
         {
-          "id": 1439532588,
-          "name": "synology-dsm-vuln-scanner",
-          "full_name": "SHIFox8/synology-dsm-vuln-scanner",
-          "html_url": "https://github.com/SHIFox8/synology-dsm-vuln-scanner",
-          "description": "Detection-only vulnerability scanner for Synology DSM — CVE-2024-10441 (SA-24:20, ransomware-exploited) and CVE-2026-13684/13639 (SA-26:13). Read-only fingerprinting, no exploits. Python 3.9+, zero dependencies.",
-          "stargazers_count": 3,
-          "forks_count": 0,
-          "language": "Python",
-          "updated_at": "2026-12-14T09:37:14Z",
-          "pushed_at": "2026-10-30T09:49:41Z",
-          "created_at": "2026-10-30T09:39:29Z",
-          "topics": [
-            "cve-2024-10441",
-            "cve-2026-13684",
-            "dsm",
-            "infosec",
-            "nas",
-            "python",
-            "ransomware",
-            "security",
-            "synology",
-            "vulnerability-scanner"
-          ],
-          "owner": {
-            "login": "SHIFox8",
-            "html_url": "https://github.com/SHIFox8"
-          },
-          "clone_url": "https://github.com/SHIFox8/synology-dsm-vuln-scanner.git"
-        },
-        {
           "id": 1469461249,
           "name": "CVE-2024-10441",
           "full_name": "cveForge/CVE-2024-10441",
@@ -6623,6 +6593,25 @@
             "html_url": "https://github.com/rdoix"
           },
           "clone_url": "https://github.com/rdoix/cve-2024-21762-checker.git"
+        },
+        {
+          "id": 1496927382,
+          "name": "CVE-2024-21762",
+          "full_name": "rightclickhack/CVE-2024-21762",
+          "html_url": "https://github.com/rightclickhack/CVE-2024-21762",
+          "description": "CLI tool to check whether a FortiGate SSL VPN is vulnerable to CVE-2024-21762 (auth bypass). For authorized security testing only.",
+          "stargazers_count": 0,
+          "forks_count": 0,
+          "language": "Python",
+          "updated_at": "2026-12-14T21:29:27Z",
+          "pushed_at": "2026-12-14T21:35:08Z",
+          "created_at": "2026-12-14T21:28:39Z",
+          "topics": [],
+          "owner": {
+            "login": "rightclickhack",
+            "html_url": "https://github.com/rightclickhack"
+          },
+          "clone_url": "https://github.com/rightclickhack/CVE-2024-21762.git"
         },
         {
           "id": 877697658,
@@ -19077,10 +19066,10 @@
           "full_name": "amlweems/xzbot",
           "html_url": "https://github.com/amlweems/xzbot",
           "description": "notes, honeypot, and exploit demo for the xz backdoor (CVE-2024-3094)",
-          "stargazers_count": 3561,
+          "stargazers_count": 3562,
           "forks_count": 233,
           "language": "Go",
-          "updated_at": "2026-12-13T19:28:25Z",
+          "updated_at": "2026-12-15T05:29:48Z",
           "pushed_at": "2024-04-03T04:58:50Z",
           "created_at": "2024-04-01T14:28:09Z",
           "topics": [],
@@ -19751,6 +19740,170 @@
           "clone_url": "https://github.com/galacticquest/cve-2024-3094-detect.git"
         },
         {
+          "id": 780459583,
+          "name": "CVE-2024-3094",
+          "full_name": "zpxlz/CVE-2024-3094",
+          "html_url": "https://github.com/zpxlz/CVE-2024-3094",
+          "description": "Obsidian notes about CVE-2024-3094",
+          "stargazers_count": 0,
+          "forks_count": 0,
+          "language": "",
+          "updated_at": "2024-05-05T20:16:30Z",
+          "pushed_at": "2024-05-05T20:16:27Z",
+          "created_at": "2024-04-01T14:28:12Z",
+          "topics": [],
+          "owner": {
+            "login": "zpxlz",
+            "html_url": "https://github.com/zpxlz"
+          },
+          "clone_url": "https://github.com/zpxlz/CVE-2024-3094.git"
+        },
+        {
+          "id": 780033593,
+          "name": "CVE-2024-3094-patcher",
+          "full_name": "Simplifi-ED/CVE-2024-3094-patcher",
+          "html_url": "https://github.com/Simplifi-ED/CVE-2024-3094-patcher",
+          "description": "Ansible playbook for patching CVE-2024-3094",
+          "stargazers_count": 0,
+          "forks_count": 0,
+          "language": "",
+          "updated_at": "2024-03-31T14:09:29Z",
+          "pushed_at": "2024-03-31T15:36:28Z",
+          "created_at": "2024-03-31T14:09:28Z",
+          "topics": [],
+          "owner": {
+            "login": "Simplifi-ED",
+            "html_url": "https://github.com/Simplifi-ED"
+          },
+          "clone_url": "https://github.com/Simplifi-ED/CVE-2024-3094-patcher.git"
+        },
+        {
+          "id": 1434591779,
+          "name": "CVE-2024-3094",
+          "full_name": "axisops/CVE-2024-3094",
+          "html_url": "https://github.com/axisops/CVE-2024-3094",
+          "description": "xz Backdoor CVE-2024-3094 Detection and Mitigation work (Ansible Role)",
+          "stargazers_count": 0,
+          "forks_count": 0,
+          "language": "Python",
+          "updated_at": "2026-10-30T18:27:55Z",
+          "pushed_at": "2026-10-30T18:26:51Z",
+          "created_at": "2026-10-26T15:45:56Z",
+          "topics": [],
+          "owner": {
+            "login": "axisops",
+            "html_url": "https://github.com/axisops"
+          },
+          "clone_url": "https://github.com/axisops/CVE-2024-3094.git"
+        },
+        {
+          "id": 786174088,
+          "name": "Detectar-Backdoor-en-liblzma-de-XZ-utils-CVE-2024-3094-",
+          "full_name": "fevar54/Detectar-Backdoor-en-liblzma-de-XZ-utils-CVE-2024-3094-",
+          "html_url": "https://github.com/fevar54/Detectar-Backdoor-en-liblzma-de-XZ-utils-CVE-2024-3094-",
+          "description": "Regla YARA para detectar el backdoor de liblzma en XZ Utils 5.6.0/5.6.1 (CVE-2024-3094).",
+          "stargazers_count": 0,
+          "forks_count": 0,
+          "language": "",
+          "updated_at": "2026-08-25T16:46:02Z",
+          "pushed_at": "2024-04-13T16:46:19Z",
+          "created_at": "2024-04-13T16:37:32Z",
+          "topics": [
+            "sigma-yara-detection"
+          ],
+          "owner": {
+            "login": "fevar54",
+            "html_url": "https://github.com/fevar54"
+          },
+          "clone_url": "https://github.com/fevar54/Detectar-Backdoor-en-liblzma-de-XZ-utils-CVE-2024-3094-.git"
+        },
+        {
+          "id": 782827523,
+          "name": "xz-backdoor-scan",
+          "full_name": "Juul/xz-backdoor-scan",
+          "html_url": "https://github.com/Juul/xz-backdoor-scan",
+          "description": "Scan for files containing the signature from the `xz` backdoor (CVE-2024-3094)",
+          "stargazers_count": 0,
+          "forks_count": 0,
+          "language": "C",
+          "updated_at": "2024-04-06T06:30:17Z",
+          "pushed_at": "2024-04-07T05:37:08Z",
+          "created_at": "2024-04-06T06:29:43Z",
+          "topics": [],
+          "owner": {
+            "login": "Juul",
+            "html_url": "https://github.com/Juul"
+          },
+          "clone_url": "https://github.com/Juul/xz-backdoor-scan.git"
+        },
+        {
+          "id": 1345176914,
+          "name": "campanile",
+          "full_name": "Cruxia-Labs/campanile",
+          "html_url": "https://github.com/Cruxia-Labs/campanile",
+          "description": "Git line-custody inversion observatory \u0026 prohibition scar analyzer calibrated on a 406-repo PyPI fleet and CVE-2024-3094 (xz).",
+          "stargazers_count": 0,
+          "forks_count": 0,
+          "language": "Python",
+          "updated_at": "2026-12-09T20:08:49Z",
+          "pushed_at": "2026-12-14T17:17:33Z",
+          "created_at": "2026-08-24T16:35:24Z",
+          "topics": [
+            "cve-2024-3094",
+            "git-forensics",
+            "open-source-security",
+            "supply-chain-security",
+            "xz-utils"
+          ],
+          "owner": {
+            "login": "Cruxia-Labs",
+            "html_url": "https://github.com/Cruxia-Labs"
+          },
+          "clone_url": "https://github.com/Cruxia-Labs/campanile.git"
+        },
+        {
+          "id": 779897643,
+          "name": "CVE-2024-3094",
+          "full_name": "isuruwa/CVE-2024-3094",
+          "html_url": "https://github.com/isuruwa/CVE-2024-3094",
+          "description": "CVE-2024-3094",
+          "stargazers_count": 0,
+          "forks_count": 0,
+          "language": "",
+          "updated_at": "2024-03-31T05:32:39Z",
+          "pushed_at": "2024-03-31T05:31:44Z",
+          "created_at": "2024-03-31T04:50:09Z",
+          "topics": [
+            "cve-2024-3094",
+            "xz",
+            "xz-utils"
+          ],
+          "owner": {
+            "login": "isuruwa",
+            "html_url": "https://github.com/isuruwa"
+          },
+          "clone_url": "https://github.com/isuruwa/CVE-2024-3094.git"
+        },
+        {
+          "id": 779823084,
+          "name": "CVE-2024-3094-checker",
+          "full_name": "hazemkya/CVE-2024-3094-checker",
+          "html_url": "https://github.com/hazemkya/CVE-2024-3094-checker",
+          "description": "",
+          "stargazers_count": 0,
+          "forks_count": 0,
+          "language": "Shell",
+          "updated_at": "2024-03-31T00:17:52Z",
+          "pushed_at": "2024-03-31T00:40:48Z",
+          "created_at": "2024-03-30T21:56:17Z",
+          "topics": [],
+          "owner": {
+            "login": "hazemkya",
+            "html_url": "https://github.com/hazemkya"
+          },
+          "clone_url": "https://github.com/hazemkya/CVE-2024-3094-checker.git"
+        },
+        {
           "id": 1308758348,
           "name": "Report-XZ-Utils-CVE-2024-3094",
           "full_name": "Preacher98/Report-XZ-Utils-CVE-2024-3094",
@@ -19798,88 +19951,6 @@
           "clone_url": "https://github.com/Seif-Abdelhamid/tarball-tag-audit.git"
         },
         {
-          "id": 786174088,
-          "name": "Detectar-Backdoor-en-liblzma-de-XZ-utils-CVE-2024-3094-",
-          "full_name": "fevar54/Detectar-Backdoor-en-liblzma-de-XZ-utils-CVE-2024-3094-",
-          "html_url": "https://github.com/fevar54/Detectar-Backdoor-en-liblzma-de-XZ-utils-CVE-2024-3094-",
-          "description": "Regla YARA para detectar el backdoor de liblzma en XZ Utils 5.6.0/5.6.1 (CVE-2024-3094).",
-          "stargazers_count": 0,
-          "forks_count": 0,
-          "language": "",
-          "updated_at": "2026-08-25T16:46:02Z",
-          "pushed_at": "2024-04-13T16:46:19Z",
-          "created_at": "2024-04-13T16:37:32Z",
-          "topics": [
-            "sigma-yara-detection"
-          ],
-          "owner": {
-            "login": "fevar54",
-            "html_url": "https://github.com/fevar54"
-          },
-          "clone_url": "https://github.com/fevar54/Detectar-Backdoor-en-liblzma-de-XZ-utils-CVE-2024-3094-.git"
-        },
-        {
-          "id": 782827523,
-          "name": "xz-backdoor-scan",
-          "full_name": "Juul/xz-backdoor-scan",
-          "html_url": "https://github.com/Juul/xz-backdoor-scan",
-          "description": "Scan for files containing the signature from the `xz` backdoor (CVE-2024-3094)",
-          "stargazers_count": 0,
-          "forks_count": 0,
-          "language": "C",
-          "updated_at": "2024-04-06T06:30:17Z",
-          "pushed_at": "2024-04-07T05:37:08Z",
-          "created_at": "2024-04-06T06:29:43Z",
-          "topics": [],
-          "owner": {
-            "login": "Juul",
-            "html_url": "https://github.com/Juul"
-          },
-          "clone_url": "https://github.com/Juul/xz-backdoor-scan.git"
-        },
-        {
-          "id": 779897643,
-          "name": "CVE-2024-3094",
-          "full_name": "isuruwa/CVE-2024-3094",
-          "html_url": "https://github.com/isuruwa/CVE-2024-3094",
-          "description": "CVE-2024-3094",
-          "stargazers_count": 0,
-          "forks_count": 0,
-          "language": "",
-          "updated_at": "2024-03-31T05:32:39Z",
-          "pushed_at": "2024-03-31T05:31:44Z",
-          "created_at": "2024-03-31T04:50:09Z",
-          "topics": [
-            "cve-2024-3094",
-            "xz",
-            "xz-utils"
-          ],
-          "owner": {
-            "login": "isuruwa",
-            "html_url": "https://github.com/isuruwa"
-          },
-          "clone_url": "https://github.com/isuruwa/CVE-2024-3094.git"
-        },
-        {
-          "id": 779823084,
-          "name": "CVE-2024-3094-checker",
-          "full_name": "hazemkya/CVE-2024-3094-checker",
-          "html_url": "https://github.com/hazemkya/CVE-2024-3094-checker",
-          "description": "",
-          "stargazers_count": 0,
-          "forks_count": 0,
-          "language": "Shell",
-          "updated_at": "2024-03-31T00:17:52Z",
-          "pushed_at": "2024-03-31T00:40:48Z",
-          "created_at": "2024-03-30T21:56:17Z",
-          "topics": [],
-          "owner": {
-            "login": "hazemkya",
-            "html_url": "https://github.com/hazemkya"
-          },
-          "clone_url": "https://github.com/hazemkya/CVE-2024-3094-checker.git"
-        },
-        {
           "id": 1494104336,
           "name": "xz-cve-2024-3094-audit",
           "full_name": "yyerenburh/xz-cve-2024-3094-audit",
@@ -19889,7 +19960,7 @@
           "forks_count": 0,
           "language": "Shell",
           "updated_at": "2026-12-12T16:18:35Z",
-          "pushed_at": "2026-12-12T16:18:32Z",
+          "pushed_at": "2026-12-14T18:15:25Z",
           "created_at": "2026-12-12T16:18:27Z",
           "topics": [],
           "owner": {
@@ -19897,63 +19968,6 @@
             "html_url": "https://github.com/yyerenburh"
           },
           "clone_url": "https://github.com/yyerenburh/xz-cve-2024-3094-audit.git"
-        },
-        {
-          "id": 1445641003,
-          "name": "xz-utils-case-study",
-          "full_name": "Skytheguy7/xz-utils-case-study",
-          "html_url": "https://github.com/Skytheguy7/xz-utils-case-study",
-          "description": "Cybersecurity Analyst project examining the XZ Utils Backdoor (CVE-2024-3094) and lessons learned from a major software supply chain attack.",
-          "stargazers_count": 0,
-          "forks_count": 0,
-          "language": "",
-          "updated_at": "2026-11-04T12:45:33Z",
-          "pushed_at": "2026-11-04T12:45:29Z",
-          "created_at": "2026-11-04T12:38:02Z",
-          "topics": [],
-          "owner": {
-            "login": "Skytheguy7",
-            "html_url": "https://github.com/Skytheguy7"
-          },
-          "clone_url": "https://github.com/Skytheguy7/xz-utils-case-study.git"
-        },
-        {
-          "id": 1211414704,
-          "name": "CVE-2024-3094",
-          "full_name": "Ava-Vispilio/CVE-2024-3094",
-          "html_url": "https://github.com/Ava-Vispilio/CVE-2024-3094",
-          "description": "",
-          "stargazers_count": 0,
-          "forks_count": 0,
-          "language": "Shell",
-          "updated_at": "2026-11-02T19:32:08Z",
-          "pushed_at": "2026-11-02T19:32:04Z",
-          "created_at": "2026-04-15T11:20:31Z",
-          "topics": [],
-          "owner": {
-            "login": "Ava-Vispilio",
-            "html_url": "https://github.com/Ava-Vispilio"
-          },
-          "clone_url": "https://github.com/Ava-Vispilio/CVE-2024-3094.git"
-        },
-        {
-          "id": 779717708,
-          "name": "CVE-2024-3094",
-          "full_name": "ashwani95/CVE-2024-3094",
-          "html_url": "https://github.com/ashwani95/CVE-2024-3094",
-          "description": "",
-          "stargazers_count": 0,
-          "forks_count": 0,
-          "language": "Shell",
-          "updated_at": "2024-03-30T15:29:38Z",
-          "pushed_at": "2024-03-30T17:00:39Z",
-          "created_at": "2024-03-30T15:29:05Z",
-          "topics": [],
-          "owner": {
-            "login": "ashwani95",
-            "html_url": "https://github.com/ashwani95"
-          },
-          "clone_url": "https://github.com/ashwani95/CVE-2024-3094.git"
         },
         {
           "id": 781963666,
@@ -19994,23 +20008,23 @@
           "clone_url": "https://github.com/TheTorjanCaptain/CVE-2024-3094-Checker.git"
         },
         {
-          "id": 1434591779,
+          "id": 779717708,
           "name": "CVE-2024-3094",
-          "full_name": "axisops/CVE-2024-3094",
-          "html_url": "https://github.com/axisops/CVE-2024-3094",
-          "description": "xz Backdoor CVE-2024-3094 Detection and Mitigation work (Ansible Role)",
+          "full_name": "ashwani95/CVE-2024-3094",
+          "html_url": "https://github.com/ashwani95/CVE-2024-3094",
+          "description": "",
           "stargazers_count": 0,
           "forks_count": 0,
-          "language": "Python",
-          "updated_at": "2026-10-30T18:27:55Z",
-          "pushed_at": "2026-10-30T18:26:51Z",
-          "created_at": "2026-10-26T15:45:56Z",
+          "language": "Shell",
+          "updated_at": "2024-03-30T15:29:38Z",
+          "pushed_at": "2024-03-30T17:00:39Z",
+          "created_at": "2024-03-30T15:29:05Z",
           "topics": [],
           "owner": {
-            "login": "axisops",
-            "html_url": "https://github.com/axisops"
+            "login": "ashwani95",
+            "html_url": "https://github.com/ashwani95"
           },
-          "clone_url": "https://github.com/axisops/CVE-2024-3094.git"
+          "clone_url": "https://github.com/ashwani95/CVE-2024-3094.git"
         },
         {
           "id": 781419608,
@@ -20032,23 +20046,42 @@
           "clone_url": "https://github.com/MagpieRYL/CVE-2024-3094-backdoor-env-container.git"
         },
         {
-          "id": 780121031,
+          "id": 1445641003,
+          "name": "xz-utils-case-study",
+          "full_name": "Skytheguy7/xz-utils-case-study",
+          "html_url": "https://github.com/Skytheguy7/xz-utils-case-study",
+          "description": "Cybersecurity Analyst project examining the XZ Utils Backdoor (CVE-2024-3094) and lessons learned from a major software supply chain attack.",
+          "stargazers_count": 0,
+          "forks_count": 0,
+          "language": "",
+          "updated_at": "2026-11-04T12:45:33Z",
+          "pushed_at": "2026-11-04T12:45:29Z",
+          "created_at": "2026-11-04T12:38:02Z",
+          "topics": [],
+          "owner": {
+            "login": "Skytheguy7",
+            "html_url": "https://github.com/Skytheguy7"
+          },
+          "clone_url": "https://github.com/Skytheguy7/xz-utils-case-study.git"
+        },
+        {
+          "id": 1211414704,
           "name": "CVE-2024-3094",
-          "full_name": "Mustafa1986/CVE-2024-3094",
-          "html_url": "https://github.com/Mustafa1986/CVE-2024-3094",
+          "full_name": "Ava-Vispilio/CVE-2024-3094",
+          "html_url": "https://github.com/Ava-Vispilio/CVE-2024-3094",
           "description": "",
           "stargazers_count": 0,
           "forks_count": 0,
-          "language": "Python",
-          "updated_at": "2024-04-01T05:49:11Z",
-          "pushed_at": "2024-04-01T05:49:08Z",
-          "created_at": "2024-03-31T18:46:58Z",
+          "language": "Shell",
+          "updated_at": "2026-11-02T19:32:08Z",
+          "pushed_at": "2026-11-02T19:32:04Z",
+          "created_at": "2026-04-15T11:20:31Z",
           "topics": [],
           "owner": {
-            "login": "Mustafa1986",
-            "html_url": "https://github.com/Mustafa1986"
+            "login": "Ava-Vispilio",
+            "html_url": "https://github.com/Ava-Vispilio"
           },
-          "clone_url": "https://github.com/Mustafa1986/CVE-2024-3094.git"
+          "clone_url": "https://github.com/Ava-Vispilio/CVE-2024-3094.git"
         },
         {
           "id": 779476965,
@@ -20089,42 +20122,23 @@
           "clone_url": "https://github.com/bioless/xz_cve-2024-3094_detection.git"
         },
         {
-          "id": 780105802,
-          "name": "CVE-2024-3094-Nmap-NSE-script",
-          "full_name": "spidygal/CVE-2024-3094-Nmap-NSE-script",
-          "html_url": "https://github.com/spidygal/CVE-2024-3094-Nmap-NSE-script",
+          "id": 780121031,
+          "name": "CVE-2024-3094",
+          "full_name": "Mustafa1986/CVE-2024-3094",
+          "html_url": "https://github.com/Mustafa1986/CVE-2024-3094",
           "description": "",
           "stargazers_count": 0,
           "forks_count": 0,
-          "language": "",
-          "updated_at": "2024-03-31T17:53:11Z",
-          "pushed_at": "2024-03-31T17:56:48Z",
-          "created_at": "2024-03-31T17:53:11Z",
+          "language": "Python",
+          "updated_at": "2024-04-01T05:49:11Z",
+          "pushed_at": "2024-04-01T05:49:08Z",
+          "created_at": "2024-03-31T18:46:58Z",
           "topics": [],
           "owner": {
-            "login": "spidygal",
-            "html_url": "https://github.com/spidygal"
+            "login": "Mustafa1986",
+            "html_url": "https://github.com/Mustafa1986"
           },
-          "clone_url": "https://github.com/spidygal/CVE-2024-3094-Nmap-NSE-script.git"
-        },
-        {
-          "id": 779449882,
-          "name": "xz_utils-CVE-2024-3094",
-          "full_name": "OpensourceICTSolutions/xz_utils-CVE-2024-3094",
-          "html_url": "https://github.com/OpensourceICTSolutions/xz_utils-CVE-2024-3094",
-          "description": "",
-          "stargazers_count": 0,
-          "forks_count": 0,
-          "language": "",
-          "updated_at": "2024-03-29T21:41:42Z",
-          "pushed_at": "2024-03-29T21:42:42Z",
-          "created_at": "2024-03-29T21:41:42Z",
-          "topics": [],
-          "owner": {
-            "login": "OpensourceICTSolutions",
-            "html_url": "https://github.com/OpensourceICTSolutions"
-          },
-          "clone_url": "https://github.com/OpensourceICTSolutions/xz_utils-CVE-2024-3094.git"
+          "clone_url": "https://github.com/Mustafa1986/CVE-2024-3094.git"
         },
         {
           "id": 780700554,
@@ -20165,23 +20179,23 @@
           "clone_url": "https://github.com/hackingetico21/revisaxzutils.git"
         },
         {
-          "id": 780033593,
-          "name": "CVE-2024-3094-patcher",
-          "full_name": "Simplifi-ED/CVE-2024-3094-patcher",
-          "html_url": "https://github.com/Simplifi-ED/CVE-2024-3094-patcher",
-          "description": "Ansible playbook for patching CVE-2024-3094",
+          "id": 779449882,
+          "name": "xz_utils-CVE-2024-3094",
+          "full_name": "OpensourceICTSolutions/xz_utils-CVE-2024-3094",
+          "html_url": "https://github.com/OpensourceICTSolutions/xz_utils-CVE-2024-3094",
+          "description": "",
           "stargazers_count": 0,
           "forks_count": 0,
           "language": "",
-          "updated_at": "2024-03-31T14:09:29Z",
-          "pushed_at": "2024-03-31T15:36:28Z",
-          "created_at": "2024-03-31T14:09:28Z",
+          "updated_at": "2024-03-29T21:41:42Z",
+          "pushed_at": "2024-03-29T21:42:42Z",
+          "created_at": "2024-03-29T21:41:42Z",
           "topics": [],
           "owner": {
-            "login": "Simplifi-ED",
-            "html_url": "https://github.com/Simplifi-ED"
+            "login": "OpensourceICTSolutions",
+            "html_url": "https://github.com/OpensourceICTSolutions"
           },
-          "clone_url": "https://github.com/Simplifi-ED/CVE-2024-3094-patcher.git"
+          "clone_url": "https://github.com/OpensourceICTSolutions/xz_utils-CVE-2024-3094.git"
         },
         {
           "id": 780489939,
@@ -20279,23 +20293,23 @@
           "clone_url": "https://github.com/mightysai1997/CVE-2024-3094-info.git"
         },
         {
-          "id": 780459583,
-          "name": "CVE-2024-3094",
-          "full_name": "zpxlz/CVE-2024-3094",
-          "html_url": "https://github.com/zpxlz/CVE-2024-3094",
-          "description": "Obsidian notes about CVE-2024-3094",
+          "id": 780105802,
+          "name": "CVE-2024-3094-Nmap-NSE-script",
+          "full_name": "spidygal/CVE-2024-3094-Nmap-NSE-script",
+          "html_url": "https://github.com/spidygal/CVE-2024-3094-Nmap-NSE-script",
+          "description": "",
           "stargazers_count": 0,
           "forks_count": 0,
           "language": "",
-          "updated_at": "2024-05-05T20:16:30Z",
-          "pushed_at": "2024-05-05T20:16:27Z",
-          "created_at": "2024-04-01T14:28:12Z",
+          "updated_at": "2024-03-31T17:53:11Z",
+          "pushed_at": "2024-03-31T17:56:48Z",
+          "created_at": "2024-03-31T17:53:11Z",
           "topics": [],
           "owner": {
-            "login": "zpxlz",
-            "html_url": "https://github.com/zpxlz"
+            "login": "spidygal",
+            "html_url": "https://github.com/spidygal"
           },
-          "clone_url": "https://github.com/zpxlz/CVE-2024-3094.git"
+          "clone_url": "https://github.com/spidygal/CVE-2024-3094-Nmap-NSE-script.git"
         },
         {
           "id": 780214985,
@@ -31057,30 +31071,6 @@
       ]
     },
     {
-      "cve_id": "CVE-2024-40891",
-      "repositories": [
-        {
-          "id": 1440011680,
-          "name": "CVE-2024-40891",
-          "full_name": "krevetkqqq/CVE-2024-40891",
-          "html_url": "https://github.com/krevetkqqq/CVE-2024-40891",
-          "description": "",
-          "stargazers_count": 0,
-          "forks_count": 0,
-          "language": "Python",
-          "updated_at": "2026-10-30T17:55:56Z",
-          "pushed_at": "2026-10-30T17:55:52Z",
-          "created_at": "2026-10-30T17:05:53Z",
-          "topics": [],
-          "owner": {
-            "login": "krevetkqqq",
-            "html_url": "https://github.com/krevetkqqq"
-          },
-          "clone_url": "https://github.com/krevetkqqq/CVE-2024-40891.git"
-        }
-      ]
-    },
-    {
       "cve_id": "CVE-2024-40892",
       "repositories": [
         {
@@ -34909,10 +34899,10 @@
           "full_name": "watchtowrlabs/CVE-2024-4577",
           "html_url": "https://github.com/watchtowrlabs/CVE-2024-4577",
           "description": "PHP CGI Argument Injection (CVE-2024-4577) Remote Code Execution PoC",
-          "stargazers_count": 327,
+          "stargazers_count": 328,
           "forks_count": 65,
           "language": "Python",
-          "updated_at": "2026-11-30T02:08:07Z",
+          "updated_at": "2026-12-14T22:38:17Z",
           "pushed_at": "2024-06-22T15:13:52Z",
           "created_at": "2024-06-07T09:52:54Z",
           "topics": [],
@@ -42089,30 +42079,6 @@
       ]
     },
     {
-      "cve_id": "CVE-2024-56426",
-      "repositories": [
-        {
-          "id": 1203810263,
-          "name": "CVE-2024-56426",
-          "full_name": "Creeeeger/CVE-2024-56426",
-          "html_url": "https://github.com/Creeeeger/CVE-2024-56426",
-          "description": "PoC of CVE-2024-56426",
-          "stargazers_count": 19,
-          "forks_count": 8,
-          "language": "Python",
-          "updated_at": "2026-12-05T13:22:21Z",
-          "pushed_at": "2026-10-30T14:38:30Z",
-          "created_at": "2026-04-07T12:02:52Z",
-          "topics": [],
-          "owner": {
-            "login": "Creeeeger",
-            "html_url": "https://github.com/Creeeeger"
-          },
-          "clone_url": "https://github.com/Creeeeger/CVE-2024-56426.git"
-        }
-      ]
-    },
-    {
       "cve_id": "CVE-2024-56431",
       "repositories": [
         {
@@ -47212,6 +47178,37 @@
       ]
     },
     {
+      "cve_id": "CVE-2024-9902",
+      "repositories": [
+        {
+          "id": 1278150187,
+          "name": "cve-2026-11837-ansible-posix-authorized-key",
+          "full_name": "M8seven/cve-2026-11837-ansible-posix-authorized-key",
+          "html_url": "https://github.com/M8seven/cve-2026-11837-ansible-posix-authorized-key",
+          "description": "CVE-2026-11837: local privilege escalation in the ansible.posix authorized_key module via symlink-following chown. Technical writeup; sibling of CVE-2024-9902.",
+          "stargazers_count": 1,
+          "forks_count": 0,
+          "language": "",
+          "updated_at": "2026-06-23T14:28:32Z",
+          "pushed_at": "2026-12-15T06:55:31Z",
+          "created_at": "2026-06-23T14:05:58Z",
+          "topics": [
+            "ansible",
+            "cve",
+            "linux",
+            "privilege-escalation",
+            "security-research",
+            "symlink-attack"
+          ],
+          "owner": {
+            "login": "M8seven",
+            "html_url": "https://github.com/M8seven"
+          },
+          "clone_url": "https://github.com/M8seven/cve-2026-11837-ansible-posix-authorized-key.git"
+        }
+      ]
+    },
+    {
       "cve_id": "CVE-2024-9926",
       "repositories": [
         {
@@ -47575,7 +47572,7 @@
           "html_url": "https://github.com/ildefonso0/php-7.2.34-CVE-2024",
           "description": "",
           "stargazers_count": 1,
-          "forks_count": 0,
+          "forks_count": 1,
           "language": "PHP",
           "updated_at": "2026-06-18T03:25:23Z",
           "pushed_at": "2024-07-07T14:05:48Z",

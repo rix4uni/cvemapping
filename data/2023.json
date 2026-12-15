@@ -5952,7 +5952,7 @@
           "html_url": "https://github.com/api0cradle/CVE-2023-23397-POC-Powershell",
           "description": "",
           "stargazers_count": 345,
-          "forks_count": 56,
+          "forks_count": 55,
           "language": "PowerShell",
           "updated_at": "2026-11-19T22:51:59Z",
           "pushed_at": "2023-03-17T07:47:40Z",
@@ -13379,10 +13379,10 @@
           "full_name": "Nero22k/cve-2023-29360",
           "html_url": "https://github.com/Nero22k/cve-2023-29360",
           "description": "Exploit for CVE-2023-29360 targeting MSKSSRV.SYS driver",
-          "stargazers_count": 156,
+          "stargazers_count": 157,
           "forks_count": 43,
           "language": "C++",
-          "updated_at": "2026-12-02T21:41:10Z",
+          "updated_at": "2026-12-14T18:03:44Z",
           "pushed_at": "2023-10-12T19:18:32Z",
           "created_at": "2023-09-24T21:59:23Z",
           "topics": [],
@@ -16192,6 +16192,35 @@
             "html_url": "https://github.com/CalfCrusher"
           },
           "clone_url": "https://github.com/CalfCrusher/CVE-2023-31853.git"
+        }
+      ]
+    },
+    {
+      "cve_id": "CVE-2023-31902",
+      "repositories": [
+        {
+          "id": 1250345740,
+          "name": "CVE-2023-31902",
+          "full_name": "mahdiesta/CVE-2023-31902",
+          "html_url": "https://github.com/mahdiesta/CVE-2023-31902",
+          "description": "CVE-2023-31902: pre-auth RCE in Mobile Mouse 3.6.0.4 (TCP 9099 and WebSocket 35913).",
+          "stargazers_count": 0,
+          "forks_count": 0,
+          "language": "Python",
+          "updated_at": "2026-11-30T10:31:46Z",
+          "pushed_at": "2026-12-14T13:22:34Z",
+          "created_at": "2026-05-26T14:40:01Z",
+          "topics": [
+            "cve",
+            "exploit",
+            "rce",
+            "vulnerability-research"
+          ],
+          "owner": {
+            "login": "mahdiesta",
+            "html_url": "https://github.com/mahdiesta"
+          },
+          "clone_url": "https://github.com/mahdiesta/CVE-2023-31902.git"
         }
       ]
     },
@@ -28201,39 +28230,6 @@
       ]
     },
     {
-      "cve_id": "CVE-2023-43208",
-      "repositories": [
-        {
-          "id": 1167980268,
-          "name": "Mirth-Connect-CVE-2023-43208",
-          "full_name": "azrvs/Mirth-Connect-CVE-2023-43208",
-          "html_url": "https://github.com/azrvs/Mirth-Connect-CVE-2023-43208",
-          "description": "Python implementation of CVE-2023-43208 Mirth Connect RCE (Unauth XStream)",
-          "stargazers_count": 2,
-          "forks_count": 0,
-          "language": "Python",
-          "updated_at": "2026-10-26T03:08:14Z",
-          "pushed_at": "2026-10-26T03:08:10Z",
-          "created_at": "2026-02-26T22:21:23Z",
-          "topics": [
-            "cve-2023-43208",
-            "deserialization",
-            "exploit",
-            "mirth-connect",
-            "nextgen-mirth",
-            "poc",
-            "rce",
-            "vulnerability"
-          ],
-          "owner": {
-            "login": "azrvs",
-            "html_url": "https://github.com/azrvs"
-          },
-          "clone_url": "https://github.com/azrvs/Mirth-Connect-CVE-2023-43208.git"
-        }
-      ]
-    },
-    {
       "cve_id": "CVE-2023-43261",
       "repositories": [
         {
@@ -29487,46 +29483,15 @@
           "clone_url": "https://github.com/ReToCode/golang-CVE-2023-44487.git"
         },
         {
-          "id": 1468120065,
-          "name": "http2-kernel-dos-resilience-checker-it",
-          "full_name": "TAVARDT-Italia/http2-kernel-dos-resilience-checker-it",
-          "html_url": "https://github.com/TAVARDT-Italia/http2-kernel-dos-resilience-checker-it",
-          "description": "Hub di architettura difensiva, blueprint di hardening (sysctl, NGINX, nftables) contro DoS HTTP/2 (Rapid Reset CVE-2023-44487) e utility CLI deterministica.",
-          "stargazers_count": 0,
-          "forks_count": 0,
-          "language": "HTML",
-          "updated_at": "2026-11-24T00:12:14Z",
-          "pushed_at": "2026-11-26T17:53:35Z",
-          "created_at": "2026-11-23T00:31:50Z",
-          "topics": [
-            "cve-2023-44487",
-            "dos-resilience",
-            "http2",
-            "kernel-hardening",
-            "nftables",
-            "nginx-hardening",
-            "noisytcp",
-            "rapid-reset",
-            "sysctl",
-            "tavardt",
-            "zero-trust"
-          ],
-          "owner": {
-            "login": "TAVARDT-Italia",
-            "html_url": "https://github.com/TAVARDT-Italia"
-          },
-          "clone_url": "https://github.com/TAVARDT-Italia/http2-kernel-dos-resilience-checker-it.git"
-        },
-        {
           "id": 1468119767,
           "name": "http2-kernel-dos-resilience-checker-mx",
           "full_name": "TAVARDT-Mexico/http2-kernel-dos-resilience-checker-mx",
           "html_url": "https://github.com/TAVARDT-Mexico/http2-kernel-dos-resilience-checker-mx",
           "description": "Hub corporativo de arquitectura defensiva, blueprints de hardening (sysctl, NGINX, nftables) contra DoS en HTTP/2 (Rapid Reset CVE-2023-44487) y CLI determinista.",
-          "stargazers_count": 0,
+          "stargazers_count": 1,
           "forks_count": 0,
           "language": "HTML",
-          "updated_at": "2026-11-24T00:11:58Z",
+          "updated_at": "2026-12-14T20:10:39Z",
           "pushed_at": "2026-11-26T17:52:28Z",
           "created_at": "2026-11-23T00:31:20Z",
           "topics": [
@@ -29547,6 +29512,37 @@
             "html_url": "https://github.com/TAVARDT-Mexico"
           },
           "clone_url": "https://github.com/TAVARDT-Mexico/http2-kernel-dos-resilience-checker-mx.git"
+        },
+        {
+          "id": 1468119482,
+          "name": "http2-kernel-dos-resilience-checker-nz",
+          "full_name": "TAVARDT-New-Zealand/http2-kernel-dos-resilience-checker-nz",
+          "html_url": "https://github.com/TAVARDT-New-Zealand/http2-kernel-dos-resilience-checker-nz",
+          "description": "Corporate defensive architecture hub, hardening blueprints (sysctl, NGINX, nftables) against HTTP/2 DoS (Rapid Reset CVE-2023-44487), and deterministic CLI tool.",
+          "stargazers_count": 1,
+          "forks_count": 0,
+          "language": "HTML",
+          "updated_at": "2026-12-14T20:10:54Z",
+          "pushed_at": "2026-11-26T18:00:14Z",
+          "created_at": "2026-11-23T00:30:50Z",
+          "topics": [
+            "cve-2023-44487",
+            "dos-resilience",
+            "http2",
+            "kernel-hardening",
+            "nftables",
+            "nginx-hardening",
+            "noisytcp",
+            "rapid-reset",
+            "sysctl",
+            "tavardt",
+            "zero-trust"
+          ],
+          "owner": {
+            "login": "TAVARDT-New-Zealand",
+            "html_url": "https://github.com/TAVARDT-New-Zealand"
+          },
+          "clone_url": "https://github.com/TAVARDT-New-Zealand/http2-kernel-dos-resilience-checker-nz.git"
         },
         {
           "id": 1468119615,
@@ -29661,56 +29657,6 @@
           "clone_url": "https://github.com/federiconbaez/cortex9-http2-rapid-reset-stream-accounting-model.git"
         },
         {
-          "id": 1492551389,
-          "name": "CVE-2023-44487-PoC",
-          "full_name": "efekirbas/CVE-2023-44487-PoC",
-          "html_url": "https://github.com/efekirbas/CVE-2023-44487-PoC",
-          "description": "",
-          "stargazers_count": 0,
-          "forks_count": 0,
-          "language": "Python",
-          "updated_at": "2026-12-11T11:05:35Z",
-          "pushed_at": "2026-12-11T11:08:46Z",
-          "created_at": "2026-12-11T11:04:58Z",
-          "topics": [],
-          "owner": {
-            "login": "efekirbas",
-            "html_url": "https://github.com/efekirbas"
-          },
-          "clone_url": "https://github.com/efekirbas/CVE-2023-44487-PoC.git"
-        },
-        {
-          "id": 1468119482,
-          "name": "http2-kernel-dos-resilience-checker-nz",
-          "full_name": "TAVARDT-New-Zealand/http2-kernel-dos-resilience-checker-nz",
-          "html_url": "https://github.com/TAVARDT-New-Zealand/http2-kernel-dos-resilience-checker-nz",
-          "description": "Corporate defensive architecture hub, hardening blueprints (sysctl, NGINX, nftables) against HTTP/2 DoS (Rapid Reset CVE-2023-44487), and deterministic CLI tool.",
-          "stargazers_count": 0,
-          "forks_count": 0,
-          "language": "HTML",
-          "updated_at": "2026-11-24T00:11:42Z",
-          "pushed_at": "2026-11-26T18:00:14Z",
-          "created_at": "2026-11-23T00:30:50Z",
-          "topics": [
-            "cve-2023-44487",
-            "dos-resilience",
-            "http2",
-            "kernel-hardening",
-            "nftables",
-            "nginx-hardening",
-            "noisytcp",
-            "rapid-reset",
-            "sysctl",
-            "tavardt",
-            "zero-trust"
-          ],
-          "owner": {
-            "login": "TAVARDT-New-Zealand",
-            "html_url": "https://github.com/TAVARDT-New-Zealand"
-          },
-          "clone_url": "https://github.com/TAVARDT-New-Zealand/http2-kernel-dos-resilience-checker-nz.git"
-        },
-        {
           "id": 1468119313,
           "name": "http2-kernel-dos-resilience-checker-au",
           "full_name": "TAVARDT-Australia/http2-kernel-dos-resilience-checker-au",
@@ -29804,44 +29750,6 @@
           "clone_url": "https://github.com/TAVARDT-USA/http2-kernel-dos-resilience-checker-us.git"
         },
         {
-          "id": 703914770,
-          "name": "rapidreset",
-          "full_name": "pabloec20/rapidreset",
-          "html_url": "https://github.com/pabloec20/rapidreset",
-          "description": "CVE-2023-44487",
-          "stargazers_count": 0,
-          "forks_count": 0,
-          "language": "Python",
-          "updated_at": "2024-06-27T16:58:23Z",
-          "pushed_at": "2023-10-12T07:11:17Z",
-          "created_at": "2023-10-12T07:06:42Z",
-          "topics": [],
-          "owner": {
-            "login": "pabloec20",
-            "html_url": "https://github.com/pabloec20"
-          },
-          "clone_url": "https://github.com/pabloec20/rapidreset.git"
-        },
-        {
-          "id": 703845749,
-          "name": "CVE-2023-44487",
-          "full_name": "ByteHackr/CVE-2023-44487",
-          "html_url": "https://github.com/ByteHackr/CVE-2023-44487",
-          "description": "Test Script for CVE-2023-44487",
-          "stargazers_count": 0,
-          "forks_count": 0,
-          "language": "C++",
-          "updated_at": "2023-10-12T03:30:38Z",
-          "pushed_at": "2023-10-12T03:30:35Z",
-          "created_at": "2023-10-12T03:14:34Z",
-          "topics": [],
-          "owner": {
-            "login": "ByteHackr",
-            "html_url": "https://github.com/ByteHackr"
-          },
-          "clone_url": "https://github.com/ByteHackr/CVE-2023-44487.git"
-        },
-        {
           "id": 1468118910,
           "name": "http2-kernel-dos-resilience-checker-uk",
           "full_name": "TAVARDT-UK/http2-kernel-dos-resilience-checker-uk",
@@ -29902,6 +29810,94 @@
             "html_url": "https://github.com/TAVARDT-France"
           },
           "clone_url": "https://github.com/TAVARDT-France/http2-kernel-dos-resilience-checker-fr.git"
+        },
+        {
+          "id": 703914770,
+          "name": "rapidreset",
+          "full_name": "pabloec20/rapidreset",
+          "html_url": "https://github.com/pabloec20/rapidreset",
+          "description": "CVE-2023-44487",
+          "stargazers_count": 0,
+          "forks_count": 0,
+          "language": "Python",
+          "updated_at": "2024-06-27T16:58:23Z",
+          "pushed_at": "2023-10-12T07:11:17Z",
+          "created_at": "2023-10-12T07:06:42Z",
+          "topics": [],
+          "owner": {
+            "login": "pabloec20",
+            "html_url": "https://github.com/pabloec20"
+          },
+          "clone_url": "https://github.com/pabloec20/rapidreset.git"
+        },
+        {
+          "id": 703845749,
+          "name": "CVE-2023-44487",
+          "full_name": "ByteHackr/CVE-2023-44487",
+          "html_url": "https://github.com/ByteHackr/CVE-2023-44487",
+          "description": "Test Script for CVE-2023-44487",
+          "stargazers_count": 0,
+          "forks_count": 0,
+          "language": "C++",
+          "updated_at": "2023-10-12T03:30:38Z",
+          "pushed_at": "2023-10-12T03:30:35Z",
+          "created_at": "2023-10-12T03:14:34Z",
+          "topics": [],
+          "owner": {
+            "login": "ByteHackr",
+            "html_url": "https://github.com/ByteHackr"
+          },
+          "clone_url": "https://github.com/ByteHackr/CVE-2023-44487.git"
+        },
+        {
+          "id": 1468120065,
+          "name": "http2-kernel-dos-resilience-checker-it",
+          "full_name": "TAVARDT-Italia/http2-kernel-dos-resilience-checker-it",
+          "html_url": "https://github.com/TAVARDT-Italia/http2-kernel-dos-resilience-checker-it",
+          "description": "Hub di architettura difensiva, blueprint di hardening (sysctl, NGINX, nftables) contro DoS HTTP/2 (Rapid Reset CVE-2023-44487) e utility CLI deterministica.",
+          "stargazers_count": 0,
+          "forks_count": 0,
+          "language": "HTML",
+          "updated_at": "2026-11-24T00:12:14Z",
+          "pushed_at": "2026-11-26T17:53:35Z",
+          "created_at": "2026-11-23T00:31:50Z",
+          "topics": [
+            "cve-2023-44487",
+            "dos-resilience",
+            "http2",
+            "kernel-hardening",
+            "nftables",
+            "nginx-hardening",
+            "noisytcp",
+            "rapid-reset",
+            "sysctl",
+            "tavardt",
+            "zero-trust"
+          ],
+          "owner": {
+            "login": "TAVARDT-Italia",
+            "html_url": "https://github.com/TAVARDT-Italia"
+          },
+          "clone_url": "https://github.com/TAVARDT-Italia/http2-kernel-dos-resilience-checker-it.git"
+        },
+        {
+          "id": 1492551389,
+          "name": "CVE-2023-44487-PoC",
+          "full_name": "efekirbas/CVE-2023-44487-PoC",
+          "html_url": "https://github.com/efekirbas/CVE-2023-44487-PoC",
+          "description": "",
+          "stargazers_count": 0,
+          "forks_count": 0,
+          "language": "Python",
+          "updated_at": "2026-12-11T11:05:35Z",
+          "pushed_at": "2026-12-15T00:19:35Z",
+          "created_at": "2026-12-11T11:04:58Z",
+          "topics": [],
+          "owner": {
+            "login": "efekirbas",
+            "html_url": "https://github.com/efekirbas"
+          },
+          "clone_url": "https://github.com/efekirbas/CVE-2023-44487-PoC.git"
         },
         {
           "id": 737062629,

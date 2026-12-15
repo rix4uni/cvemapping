@@ -163,10 +163,10 @@
           "full_name": "zcgonvh/MS16-032",
           "html_url": "https://github.com/zcgonvh/MS16-032",
           "description": "MS16-032(CVE-2016-0099) for SERVICE ONLY",
-          "stargazers_count": 83,
+          "stargazers_count": 82,
           "forks_count": 43,
           "language": "C++",
-          "updated_at": "2026-07-20T19:21:12Z",
+          "updated_at": "2026-12-15T10:23:24Z",
           "pushed_at": "2017-03-15T17:24:59Z",
           "created_at": "2017-03-15T17:16:55Z",
           "topics": [],
@@ -5902,14 +5902,20 @@
           "name": "Dirty-Cow-Ubuntu-Server-16.04.1",
           "full_name": "cbry-96/Dirty-Cow-Ubuntu-Server-16.04.1",
           "html_url": "https://github.com/cbry-96/Dirty-Cow-Ubuntu-Server-16.04.1",
-          "description": "CVE-2016-5195 (Dirty COW) privilege escalation on Ubuntu Server 16.04.1 — exploit, impact \u0026 mitigation",
+          "description": "CVE-2016-5195 (Dirty COW) privilege escalation on Ubuntu Server 16.04.1, with impact analysis and remediation",
           "stargazers_count": 1,
           "forks_count": 0,
           "language": "C++",
-          "updated_at": "2026-10-25T23:18:39Z",
-          "pushed_at": "2026-10-22T20:28:39Z",
+          "updated_at": "2026-12-15T10:38:07Z",
+          "pushed_at": "2026-12-15T09:58:12Z",
           "created_at": "2026-03-26T00:46:45Z",
-          "topics": [],
+          "topics": [
+            "cve-2016-5195",
+            "cybersecurity",
+            "dirty-cow",
+            "linux",
+            "privilege-escalation"
+          ],
           "owner": {
             "login": "cbry-96",
             "html_url": "https://github.com/cbry-96"
@@ -6406,6 +6412,25 @@
           "clone_url": "https://github.com/im-mohammad-hosseini/dirtycow-lab.git"
         },
         {
+          "id": 1454786679,
+          "name": "linux-backport-CVE-2016-5195",
+          "full_name": "mlucianoeze/linux-backport-CVE-2016-5195",
+          "html_url": "https://github.com/mlucianoeze/linux-backport-CVE-2016-5195",
+          "description": "Backport CVE-2016-5195 (Dirty COW) to Linux 4.4.20",
+          "stargazers_count": 0,
+          "forks_count": 0,
+          "language": "C",
+          "updated_at": "2026-11-13T21:26:47Z",
+          "pushed_at": "2026-11-12T05:23:50Z",
+          "created_at": "2026-11-12T03:35:23Z",
+          "topics": [],
+          "owner": {
+            "login": "mlucianoeze",
+            "html_url": "https://github.com/mlucianoeze"
+          },
+          "clone_url": "https://github.com/mlucianoeze/linux-backport-CVE-2016-5195.git"
+        },
+        {
           "id": 1448267258,
           "name": "cortex9-dirtycow-gup-cow-state-model",
           "full_name": "federiconbaez/cortex9-dirtycow-gup-cow-state-model",
@@ -6423,32 +6448,6 @@
             "html_url": "https://github.com/federiconbaez"
           },
           "clone_url": "https://github.com/federiconbaez/cortex9-dirtycow-gup-cow-state-model.git"
-        },
-        {
-          "id": 1286598370,
-          "name": "Escalamiento-de-Privilegios-usando-el-Kernel-Exploit-Dirty-Cow",
-          "full_name": "AlonsoJuan1994/Escalamiento-de-Privilegios-usando-el-Kernel-Exploit-Dirty-Cow",
-          "html_url": "https://github.com/AlonsoJuan1994/Escalamiento-de-Privilegios-usando-el-Kernel-Exploit-Dirty-Cow",
-          "description": "Práctica de ciberseguridad sobre Dirty COW (CVE-2016-5195), escalamiento de privilegios y seguridad del kernel de Linux.",
-          "stargazers_count": 0,
-          "forks_count": 0,
-          "language": "",
-          "updated_at": "2026-10-29T00:14:01Z",
-          "pushed_at": "2026-10-29T00:13:10Z",
-          "created_at": "2026-07-02T00:04:42Z",
-          "topics": [
-            "cve-2016-5195",
-            "cybersecurity",
-            "dirty-cow",
-            "linux",
-            "privilege-escalation",
-            "vulnerability-research"
-          ],
-          "owner": {
-            "login": "AlonsoJuan1994",
-            "html_url": "https://github.com/AlonsoJuan1994"
-          },
-          "clone_url": "https://github.com/AlonsoJuan1994/Escalamiento-de-Privilegios-usando-el-Kernel-Exploit-Dirty-Cow.git"
         },
         {
           "id": 1008599160,
@@ -6489,6 +6488,51 @@
           "clone_url": "https://github.com/jabue2/Cyber_Security_Project.git"
         },
         {
+          "id": 1286598370,
+          "name": "Escalamiento-de-Privilegios-usando-el-Kernel-Exploit-Dirty-Cow",
+          "full_name": "AlonsoJuan1994/Escalamiento-de-Privilegios-usando-el-Kernel-Exploit-Dirty-Cow",
+          "html_url": "https://github.com/AlonsoJuan1994/Escalamiento-de-Privilegios-usando-el-Kernel-Exploit-Dirty-Cow",
+          "description": "Práctica de ciberseguridad sobre Dirty COW (CVE-2016-5195), escalamiento de privilegios y seguridad del kernel de Linux.",
+          "stargazers_count": 0,
+          "forks_count": 0,
+          "language": "",
+          "updated_at": "2026-10-29T00:14:01Z",
+          "pushed_at": "2026-10-29T00:13:10Z",
+          "created_at": "2026-07-02T00:04:42Z",
+          "topics": [
+            "cve-2016-5195",
+            "cybersecurity",
+            "dirty-cow",
+            "linux",
+            "privilege-escalation",
+            "vulnerability-research"
+          ],
+          "owner": {
+            "login": "AlonsoJuan1994",
+            "html_url": "https://github.com/AlonsoJuan1994"
+          },
+          "clone_url": "https://github.com/AlonsoJuan1994/Escalamiento-de-Privilegios-usando-el-Kernel-Exploit-Dirty-Cow.git"
+        },
+        {
+          "id": 78993970,
+          "name": "android-CVE-2016-5195",
+          "full_name": "sribaba/android-CVE-2016-5195",
+          "html_url": "https://github.com/sribaba/android-CVE-2016-5195",
+          "description": "",
+          "stargazers_count": 0,
+          "forks_count": 2,
+          "language": "C",
+          "updated_at": "2017-01-15T03:56:35Z",
+          "pushed_at": "2017-01-15T03:56:33Z",
+          "created_at": "2017-01-15T03:56:27Z",
+          "topics": [],
+          "owner": {
+            "login": "sribaba",
+            "html_url": "https://github.com/sribaba"
+          },
+          "clone_url": "https://github.com/sribaba/android-CVE-2016-5195.git"
+        },
+        {
           "id": 1473194634,
           "name": "CVE-2016-5195",
           "full_name": "googlesky/CVE-2016-5195",
@@ -6517,44 +6561,6 @@
             "html_url": "https://github.com/googlesky"
           },
           "clone_url": "https://github.com/googlesky/CVE-2016-5195.git"
-        },
-        {
-          "id": 78993970,
-          "name": "android-CVE-2016-5195",
-          "full_name": "sribaba/android-CVE-2016-5195",
-          "html_url": "https://github.com/sribaba/android-CVE-2016-5195",
-          "description": "",
-          "stargazers_count": 0,
-          "forks_count": 2,
-          "language": "C",
-          "updated_at": "2017-01-15T03:56:35Z",
-          "pushed_at": "2017-01-15T03:56:33Z",
-          "created_at": "2017-01-15T03:56:27Z",
-          "topics": [],
-          "owner": {
-            "login": "sribaba",
-            "html_url": "https://github.com/sribaba"
-          },
-          "clone_url": "https://github.com/sribaba/android-CVE-2016-5195.git"
-        },
-        {
-          "id": 1454786679,
-          "name": "linux-backport-CVE-2016-5195",
-          "full_name": "mlucianoeze/linux-backport-CVE-2016-5195",
-          "html_url": "https://github.com/mlucianoeze/linux-backport-CVE-2016-5195",
-          "description": "Backport CVE-2016-5195 (Dirty COW) to Linux 4.4.20",
-          "stargazers_count": 0,
-          "forks_count": 0,
-          "language": "C",
-          "updated_at": "2026-11-13T21:26:47Z",
-          "pushed_at": "2026-11-12T05:23:50Z",
-          "created_at": "2026-11-12T03:35:23Z",
-          "topics": [],
-          "owner": {
-            "login": "mlucianoeze",
-            "html_url": "https://github.com/mlucianoeze"
-          },
-          "clone_url": "https://github.com/mlucianoeze/linux-backport-CVE-2016-5195.git"
         },
         {
           "id": 75981268,
