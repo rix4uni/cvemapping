@@ -265,10 +265,10 @@
           "full_name": "Puliczek/CVE-2022-0337-PoC-Google-Chrome-Microsoft-Edge-Opera",
           "html_url": "https://github.com/Puliczek/CVE-2022-0337-PoC-Google-Chrome-Microsoft-Edge-Opera",
           "description": "🎩 🤟🏻 [P1-$10,000] Google Chrome, Microsoft Edge and Opera - vulnerability reported by Maciej Pulikowski - System environment variables leak - CVE-2022-0337",
-          "stargazers_count": 341,
+          "stargazers_count": 342,
           "forks_count": 31,
           "language": "HTML",
-          "updated_at": "2026-12-11T17:58:01Z",
+          "updated_at": "2026-12-19T22:19:17Z",
           "pushed_at": "2022-09-04T17:28:56Z",
           "created_at": "2022-03-19T08:10:46Z",
           "topics": [
@@ -2189,23 +2189,42 @@
           "clone_url": "https://github.com/realbatuhan/dirtypipetester.git"
         },
         {
-          "id": 1453510931,
-          "name": "linux-backport-CVE-2022-0847",
-          "full_name": "mlucianoeze/linux-backport-CVE-2022-0847",
-          "html_url": "https://github.com/mlucianoeze/linux-backport-CVE-2022-0847",
-          "description": "Backport CVE-2022-0847 (Dirty Pipe) to Linux 5.10.100",
+          "id": 1494634978,
+          "name": "CVE-Security-Research",
+          "full_name": "khongminh1996/CVE-Security-Research",
+          "html_url": "https://github.com/khongminh1996/CVE-Security-Research",
+          "description": "Nghiên cứu và phân tích lỗ hổng CVE-2021-44228, CVE-2022-42889 và CVE-2022-0847.",
           "stargazers_count": 0,
           "forks_count": 0,
-          "language": "Shell",
-          "updated_at": "2026-11-13T21:26:43Z",
-          "pushed_at": "2026-11-11T04:47:27Z",
-          "created_at": "2026-11-11T04:17:50Z",
+          "language": "C",
+          "updated_at": "2026-12-13T05:48:49Z",
+          "pushed_at": "2026-12-14T06:01:03Z",
+          "created_at": "2026-12-13T04:31:35Z",
           "topics": [],
           "owner": {
-            "login": "mlucianoeze",
-            "html_url": "https://github.com/mlucianoeze"
+            "login": "khongminh1996",
+            "html_url": "https://github.com/khongminh1996"
           },
-          "clone_url": "https://github.com/mlucianoeze/linux-backport-CVE-2022-0847.git"
+          "clone_url": "https://github.com/khongminh1996/CVE-Security-Research.git"
+        },
+        {
+          "id": 467818101,
+          "name": "Dirtypipe-exploit",
+          "full_name": "nanaao/Dirtypipe-exploit",
+          "html_url": "https://github.com/nanaao/Dirtypipe-exploit",
+          "description": "Dirty Pipe (CVE-2022-0847) PoC that hijacks a SUID binary to spawn. a root shell. (and attempts to restore the damaged binary as well)",
+          "stargazers_count": 0,
+          "forks_count": 1,
+          "language": "",
+          "updated_at": "2024-08-12T20:21:24Z",
+          "pushed_at": "2022-03-09T04:43:00Z",
+          "created_at": "2022-03-09T07:16:57Z",
+          "topics": [],
+          "owner": {
+            "login": "nanaao",
+            "html_url": "https://github.com/nanaao"
+          },
+          "clone_url": "https://github.com/nanaao/Dirtypipe-exploit.git"
         },
         {
           "id": 476590347,
@@ -2227,23 +2246,34 @@
           "clone_url": "https://github.com/stfnw/Debugging_Dirty_Pipe_CVE-2022-0847.git"
         },
         {
-          "id": 470069674,
-          "name": "DirtyPIPE-CVE-2022-0847",
-          "full_name": "githublihaha/DirtyPIPE-CVE-2022-0847",
-          "html_url": "https://github.com/githublihaha/DirtyPIPE-CVE-2022-0847",
-          "description": "",
+          "id": 1473246320,
+          "name": "CVE-2022-0847",
+          "full_name": "googlesky/CVE-2022-0847",
+          "html_url": "https://github.com/googlesky/CVE-2022-0847",
+          "description": "Dirty Pipe: uninitialized pipe buffer flags let a user overwrite page cache pages. Fixed in Linux 5.16.11/5.15.25/5.10.102. Differential: page written on vuln, flags initialized on fixed",
           "stargazers_count": 0,
-          "forks_count": 1,
-          "language": "C",
-          "updated_at": "2022-03-15T08:34:07Z",
-          "pushed_at": "2022-03-15T08:55:41Z",
-          "created_at": "2022-03-15T08:33:19Z",
-          "topics": [],
+          "forks_count": 0,
+          "language": "Python",
+          "updated_at": "2026-11-26T14:07:49Z",
+          "pushed_at": "2026-11-26T14:12:38Z",
+          "created_at": "2026-11-26T14:07:34Z",
+          "topics": [
+            "cve-2026-2022-0847",
+            "cwe-665",
+            "dirty-pipe",
+            "linux-kernel",
+            "page-cache",
+            "poc",
+            "proof-of-concept",
+            "python",
+            "security-research",
+            "vulnerability-research"
+          ],
           "owner": {
-            "login": "githublihaha",
-            "html_url": "https://github.com/githublihaha"
+            "login": "googlesky",
+            "html_url": "https://github.com/googlesky"
           },
-          "clone_url": "https://github.com/githublihaha/DirtyPIPE-CVE-2022-0847.git"
+          "clone_url": "https://github.com/googlesky/CVE-2022-0847.git"
         },
         {
           "id": 481902704,
@@ -2263,6 +2293,44 @@
             "html_url": "https://github.com/tufanturhan"
           },
           "clone_url": "https://github.com/tufanturhan/CVE-2022-0847-L-nux-PrivEsc.git"
+        },
+        {
+          "id": 1453510931,
+          "name": "linux-backport-CVE-2022-0847",
+          "full_name": "mlucianoeze/linux-backport-CVE-2022-0847",
+          "html_url": "https://github.com/mlucianoeze/linux-backport-CVE-2022-0847",
+          "description": "Backport CVE-2022-0847 (Dirty Pipe) to Linux 5.10.100",
+          "stargazers_count": 0,
+          "forks_count": 0,
+          "language": "Shell",
+          "updated_at": "2026-11-13T21:26:43Z",
+          "pushed_at": "2026-11-11T04:47:27Z",
+          "created_at": "2026-11-11T04:17:50Z",
+          "topics": [],
+          "owner": {
+            "login": "mlucianoeze",
+            "html_url": "https://github.com/mlucianoeze"
+          },
+          "clone_url": "https://github.com/mlucianoeze/linux-backport-CVE-2022-0847.git"
+        },
+        {
+          "id": 1363675977,
+          "name": "CVE-2022-0847",
+          "full_name": "vudangducminh/CVE-2022-0847",
+          "html_url": "https://github.com/vudangducminh/CVE-2022-0847",
+          "description": "",
+          "stargazers_count": 0,
+          "forks_count": 0,
+          "language": "C",
+          "updated_at": "2026-09-14T07:42:30Z",
+          "pushed_at": "2026-09-14T07:42:26Z",
+          "created_at": "2026-09-10T07:25:31Z",
+          "topics": [],
+          "owner": {
+            "login": "vudangducminh",
+            "html_url": "https://github.com/vudangducminh"
+          },
+          "clone_url": "https://github.com/vudangducminh/CVE-2022-0847.git"
         },
         {
           "id": 467753868,
@@ -2303,44 +2371,6 @@
           "clone_url": "https://github.com/Greetdawn/CVE-2022-0847-DirtyPipe-.git"
         },
         {
-          "id": 468416712,
-          "name": "CVE-2022-0847-Dirty-Pipe",
-          "full_name": "osungjinwoo/CVE-2022-0847-Dirty-Pipe",
-          "html_url": "https://github.com/osungjinwoo/CVE-2022-0847-Dirty-Pipe",
-          "description": "",
-          "stargazers_count": 0,
-          "forks_count": 0,
-          "language": "",
-          "updated_at": "2026-10-07T16:26:10Z",
-          "pushed_at": "2022-03-10T16:09:25Z",
-          "created_at": "2022-03-10T16:09:16Z",
-          "topics": [],
-          "owner": {
-            "login": "osungjinwoo",
-            "html_url": "https://github.com/osungjinwoo"
-          },
-          "clone_url": "https://github.com/osungjinwoo/CVE-2022-0847-Dirty-Pipe.git"
-        },
-        {
-          "id": 468352446,
-          "name": "CVE-2022-0847-DirtyPipe-Exploit",
-          "full_name": "V0WKeep3r/CVE-2022-0847-DirtyPipe-Exploit",
-          "html_url": "https://github.com/V0WKeep3r/CVE-2022-0847-DirtyPipe-Exploit",
-          "description": "CVE-2022-0847-DirtyPipe-Exploit",
-          "stargazers_count": 0,
-          "forks_count": 2,
-          "language": "C",
-          "updated_at": "2022-03-10T13:40:33Z",
-          "pushed_at": "2022-03-10T13:41:19Z",
-          "created_at": "2022-03-10T13:23:52Z",
-          "topics": [],
-          "owner": {
-            "login": "V0WKeep3r",
-            "html_url": "https://github.com/V0WKeep3r"
-          },
-          "clone_url": "https://github.com/V0WKeep3r/CVE-2022-0847-DirtyPipe-Exploit.git"
-        },
-        {
           "id": 490045854,
           "name": "COMP3320-VAPT",
           "full_name": "isaiahsimeone/COMP3320-VAPT",
@@ -2360,23 +2390,23 @@
           "clone_url": "https://github.com/isaiahsimeone/COMP3320-VAPT.git"
         },
         {
-          "id": 1363675977,
-          "name": "CVE-2022-0847",
-          "full_name": "vudangducminh/CVE-2022-0847",
-          "html_url": "https://github.com/vudangducminh/CVE-2022-0847",
+          "id": 468416712,
+          "name": "CVE-2022-0847-Dirty-Pipe",
+          "full_name": "osungjinwoo/CVE-2022-0847-Dirty-Pipe",
+          "html_url": "https://github.com/osungjinwoo/CVE-2022-0847-Dirty-Pipe",
           "description": "",
           "stargazers_count": 0,
           "forks_count": 0,
-          "language": "C",
-          "updated_at": "2026-09-14T07:42:30Z",
-          "pushed_at": "2026-09-14T07:42:26Z",
-          "created_at": "2026-09-10T07:25:31Z",
+          "language": "",
+          "updated_at": "2026-10-07T16:26:10Z",
+          "pushed_at": "2022-03-10T16:09:25Z",
+          "created_at": "2022-03-10T16:09:16Z",
           "topics": [],
           "owner": {
-            "login": "vudangducminh",
-            "html_url": "https://github.com/vudangducminh"
+            "login": "osungjinwoo",
+            "html_url": "https://github.com/osungjinwoo"
           },
-          "clone_url": "https://github.com/vudangducminh/CVE-2022-0847.git"
+          "clone_url": "https://github.com/osungjinwoo/CVE-2022-0847-Dirty-Pipe.git"
         },
         {
           "id": 508905276,
@@ -2398,42 +2428,42 @@
           "clone_url": "https://github.com/jxpsx/CVE-2022-0847-DirtyPipe-Exploits.git"
         },
         {
-          "id": 1494634978,
-          "name": "CVE-Security-Research",
-          "full_name": "khongminh1996/CVE-Security-Research",
-          "html_url": "https://github.com/khongminh1996/CVE-Security-Research",
-          "description": "Nghiên cứu và phân tích lỗ hổng CVE-2021-44228, CVE-2022-42889 và CVE-2022-0847.",
+          "id": 468352446,
+          "name": "CVE-2022-0847-DirtyPipe-Exploit",
+          "full_name": "V0WKeep3r/CVE-2022-0847-DirtyPipe-Exploit",
+          "html_url": "https://github.com/V0WKeep3r/CVE-2022-0847-DirtyPipe-Exploit",
+          "description": "CVE-2022-0847-DirtyPipe-Exploit",
           "stargazers_count": 0,
-          "forks_count": 0,
+          "forks_count": 2,
           "language": "C",
-          "updated_at": "2026-12-13T05:48:49Z",
-          "pushed_at": "2026-12-14T06:01:03Z",
-          "created_at": "2026-12-13T04:31:35Z",
+          "updated_at": "2022-03-10T13:40:33Z",
+          "pushed_at": "2022-03-10T13:41:19Z",
+          "created_at": "2022-03-10T13:23:52Z",
           "topics": [],
           "owner": {
-            "login": "khongminh1996",
-            "html_url": "https://github.com/khongminh1996"
+            "login": "V0WKeep3r",
+            "html_url": "https://github.com/V0WKeep3r"
           },
-          "clone_url": "https://github.com/khongminh1996/CVE-Security-Research.git"
+          "clone_url": "https://github.com/V0WKeep3r/CVE-2022-0847-DirtyPipe-Exploit.git"
         },
         {
-          "id": 468148868,
-          "name": "CVE-2022-0847-Linux",
-          "full_name": "edsonjt81/CVE-2022-0847-Linux",
-          "html_url": "https://github.com/edsonjt81/CVE-2022-0847-Linux",
+          "id": 470069674,
+          "name": "DirtyPIPE-CVE-2022-0847",
+          "full_name": "githublihaha/DirtyPIPE-CVE-2022-0847",
+          "html_url": "https://github.com/githublihaha/DirtyPIPE-CVE-2022-0847",
           "description": "",
           "stargazers_count": 0,
           "forks_count": 1,
           "language": "C",
-          "updated_at": "2022-03-10T01:18:36Z",
-          "pushed_at": "2022-03-10T01:18:33Z",
-          "created_at": "2022-03-10T01:18:26Z",
+          "updated_at": "2022-03-15T08:34:07Z",
+          "pushed_at": "2022-03-15T08:55:41Z",
+          "created_at": "2022-03-15T08:33:19Z",
           "topics": [],
           "owner": {
-            "login": "edsonjt81",
-            "html_url": "https://github.com/edsonjt81"
+            "login": "githublihaha",
+            "html_url": "https://github.com/githublihaha"
           },
-          "clone_url": "https://github.com/edsonjt81/CVE-2022-0847-Linux.git"
+          "clone_url": "https://github.com/githublihaha/DirtyPIPE-CVE-2022-0847.git"
         },
         {
           "id": 531290655,
@@ -2455,6 +2485,44 @@
           "clone_url": "https://github.com/notl0cal/dpipe.git"
         },
         {
+          "id": 1506567548,
+          "name": "deeppipe",
+          "full_name": "unisocsu/deeppipe",
+          "html_url": "https://github.com/unisocsu/deeppipe",
+          "description": "DeepPipe — Dirty Pipe (CVE-2022-0847) selfbuilt: su for every app on SELinux-off devices (runas-su) + fullroot for Linux. Research/educational.",
+          "stargazers_count": 0,
+          "forks_count": 0,
+          "language": "C",
+          "updated_at": "2026-12-22T04:26:06Z",
+          "pushed_at": "2026-12-22T04:26:24Z",
+          "created_at": "2026-12-22T04:25:57Z",
+          "topics": [],
+          "owner": {
+            "login": "unisocsu",
+            "html_url": "https://github.com/unisocsu"
+          },
+          "clone_url": "https://github.com/unisocsu/deeppipe.git"
+        },
+        {
+          "id": 468148868,
+          "name": "CVE-2022-0847-Linux",
+          "full_name": "edsonjt81/CVE-2022-0847-Linux",
+          "html_url": "https://github.com/edsonjt81/CVE-2022-0847-Linux",
+          "description": "",
+          "stargazers_count": 0,
+          "forks_count": 1,
+          "language": "C",
+          "updated_at": "2022-03-10T01:18:36Z",
+          "pushed_at": "2022-03-10T01:18:33Z",
+          "created_at": "2022-03-10T01:18:26Z",
+          "topics": [],
+          "owner": {
+            "login": "edsonjt81",
+            "html_url": "https://github.com/edsonjt81"
+          },
+          "clone_url": "https://github.com/edsonjt81/CVE-2022-0847-Linux.git"
+        },
+        {
           "id": 468143759,
           "name": "CVE-2022-0847",
           "full_name": "babyshen/CVE-2022-0847",
@@ -2472,25 +2540,6 @@
             "html_url": "https://github.com/babyshen"
           },
           "clone_url": "https://github.com/babyshen/CVE-2022-0847.git"
-        },
-        {
-          "id": 467878952,
-          "name": "pentestblog-CVE-2022-0847",
-          "full_name": "pentestblogin/pentestblog-CVE-2022-0847",
-          "html_url": "https://github.com/pentestblogin/pentestblog-CVE-2022-0847",
-          "description": "",
-          "stargazers_count": 0,
-          "forks_count": 1,
-          "language": "C",
-          "updated_at": "2022-03-09T10:26:10Z",
-          "pushed_at": "2022-03-09T10:26:07Z",
-          "created_at": "2022-03-09T10:24:42Z",
-          "topics": [],
-          "owner": {
-            "login": "pentestblogin",
-            "html_url": "https://github.com/pentestblogin"
-          },
-          "clone_url": "https://github.com/pentestblogin/pentestblog-CVE-2022-0847.git"
         },
         {
           "id": 467411192,
@@ -2512,25 +2561,6 @@
           "clone_url": "https://github.com/bohr777/cve-2022-0847dirtypipe-exploit.git"
         },
         {
-          "id": 467367761,
-          "name": "CVE-2022-0847",
-          "full_name": "si1ent-le/CVE-2022-0847",
-          "html_url": "https://github.com/si1ent-le/CVE-2022-0847",
-          "description": "CVE-2022-0487",
-          "stargazers_count": 0,
-          "forks_count": 3,
-          "language": "C",
-          "updated_at": "2022-03-08T05:15:14Z",
-          "pushed_at": "2022-03-08T05:18:15Z",
-          "created_at": "2022-03-08T04:51:02Z",
-          "topics": [],
-          "owner": {
-            "login": "si1ent-le",
-            "html_url": "https://github.com/si1ent-le"
-          },
-          "clone_url": "https://github.com/si1ent-le/CVE-2022-0847.git"
-        },
-        {
           "id": 550418551,
           "name": "CVE-2022-0847-DirtyPipe-",
           "full_name": "edsonjt81/CVE-2022-0847-DirtyPipe-",
@@ -2550,6 +2580,44 @@
           "clone_url": "https://github.com/edsonjt81/CVE-2022-0847-DirtyPipe-.git"
         },
         {
+          "id": 467367761,
+          "name": "CVE-2022-0847",
+          "full_name": "si1ent-le/CVE-2022-0847",
+          "html_url": "https://github.com/si1ent-le/CVE-2022-0847",
+          "description": "CVE-2022-0487",
+          "stargazers_count": 0,
+          "forks_count": 3,
+          "language": "C",
+          "updated_at": "2022-03-08T05:15:14Z",
+          "pushed_at": "2022-03-08T05:18:15Z",
+          "created_at": "2022-03-08T04:51:02Z",
+          "topics": [],
+          "owner": {
+            "login": "si1ent-le",
+            "html_url": "https://github.com/si1ent-le"
+          },
+          "clone_url": "https://github.com/si1ent-le/CVE-2022-0847.git"
+        },
+        {
+          "id": 467878952,
+          "name": "pentestblog-CVE-2022-0847",
+          "full_name": "pentestblogin/pentestblog-CVE-2022-0847",
+          "html_url": "https://github.com/pentestblogin/pentestblog-CVE-2022-0847",
+          "description": "",
+          "stargazers_count": 0,
+          "forks_count": 1,
+          "language": "C",
+          "updated_at": "2022-03-09T10:26:10Z",
+          "pushed_at": "2022-03-09T10:26:07Z",
+          "created_at": "2022-03-09T10:24:42Z",
+          "topics": [],
+          "owner": {
+            "login": "pentestblogin",
+            "html_url": "https://github.com/pentestblogin"
+          },
+          "clone_url": "https://github.com/pentestblogin/pentestblog-CVE-2022-0847.git"
+        },
+        {
           "id": 467872655,
           "name": "cve-2022-0847dirtypipe-exploit",
           "full_name": "AyoubNajim/cve-2022-0847dirtypipe-exploit",
@@ -2567,55 +2635,6 @@
             "html_url": "https://github.com/AyoubNajim"
           },
           "clone_url": "https://github.com/AyoubNajim/cve-2022-0847dirtypipe-exploit.git"
-        },
-        {
-          "id": 1473246320,
-          "name": "CVE-2022-0847",
-          "full_name": "googlesky/CVE-2022-0847",
-          "html_url": "https://github.com/googlesky/CVE-2022-0847",
-          "description": "Dirty Pipe: uninitialized pipe buffer flags let a user overwrite page cache pages. Fixed in Linux 5.16.11/5.15.25/5.10.102. Differential: page written on vuln, flags initialized on fixed",
-          "stargazers_count": 0,
-          "forks_count": 0,
-          "language": "Python",
-          "updated_at": "2026-11-26T14:07:49Z",
-          "pushed_at": "2026-11-26T14:12:38Z",
-          "created_at": "2026-11-26T14:07:34Z",
-          "topics": [
-            "cve-2026-2022-0847",
-            "cwe-665",
-            "dirty-pipe",
-            "linux-kernel",
-            "page-cache",
-            "poc",
-            "proof-of-concept",
-            "python",
-            "security-research",
-            "vulnerability-research"
-          ],
-          "owner": {
-            "login": "googlesky",
-            "html_url": "https://github.com/googlesky"
-          },
-          "clone_url": "https://github.com/googlesky/CVE-2022-0847.git"
-        },
-        {
-          "id": 467818101,
-          "name": "Dirtypipe-exploit",
-          "full_name": "nanaao/Dirtypipe-exploit",
-          "html_url": "https://github.com/nanaao/Dirtypipe-exploit",
-          "description": "Dirty Pipe (CVE-2022-0847) PoC that hijacks a SUID binary to spawn. a root shell. (and attempts to restore the damaged binary as well)",
-          "stargazers_count": 0,
-          "forks_count": 1,
-          "language": "",
-          "updated_at": "2024-08-12T20:21:24Z",
-          "pushed_at": "2022-03-09T04:43:00Z",
-          "created_at": "2022-03-09T07:16:57Z",
-          "topics": [],
-          "owner": {
-            "login": "nanaao",
-            "html_url": "https://github.com/nanaao"
-          },
-          "clone_url": "https://github.com/nanaao/Dirtypipe-exploit.git"
         },
         {
           "id": 583717581,
@@ -6913,10 +6932,10 @@
           "full_name": "ly4k/SpoolFool",
           "html_url": "https://github.com/ly4k/SpoolFool",
           "description": "Exploit for CVE-2022-21999 - Windows Print Spooler Elevation of Privilege Vulnerability (LPE)",
-          "stargazers_count": 791,
+          "stargazers_count": 792,
           "forks_count": 160,
           "language": "C#",
-          "updated_at": "2026-12-15T10:06:55Z",
+          "updated_at": "2026-12-22T09:18:30Z",
           "pushed_at": "2022-02-09T16:54:09Z",
           "created_at": "2022-02-08T17:25:44Z",
           "topics": [
@@ -6964,10 +6983,10 @@
           "full_name": "msm8916-mainline/CVE-2022-22063",
           "html_url": "https://github.com/msm8916-mainline/CVE-2022-22063",
           "description": "Security issue in the hypervisor firmware of some older Qualcomm chipsets",
-          "stargazers_count": 47,
+          "stargazers_count": 48,
           "forks_count": 4,
           "language": "C",
-          "updated_at": "2026-12-08T12:01:44Z",
+          "updated_at": "2026-12-20T23:59:04Z",
           "pushed_at": "2022-12-27T20:32:37Z",
           "created_at": "2022-12-27T19:48:30Z",
           "topics": [
@@ -7001,7 +7020,7 @@
           "forks_count": 7,
           "language": "HTML",
           "updated_at": "2026-12-04T02:42:53Z",
-          "pushed_at": "2026-12-06T21:59:29Z",
+          "pushed_at": "2026-12-20T21:00:02Z",
           "created_at": "2025-09-08T21:12:19Z",
           "topics": [
             "byovd",
@@ -7367,10 +7386,10 @@
           "full_name": "ly4k/SpoolFool",
           "html_url": "https://github.com/ly4k/SpoolFool",
           "description": "Exploit for CVE-2022-21999 - Windows Print Spooler Elevation of Privilege Vulnerability (LPE)",
-          "stargazers_count": 791,
+          "stargazers_count": 792,
           "forks_count": 160,
           "language": "C#",
-          "updated_at": "2026-12-15T10:06:55Z",
+          "updated_at": "2026-12-22T09:18:30Z",
           "pushed_at": "2022-02-09T16:54:09Z",
           "created_at": "2022-02-08T17:25:44Z",
           "topics": [
@@ -15353,25 +15372,6 @@
           "clone_url": "https://github.com/LordRNA/CVE-2022-25765.git"
         },
         {
-          "id": 1354631910,
-          "name": "CVE-2022-25765",
-          "full_name": "innocentx0/CVE-2022-25765",
-          "html_url": "https://github.com/innocentx0/CVE-2022-25765",
-          "description": "CVE-2022-25765 | pdfkit v0.8.6 Python PoC",
-          "stargazers_count": 0,
-          "forks_count": 0,
-          "language": "Python",
-          "updated_at": "2026-09-02T10:39:56Z",
-          "pushed_at": "2026-09-02T10:38:44Z",
-          "created_at": "2026-09-02T10:32:09Z",
-          "topics": [],
-          "owner": {
-            "login": "innocentx0",
-            "html_url": "https://github.com/innocentx0"
-          },
-          "clone_url": "https://github.com/innocentx0/CVE-2022-25765.git"
-        },
-        {
           "id": 575460378,
           "name": "PDFKitExploit",
           "full_name": "Wai-Yan-Kyaw/PDFKitExploit",
@@ -16847,7 +16847,7 @@
           "forks_count": 0,
           "language": "Python",
           "updated_at": "2026-11-12T15:06:48Z",
-          "pushed_at": "2026-12-18T22:08:30Z",
+          "pushed_at": "2026-12-21T22:00:41Z",
           "created_at": "2026-05-06T01:47:50Z",
           "topics": [],
           "owner": {
@@ -19490,30 +19490,6 @@
       ]
     },
     {
-      "cve_id": "CVE-2022-29117",
-      "repositories": [
-        {
-          "id": 1352352982,
-          "name": "cve-2022-29117-assessment",
-          "full_name": "CharanMv08/cve-2022-29117-assessment",
-          "html_url": "https://github.com/CharanMv08/cve-2022-29117-assessment",
-          "description": "CVE-2022-29117 (.NET Cookie-Handling DoS) Assessment, Understanding \u0026 Questions Framework",
-          "stargazers_count": 0,
-          "forks_count": 0,
-          "language": "",
-          "updated_at": "2026-08-31T11:58:58Z",
-          "pushed_at": "2026-08-31T11:51:52Z",
-          "created_at": "2026-08-31T11:51:50Z",
-          "topics": [],
-          "owner": {
-            "login": "CharanMv08",
-            "html_url": "https://github.com/CharanMv08"
-          },
-          "clone_url": "https://github.com/CharanMv08/cve-2022-29117-assessment.git"
-        }
-      ]
-    },
-    {
       "cve_id": "CVE-2022-29154",
       "repositories": [
         {
@@ -20457,7 +20433,7 @@
           "forks_count": 0,
           "language": "C",
           "updated_at": "2023-03-10T01:15:25Z",
-          "pushed_at": "2026-12-05T11:13:54Z",
+          "pushed_at": "2026-12-20T03:49:24Z",
           "created_at": "2022-12-23T12:33:21Z",
           "topics": [],
           "owner": {
@@ -20476,7 +20452,7 @@
           "forks_count": 0,
           "language": "C",
           "updated_at": "2023-03-10T01:13:38Z",
-          "pushed_at": "2026-12-05T17:39:17Z",
+          "pushed_at": "2026-12-20T17:33:37Z",
           "created_at": "2022-12-23T10:41:44Z",
           "topics": [],
           "owner": {
@@ -22611,6 +22587,34 @@
       "cve_id": "CVE-2022-30216",
       "repositories": [
         {
+          "id": 1504310776,
+          "name": "rpc-opnum-range-gap",
+          "full_name": "y637F9QQ2x/rpc-opnum-range-gap",
+          "html_url": "https://github.com/y637F9QQ2x/rpc-opnum-range-gap",
+          "description": "Binary Ninja extension: find the RPC opnums that escape a security callback's opnum range check (the CVE-2022-30216 shape)",
+          "stargazers_count": 0,
+          "forks_count": 0,
+          "language": "Python",
+          "updated_at": "2026-12-20T11:57:06Z",
+          "pushed_at": "2026-12-22T05:35:38Z",
+          "created_at": "2026-12-20T11:56:37Z",
+          "topics": [
+            "binary-analysis",
+            "binary-ninja",
+            "binary-ninja-plugin",
+            "binaryninja",
+            "reverse-engineering",
+            "rpc",
+            "vulnerability-research",
+            "windows"
+          ],
+          "owner": {
+            "login": "y637F9QQ2x",
+            "html_url": "https://github.com/y637F9QQ2x"
+          },
+          "clone_url": "https://github.com/y637F9QQ2x/rpc-opnum-range-gap.git"
+        },
+        {
           "id": 513217739,
           "name": "CVE-2022-30216",
           "full_name": "corelight/CVE-2022-30216",
@@ -24706,6 +24710,37 @@
       ]
     },
     {
+      "cve_id": "CVE-2022-32793",
+      "repositories": [
+        {
+          "id": 1506465024,
+          "name": "CVE-2022-32793",
+          "full_name": "0x45dd/CVE-2022-32793",
+          "html_url": "https://github.com/0x45dd/CVE-2022-32793",
+          "description": "CVE-2022-32793 - analysis and detection. CVE-2022-32793 is a high-severity security vulnerability in Apple macOS, carrying a CVSS score of 7.5.",
+          "stargazers_count": 0,
+          "forks_count": 0,
+          "language": "",
+          "updated_at": "2026-12-22T02:25:12Z",
+          "pushed_at": "2026-12-22T02:25:11Z",
+          "created_at": "2026-12-22T02:25:07Z",
+          "topics": [
+            "apple-macos-apple-tvos-apple-watchos-app",
+            "cve",
+            "detection",
+            "security",
+            "threat-intelligence",
+            "vulnerability"
+          ],
+          "owner": {
+            "login": "0x45dd",
+            "html_url": "https://github.com/0x45dd"
+          },
+          "clone_url": "https://github.com/0x45dd/CVE-2022-32793.git"
+        }
+      ]
+    },
+    {
       "cve_id": "CVE-2022-32832",
       "repositories": [
         {
@@ -24879,10 +24914,10 @@
           "full_name": "Bdenneu/CVE-2022-33679",
           "html_url": "https://github.com/Bdenneu/CVE-2022-33679",
           "description": "One day based on https://googleprojectzero.blogspot.com/2022/10/rc4-is-still-considered-harmful.html",
-          "stargazers_count": 417,
+          "stargazers_count": 416,
           "forks_count": 69,
           "language": "Python",
-          "updated_at": "2026-12-14T23:16:19Z",
+          "updated_at": "2026-12-20T19:24:11Z",
           "pushed_at": "2024-11-10T17:21:28Z",
           "created_at": "2022-11-02T18:38:01Z",
           "topics": [],
@@ -26304,7 +26339,7 @@
           "forks_count": 0,
           "language": "Python",
           "updated_at": "2026-12-18T18:08:47Z",
-          "pushed_at": "2026-12-18T18:10:38Z",
+          "pushed_at": "2026-12-21T14:56:09Z",
           "created_at": "2026-12-18T18:08:36Z",
           "topics": [],
           "owner": {
@@ -26958,7 +26993,7 @@
           "forks_count": 0,
           "language": "",
           "updated_at": "2026-10-21T16:39:07Z",
-          "pushed_at": "2026-12-19T09:20:58Z",
+          "pushed_at": "2026-12-22T10:23:51Z",
           "created_at": "2026-10-07T15:40:44Z",
           "topics": [],
           "owner": {
@@ -27285,7 +27320,7 @@
           "forks_count": 0,
           "language": "C",
           "updated_at": "2023-03-08T01:54:32Z",
-          "pushed_at": "2022-11-10T07:03:31Z",
+          "pushed_at": "2026-12-22T00:44:29Z",
           "created_at": "2022-11-03T09:49:23Z",
           "topics": [],
           "owner": {
@@ -30812,10 +30847,10 @@
           "full_name": "kkent030315/CVE-2022-42046",
           "html_url": "https://github.com/kkent030315/CVE-2022-42046",
           "description": "CVE-2022-42046 Proof of Concept of wfshbr64.sys local privilege escalation via DKOM",
-          "stargazers_count": 161,
+          "stargazers_count": 162,
           "forks_count": 24,
           "language": "C++",
-          "updated_at": "2026-12-17T00:04:24Z",
+          "updated_at": "2026-12-20T17:05:52Z",
           "pushed_at": "2022-12-24T10:29:08Z",
           "created_at": "2022-08-17T16:45:13Z",
           "topics": [
@@ -31546,42 +31581,23 @@
           "clone_url": "https://github.com/rhitikwadhvana/CVE-2022-42889-Text4Shell-Exploit-POC.git"
         },
         {
-          "id": 554563440,
-          "name": "text4shell-scan",
-          "full_name": "kiralab/text4shell-scan",
-          "html_url": "https://github.com/kiralab/text4shell-scan",
-          "description": "A fully automated, accurate, and extensive scanner for finding text4shell RCE CVE-2022-42889",
-          "stargazers_count": 0,
-          "forks_count": 12,
-          "language": "",
-          "updated_at": "2022-10-20T01:38:49Z",
-          "pushed_at": "2022-10-19T20:29:29Z",
-          "created_at": "2022-10-20T02:36:13Z",
-          "topics": [],
-          "owner": {
-            "login": "kiralab",
-            "html_url": "https://github.com/kiralab"
-          },
-          "clone_url": "https://github.com/kiralab/text4shell-scan.git"
-        },
-        {
-          "id": 555778524,
-          "name": "CVE-2022-42889-Text4Shell-Docker",
-          "full_name": "galoget/CVE-2022-42889-Text4Shell-Docker",
-          "html_url": "https://github.com/galoget/CVE-2022-42889-Text4Shell-Docker",
-          "description": "Dockerized PoC for CVE-2022-42889 Text4Shell",
+          "id": 1476025687,
+          "name": "text4shell-request-poc",
+          "full_name": "Zhaoyi-Fan/text4shell-request-poc",
+          "html_url": "https://github.com/Zhaoyi-Fan/text4shell-request-poc",
+          "description": "Configurable CVE-2022-42889 request PoC with GET/POST and Bash/BusyBox callbacks",
           "stargazers_count": 0,
           "forks_count": 0,
-          "language": "Java",
-          "updated_at": "2022-10-22T10:03:23Z",
-          "pushed_at": "2022-10-22T10:03:19Z",
-          "created_at": "2022-10-22T10:01:13Z",
+          "language": "Python",
+          "updated_at": "2026-11-28T21:42:28Z",
+          "pushed_at": "2026-11-28T21:42:24Z",
+          "created_at": "2026-11-28T21:41:49Z",
           "topics": [],
           "owner": {
-            "login": "galoget",
-            "html_url": "https://github.com/galoget"
+            "login": "Zhaoyi-Fan",
+            "html_url": "https://github.com/Zhaoyi-Fan"
           },
-          "clone_url": "https://github.com/galoget/CVE-2022-42889-Text4Shell-Docker.git"
+          "clone_url": "https://github.com/Zhaoyi-Fan/text4shell-request-poc.git"
         },
         {
           "id": 553930045,
@@ -31603,25 +31619,6 @@
           "clone_url": "https://github.com/rockmelodies/CVE-2022-42889.git"
         },
         {
-          "id": 1476025687,
-          "name": "text4shell-request-poc",
-          "full_name": "Zhaoyi-Fan/text4shell-request-poc",
-          "html_url": "https://github.com/Zhaoyi-Fan/text4shell-request-poc",
-          "description": "Configurable CVE-2022-42889 request PoC with GET/POST and Bash/BusyBox callbacks",
-          "stargazers_count": 0,
-          "forks_count": 0,
-          "language": "Python",
-          "updated_at": "2026-11-28T21:42:28Z",
-          "pushed_at": "2026-11-28T21:42:24Z",
-          "created_at": "2026-11-28T21:41:49Z",
-          "topics": [],
-          "owner": {
-            "login": "Zhaoyi-Fan",
-            "html_url": "https://github.com/Zhaoyi-Fan"
-          },
-          "clone_url": "https://github.com/Zhaoyi-Fan/text4shell-request-poc.git"
-        },
-        {
           "id": 1464325284,
           "name": "commons-text-cve-2022-42889",
           "full_name": "adikelty/commons-text-cve-2022-42889",
@@ -31639,44 +31636,6 @@
             "html_url": "https://github.com/adikelty"
           },
           "clone_url": "https://github.com/adikelty/commons-text-cve-2022-42889.git"
-        },
-        {
-          "id": 562751349,
-          "name": "Text4shell--Automated-exploit---CVE-2022-42889",
-          "full_name": "adarshpv9746/Text4shell--Automated-exploit---CVE-2022-42889",
-          "html_url": "https://github.com/adarshpv9746/Text4shell--Automated-exploit---CVE-2022-42889",
-          "description": "",
-          "stargazers_count": 0,
-          "forks_count": 0,
-          "language": "Java",
-          "updated_at": "2022-11-07T07:39:20Z",
-          "pushed_at": "2022-11-07T09:44:18Z",
-          "created_at": "2022-11-07T07:19:49Z",
-          "topics": [],
-          "owner": {
-            "login": "adarshpv9746",
-            "html_url": "https://github.com/adarshpv9746"
-          },
-          "clone_url": "https://github.com/adarshpv9746/Text4shell--Automated-exploit---CVE-2022-42889.git"
-        },
-        {
-          "id": 1356990202,
-          "name": "CVE-2022-42889-Text4Shell-POC",
-          "full_name": "gustanini/CVE-2022-42889-Text4Shell-POC",
-          "html_url": "https://github.com/gustanini/CVE-2022-42889-Text4Shell-POC",
-          "description": "",
-          "stargazers_count": 0,
-          "forks_count": 0,
-          "language": "",
-          "updated_at": "2026-09-04T10:15:02Z",
-          "pushed_at": "2026-09-04T10:13:53Z",
-          "created_at": "2026-09-04T10:11:03Z",
-          "topics": [],
-          "owner": {
-            "login": "gustanini",
-            "html_url": "https://github.com/gustanini"
-          },
-          "clone_url": "https://github.com/gustanini/CVE-2022-42889-Text4Shell-POC.git"
         },
         {
           "id": 555866660,
@@ -31698,23 +31657,23 @@
           "clone_url": "https://github.com/jayaram-yalla/CVE-2022-42889-POC_TEXT4SHELL.git"
         },
         {
-          "id": 554046000,
-          "name": "cve-2022-42889-check",
-          "full_name": "eunomie/cve-2022-42889-check",
-          "html_url": "https://github.com/eunomie/cve-2022-42889-check",
+          "id": 562751349,
+          "name": "Text4shell--Automated-exploit---CVE-2022-42889",
+          "full_name": "adarshpv9746/Text4shell--Automated-exploit---CVE-2022-42889",
+          "html_url": "https://github.com/adarshpv9746/Text4shell--Automated-exploit---CVE-2022-42889",
           "description": "",
           "stargazers_count": 0,
           "forks_count": 0,
           "language": "Java",
-          "updated_at": "2022-10-19T06:57:07Z",
-          "pushed_at": "2022-10-20T12:54:56Z",
-          "created_at": "2022-10-19T06:54:57Z",
+          "updated_at": "2022-11-07T07:39:20Z",
+          "pushed_at": "2022-11-07T09:44:18Z",
+          "created_at": "2022-11-07T07:19:49Z",
           "topics": [],
           "owner": {
-            "login": "eunomie",
-            "html_url": "https://github.com/eunomie"
+            "login": "adarshpv9746",
+            "html_url": "https://github.com/adarshpv9746"
           },
-          "clone_url": "https://github.com/eunomie/cve-2022-42889-check.git"
+          "clone_url": "https://github.com/adarshpv9746/Text4shell--Automated-exploit---CVE-2022-42889.git"
         },
         {
           "id": 1494634978,
@@ -31734,6 +31693,44 @@
             "html_url": "https://github.com/khongminh1996"
           },
           "clone_url": "https://github.com/khongminh1996/CVE-Security-Research.git"
+        },
+        {
+          "id": 554046000,
+          "name": "cve-2022-42889-check",
+          "full_name": "eunomie/cve-2022-42889-check",
+          "html_url": "https://github.com/eunomie/cve-2022-42889-check",
+          "description": "",
+          "stargazers_count": 0,
+          "forks_count": 0,
+          "language": "Java",
+          "updated_at": "2022-10-19T06:57:07Z",
+          "pushed_at": "2022-10-20T12:54:56Z",
+          "created_at": "2022-10-19T06:54:57Z",
+          "topics": [],
+          "owner": {
+            "login": "eunomie",
+            "html_url": "https://github.com/eunomie"
+          },
+          "clone_url": "https://github.com/eunomie/cve-2022-42889-check.git"
+        },
+        {
+          "id": 555778524,
+          "name": "CVE-2022-42889-Text4Shell-Docker",
+          "full_name": "galoget/CVE-2022-42889-Text4Shell-Docker",
+          "html_url": "https://github.com/galoget/CVE-2022-42889-Text4Shell-Docker",
+          "description": "Dockerized PoC for CVE-2022-42889 Text4Shell",
+          "stargazers_count": 0,
+          "forks_count": 0,
+          "language": "Java",
+          "updated_at": "2022-10-22T10:03:23Z",
+          "pushed_at": "2022-10-22T10:03:19Z",
+          "created_at": "2022-10-22T10:01:13Z",
+          "topics": [],
+          "owner": {
+            "login": "galoget",
+            "html_url": "https://github.com/galoget"
+          },
+          "clone_url": "https://github.com/galoget/CVE-2022-42889-Text4Shell-Docker.git"
         },
         {
           "id": 554494424,
@@ -31757,6 +31754,25 @@
             "html_url": "https://github.com/neerazz"
           },
           "clone_url": "https://github.com/neerazz/CVE-2022-42889.git"
+        },
+        {
+          "id": 554563440,
+          "name": "text4shell-scan",
+          "full_name": "kiralab/text4shell-scan",
+          "html_url": "https://github.com/kiralab/text4shell-scan",
+          "description": "A fully automated, accurate, and extensive scanner for finding text4shell RCE CVE-2022-42889",
+          "stargazers_count": 0,
+          "forks_count": 12,
+          "language": "",
+          "updated_at": "2022-10-20T01:38:49Z",
+          "pushed_at": "2022-10-19T20:29:29Z",
+          "created_at": "2022-10-20T02:36:13Z",
+          "topics": [],
+          "owner": {
+            "login": "kiralab",
+            "html_url": "https://github.com/kiralab"
+          },
+          "clone_url": "https://github.com/kiralab/text4shell-scan.git"
         }
       ]
     },
@@ -32898,10 +32914,10 @@
           "full_name": "vonahisec/CVE-2022-47966-Scan",
           "html_url": "https://github.com/vonahisec/CVE-2022-47966-Scan",
           "description": "Python scanner for CVE-2022-47966. Supports ~10 of the 24 affected products.",
-          "stargazers_count": 28,
+          "stargazers_count": 29,
           "forks_count": 5,
           "language": "Python",
-          "updated_at": "2026-10-09T17:55:13Z",
+          "updated_at": "2026-12-20T08:04:18Z",
           "pushed_at": "2026-10-13T17:11:33Z",
           "created_at": "2023-01-23T15:49:10Z",
           "topics": [
@@ -32929,10 +32945,10 @@
           "full_name": "kkent030315/CVE-2022-42046",
           "html_url": "https://github.com/kkent030315/CVE-2022-42046",
           "description": "CVE-2022-42046 Proof of Concept of wfshbr64.sys local privilege escalation via DKOM",
-          "stargazers_count": 161,
+          "stargazers_count": 162,
           "forks_count": 24,
           "language": "C++",
-          "updated_at": "2026-12-17T00:04:24Z",
+          "updated_at": "2026-12-20T17:05:52Z",
           "pushed_at": "2022-12-24T10:29:08Z",
           "created_at": "2022-08-17T16:45:13Z",
           "topics": [
