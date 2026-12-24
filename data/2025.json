@@ -1385,25 +1385,6 @@
             "html_url": "https://github.com/SiteRegionTRfreeServer"
           },
           "clone_url": "https://github.com/SiteRegionTRfreeServer/HUKOYEN.git"
-        },
-        {
-          "id": 1478043809,
-          "name": "erratum4193794-ounce",
-          "full_name": "OkBruh/erratum4193794-ounce",
-          "html_url": "https://github.com/OkBruh/erratum4193794-ounce",
-          "description": "NRO to check whether the Switch 2 is vulnerable to ARM Erratum 4193794 / CVE-2025-10263 ",
-          "stargazers_count": 3,
-          "forks_count": 0,
-          "language": "C",
-          "updated_at": "2026-12-18T06:44:12Z",
-          "pushed_at": "2026-12-01T05:07:48Z",
-          "created_at": "2026-11-30T15:24:59Z",
-          "topics": [],
-          "owner": {
-            "login": "OkBruh",
-            "html_url": "https://github.com/OkBruh"
-          },
-          "clone_url": "https://github.com/OkBruh/erratum4193794-ounce.git"
         }
       ]
     },
@@ -1666,6 +1647,30 @@
             "html_url": "https://github.com/ryanmroth"
           },
           "clone_url": "https://github.com/ryanmroth/Orbit-Fox_SSRF_CVE-2025-10874.git"
+        }
+      ]
+    },
+    {
+      "cve_id": "CVE-2025-10890",
+      "repositories": [
+        {
+          "id": 1466496286,
+          "name": "CVE-2025-10890-lab",
+          "full_name": "SpiralBL0CK/CVE-2025-10890-lab",
+          "html_url": "https://github.com/SpiralBL0CK/CVE-2025-10890-lab",
+          "description": "CVE-2025-10890 lab",
+          "stargazers_count": 1,
+          "forks_count": 0,
+          "language": "",
+          "updated_at": "2026-12-24T12:55:01Z",
+          "pushed_at": "2026-12-24T01:40:53Z",
+          "created_at": "2026-11-21T11:57:12Z",
+          "topics": [],
+          "owner": {
+            "login": "SpiralBL0CK",
+            "html_url": "https://github.com/SpiralBL0CK"
+          },
+          "clone_url": "https://github.com/SpiralBL0CK/CVE-2025-10890-lab.git"
         }
       ]
     },
@@ -2916,10 +2921,10 @@
           "full_name": "initstring/abrt_root",
           "html_url": "https://github.com/initstring/abrt_root",
           "description": "Privilege escalation in Fedora Linux via ABRT (Automatic Bug Reporting Tool): CVE-2025-12744",
-          "stargazers_count": 7,
+          "stargazers_count": 8,
           "forks_count": 2,
           "language": "Python",
-          "updated_at": "2026-02-18T07:30:10Z",
+          "updated_at": "2026-12-24T00:02:13Z",
           "pushed_at": "2025-12-03T08:22:54Z",
           "created_at": "2025-10-18T08:39:12Z",
           "topics": [],
@@ -4844,10 +4849,10 @@
           "full_name": "sandumjacob/IngressNightmare-POCs",
           "html_url": "https://github.com/sandumjacob/IngressNightmare-POCs",
           "description": "CVE-2025-1974",
-          "stargazers_count": 91,
+          "stargazers_count": 92,
           "forks_count": 29,
           "language": "Python",
-          "updated_at": "2026-08-03T04:47:49Z",
+          "updated_at": "2026-12-24T00:11:52Z",
           "pushed_at": "2025-04-02T19:39:22Z",
           "created_at": "2025-03-24T21:51:04Z",
           "topics": [],
@@ -5815,6 +5820,35 @@
       "cve_id": "CVE-2025-20700",
       "repositories": [
         {
+          "id": 1494418601,
+          "name": "earshot",
+          "full_name": "srioo10/earshot",
+          "html_url": "https://github.com/srioo10/earshot",
+          "description": "Are your headphones open to the RACE hole (CVE-2025-20700 to 20702)? A web page that checks yours, and a Wireshark plugin that shows the attack",
+          "stargazers_count": 0,
+          "forks_count": 0,
+          "language": "JavaScript",
+          "updated_at": "2026-12-24T19:23:09Z",
+          "pushed_at": "2026-12-24T18:57:22Z",
+          "created_at": "2026-12-12T22:28:34Z",
+          "topics": [
+            "airoha",
+            "bluetooth",
+            "bluetooth-security",
+            "cve",
+            "lua",
+            "reverse-engineering",
+            "web-bluetooth",
+            "wireshark",
+            "wireshark-dissector"
+          ],
+          "owner": {
+            "login": "srioo10",
+            "html_url": "https://github.com/srioo10"
+          },
+          "clone_url": "https://github.com/srioo10/earshot.git"
+        },
+        {
           "id": 1493844607,
           "name": "budcheck",
           "full_name": "srioo10/budcheck",
@@ -5823,8 +5857,8 @@
           "stargazers_count": 0,
           "forks_count": 0,
           "language": "JavaScript",
-          "updated_at": "2026-12-22T06:19:59Z",
-          "pushed_at": "2026-12-17T12:48:56Z",
+          "updated_at": "2026-12-24T18:24:33Z",
+          "pushed_at": "2026-12-24T18:24:32Z",
           "created_at": "2026-12-12T11:48:53Z",
           "topics": [
             "airoha",
@@ -6098,10 +6132,10 @@
           "full_name": "MrAle98/CVE-2025-21333-POC",
           "html_url": "https://github.com/MrAle98/CVE-2025-21333-POC",
           "description": "POC exploit for CVE-2025-21333 heap-based buffer overflow. It leverages WNF state data and I/O ring IOP_MC_BUFFER_ENTRY",
-          "stargazers_count": 233,
+          "stargazers_count": 234,
           "forks_count": 35,
           "language": "C++",
-          "updated_at": "2026-12-09T04:23:23Z",
+          "updated_at": "2026-12-24T00:03:09Z",
           "pushed_at": "2025-04-12T22:14:58Z",
           "created_at": "2025-02-27T12:36:55Z",
           "topics": [],
@@ -6409,10 +6443,10 @@
           "full_name": "hoefler02/CVE-2025-21756",
           "html_url": "https://github.com/hoefler02/CVE-2025-21756",
           "description": "Exploit for CVE-2025-21756 for Linux kernel 6.6.75. My first linux kernel exploit!",
-          "stargazers_count": 158,
+          "stargazers_count": 159,
           "forks_count": 25,
           "language": "C",
-          "updated_at": "2026-12-10T12:39:07Z",
+          "updated_at": "2026-12-24T00:02:03Z",
           "pushed_at": "2025-06-05T21:32:05Z",
           "created_at": "2025-04-18T14:22:15Z",
           "topics": [],
@@ -6611,7 +6645,7 @@
           "html_url": "https://github.com/michalbednarski/ResourcePoison",
           "description": "Writeup and exploit for CVE-2025-22441: Privilege escalation from installed app to SystemUI process on Android due to pass of untrusted ApplicationInfo to LoadedApk",
           "stargazers_count": 114,
-          "forks_count": 29,
+          "forks_count": 28,
           "language": "Java",
           "updated_at": "2026-12-17T03:03:56Z",
           "pushed_at": "2025-10-08T13:12:40Z",
@@ -7403,25 +7437,6 @@
       "cve_id": "CVE-2025-23061",
       "repositories": [
         {
-          "id": 1476978631,
-          "name": "cve-2025-23061-usp",
-          "full_name": "avgustavo/cve-2025-23061-usp",
-          "html_url": "https://github.com/avgustavo/cve-2025-23061-usp",
-          "description": "",
-          "stargazers_count": 0,
-          "forks_count": 0,
-          "language": "TypeScript",
-          "updated_at": "2026-11-29T20:34:10Z",
-          "pushed_at": "2026-12-02T16:39:06Z",
-          "created_at": "2026-11-29T19:20:19Z",
-          "topics": [],
-          "owner": {
-            "login": "avgustavo",
-            "html_url": "https://github.com/avgustavo"
-          },
-          "clone_url": "https://github.com/avgustavo/cve-2025-23061-usp.git"
-        },
-        {
           "id": 1114318255,
           "name": "CVE-2025-23061",
           "full_name": "open-flaw/CVE-2025-23061",
@@ -7828,10 +7843,10 @@
           "full_name": "0xjessie21/CVE-2025-24016",
           "html_url": "https://github.com/0xjessie21/CVE-2025-24016",
           "description": "CVE-2025-24016: Wazuh Unsafe Deserialization Remote Code Execution (RCE)",
-          "stargazers_count": 43,
+          "stargazers_count": 44,
           "forks_count": 6,
           "language": "Python",
-          "updated_at": "2026-10-14T08:55:24Z",
+          "updated_at": "2026-12-23T23:53:13Z",
           "pushed_at": "2025-02-19T16:33:45Z",
           "created_at": "2025-02-16T11:01:12Z",
           "topics": [
@@ -8241,10 +8256,10 @@
           "full_name": "0x6rss/CVE-2025-24071_PoC",
           "html_url": "https://github.com/0x6rss/CVE-2025-24071_PoC",
           "description": "CVE-2025-24071: NTLM Hash Leak via RAR/ZIP Extraction and .library-ms File",
-          "stargazers_count": 418,
-          "forks_count": 71,
+          "stargazers_count": 419,
+          "forks_count": 72,
           "language": "Python",
-          "updated_at": "2026-12-17T03:01:33Z",
+          "updated_at": "2026-12-23T23:53:06Z",
           "pushed_at": "2025-03-20T21:22:23Z",
           "created_at": "2025-03-16T20:10:19Z",
           "topics": [],
@@ -8744,7 +8759,7 @@
           "html_url": "https://github.com/JGoyd/Glass-Cage-iOS18-CVE-2025-24085-CVE-2025-24201",
           "description": "Glass Cage is a zero-click PNG-based RCE chain in iOS 18.2.1, bypassing LockDown mode protection by exploiting ImageIO (CVE-2025-43300), then WebKit(CVE-2025-24201) and Core Media(CVE-2025-24085) to achieve sandbox escape, kernel-level access, and device bricking. Triggered via iMessage, it enables full compromise with no user interaction.",
           "stargazers_count": 44,
-          "forks_count": 8,
+          "forks_count": 7,
           "language": "",
           "updated_at": "2026-12-11T13:01:07Z",
           "pushed_at": "2026-01-11T20:09:28Z",
@@ -8932,7 +8947,7 @@
           "html_url": "https://github.com/JGoyd/Glass-Cage-iOS18-CVE-2025-24085-CVE-2025-24201",
           "description": "Glass Cage is a zero-click PNG-based RCE chain in iOS 18.2.1, bypassing LockDown mode protection by exploiting ImageIO (CVE-2025-43300), then WebKit(CVE-2025-24201) and Core Media(CVE-2025-24085) to achieve sandbox escape, kernel-level access, and device bricking. Triggered via iMessage, it enables full compromise with no user interaction.",
           "stargazers_count": 44,
-          "forks_count": 8,
+          "forks_count": 7,
           "language": "",
           "updated_at": "2026-12-11T13:01:07Z",
           "pushed_at": "2026-01-11T20:09:28Z",
@@ -9207,10 +9222,10 @@
           "full_name": "TheCyberGeek/CVE-2025-24367-Cacti-PoC",
           "html_url": "https://github.com/TheCyberGeek/CVE-2025-24367-Cacti-PoC",
           "description": "Proof of Concept for CVE-2025-24367",
-          "stargazers_count": 37,
+          "stargazers_count": 36,
           "forks_count": 4,
           "language": "Python",
-          "updated_at": "2026-10-25T11:47:33Z",
+          "updated_at": "2026-12-24T15:17:20Z",
           "pushed_at": "2025-12-08T16:33:46Z",
           "created_at": "2025-10-30T19:41:59Z",
           "topics": [],
@@ -9673,10 +9688,10 @@
           "full_name": "absholi7ly/POC-CVE-2025-24813",
           "html_url": "https://github.com/absholi7ly/POC-CVE-2025-24813",
           "description": "his repository contains an automated Proof of Concept (PoC) script for exploiting **CVE-2025-24813**, a Remote Code Execution (RCE) vulnerability in Apache Tomcat. The vulnerability allows an attacker to upload a malicious serialized payload to the server, leading to arbitrary code execution via deserialization when specific conditions are met.",
-          "stargazers_count": 194,
+          "stargazers_count": 195,
           "forks_count": 42,
           "language": "Python",
-          "updated_at": "2026-11-27T11:51:11Z",
+          "updated_at": "2026-12-23T11:06:29Z",
           "pushed_at": "2025-03-14T07:57:27Z",
           "created_at": "2025-03-14T07:36:58Z",
           "topics": [],
@@ -10309,25 +10324,6 @@
           "clone_url": "https://github.com/B1gN0Se/Tomcat-CVE-2025-24813.git"
         },
         {
-          "id": 952207592,
-          "name": "Spring-Boot-Tomcat-CVE-2025-24813",
-          "full_name": "n0n-zer0/Spring-Boot-Tomcat-CVE-2025-24813",
-          "html_url": "https://github.com/n0n-zer0/Spring-Boot-Tomcat-CVE-2025-24813",
-          "description": "POC for CVE-2025-24813 using Spring-Boot",
-          "stargazers_count": 0,
-          "forks_count": 1,
-          "language": "Java",
-          "updated_at": "2025-03-20T23:48:05Z",
-          "pushed_at": "2025-03-20T23:48:01Z",
-          "created_at": "2025-03-20T22:52:00Z",
-          "topics": [],
-          "owner": {
-            "login": "n0n-zer0",
-            "html_url": "https://github.com/n0n-zer0"
-          },
-          "clone_url": "https://github.com/n0n-zer0/Spring-Boot-Tomcat-CVE-2025-24813.git"
-        },
-        {
           "id": 1006112895,
           "name": "CVE-2025-24813",
           "full_name": "x1ongsec/CVE-2025-24813",
@@ -10347,42 +10343,23 @@
           "clone_url": "https://github.com/x1ongsec/CVE-2025-24813.git"
         },
         {
-          "id": 951344048,
-          "name": "Apache-Tomcat-Vulnerability-POC-CVE-2025-24813",
-          "full_name": "michael-david-fry/Apache-Tomcat-Vulnerability-POC-CVE-2025-24813",
-          "html_url": "https://github.com/michael-david-fry/Apache-Tomcat-Vulnerability-POC-CVE-2025-24813",
-          "description": "Apache Tomcat Vulnerability POC (CVE-2025-24813)",
+          "id": 973671733,
+          "name": "CVE-2025-24813",
+          "full_name": "hakankarabacak/CVE-2025-24813",
+          "html_url": "https://github.com/hakankarabacak/CVE-2025-24813",
+          "description": "Proof of Concept (PoC) script for CVE-2025-24813, vulnerability in Apache Tomcat.",
           "stargazers_count": 0,
           "forks_count": 0,
           "language": "Python",
-          "updated_at": "2025-03-19T14:47:46Z",
-          "pushed_at": "2025-03-19T14:47:42Z",
-          "created_at": "2025-03-19T14:32:01Z",
+          "updated_at": "2025-04-28T15:36:35Z",
+          "pushed_at": "2025-04-28T15:36:32Z",
+          "created_at": "2025-04-27T13:50:24Z",
           "topics": [],
           "owner": {
-            "login": "michael-david-fry",
-            "html_url": "https://github.com/michael-david-fry"
+            "login": "hakankarabacak",
+            "html_url": "https://github.com/hakankarabacak"
           },
-          "clone_url": "https://github.com/michael-david-fry/Apache-Tomcat-Vulnerability-POC-CVE-2025-24813.git"
-        },
-        {
-          "id": 951514279,
-          "name": "lab-cve-2025-24813",
-          "full_name": "ps-interactive/lab-cve-2025-24813",
-          "html_url": "https://github.com/ps-interactive/lab-cve-2025-24813",
-          "description": "Resources for teh Apache Tomcat CVE lab",
-          "stargazers_count": 0,
-          "forks_count": 0,
-          "language": "Shell",
-          "updated_at": "2025-04-17T12:44:44Z",
-          "pushed_at": "2025-04-17T12:44:41Z",
-          "created_at": "2025-03-19T19:55:02Z",
-          "topics": [],
-          "owner": {
-            "login": "ps-interactive",
-            "html_url": "https://github.com/ps-interactive"
-          },
-          "clone_url": "https://github.com/ps-interactive/lab-cve-2025-24813.git"
+          "clone_url": "https://github.com/hakankarabacak/CVE-2025-24813.git"
         },
         {
           "id": 962266756,
@@ -10402,6 +10379,25 @@
             "html_url": "https://github.com/horsehacks"
           },
           "clone_url": "https://github.com/horsehacks/CVE-2025-24813-checker.git"
+        },
+        {
+          "id": 962086487,
+          "name": "CVE-2025-24813-noPoC",
+          "full_name": "Heimd411/CVE-2025-24813-noPoC",
+          "html_url": "https://github.com/Heimd411/CVE-2025-24813-noPoC",
+          "description": "",
+          "stargazers_count": 0,
+          "forks_count": 0,
+          "language": "",
+          "updated_at": "2025-04-07T16:45:45Z",
+          "pushed_at": "2025-04-07T16:45:25Z",
+          "created_at": "2025-04-07T16:17:06Z",
+          "topics": [],
+          "owner": {
+            "login": "Heimd411",
+            "html_url": "https://github.com/Heimd411"
+          },
+          "clone_url": "https://github.com/Heimd411/CVE-2025-24813-noPoC.git"
         },
         {
           "id": 1012829628,
@@ -10442,44 +10438,6 @@
           "clone_url": "https://github.com/GongWook/CVE-2025-24813.git"
         },
         {
-          "id": 962086487,
-          "name": "CVE-2025-24813-noPoC",
-          "full_name": "Heimd411/CVE-2025-24813-noPoC",
-          "html_url": "https://github.com/Heimd411/CVE-2025-24813-noPoC",
-          "description": "",
-          "stargazers_count": 0,
-          "forks_count": 0,
-          "language": "",
-          "updated_at": "2025-04-07T16:45:45Z",
-          "pushed_at": "2025-04-07T16:45:25Z",
-          "created_at": "2025-04-07T16:17:06Z",
-          "topics": [],
-          "owner": {
-            "login": "Heimd411",
-            "html_url": "https://github.com/Heimd411"
-          },
-          "clone_url": "https://github.com/Heimd411/CVE-2025-24813-noPoC.git"
-        },
-        {
-          "id": 973671733,
-          "name": "CVE-2025-24813",
-          "full_name": "hakankarabacak/CVE-2025-24813",
-          "html_url": "https://github.com/hakankarabacak/CVE-2025-24813",
-          "description": "Proof of Concept (PoC) script for CVE-2025-24813, vulnerability in Apache Tomcat.",
-          "stargazers_count": 0,
-          "forks_count": 0,
-          "language": "Python",
-          "updated_at": "2025-04-28T15:36:35Z",
-          "pushed_at": "2025-04-28T15:36:32Z",
-          "created_at": "2025-04-27T13:50:24Z",
-          "topics": [],
-          "owner": {
-            "login": "hakankarabacak",
-            "html_url": "https://github.com/hakankarabacak"
-          },
-          "clone_url": "https://github.com/hakankarabacak/CVE-2025-24813.git"
-        },
-        {
           "id": 1485292121,
           "name": "CVE-2025-24813",
           "full_name": "wazuhuserwazuh-afk/CVE-2025-24813",
@@ -10497,6 +10455,44 @@
             "html_url": "https://github.com/wazuhuserwazuh-afk"
           },
           "clone_url": "https://github.com/wazuhuserwazuh-afk/CVE-2025-24813.git"
+        },
+        {
+          "id": 952207592,
+          "name": "Spring-Boot-Tomcat-CVE-2025-24813",
+          "full_name": "n0n-zer0/Spring-Boot-Tomcat-CVE-2025-24813",
+          "html_url": "https://github.com/n0n-zer0/Spring-Boot-Tomcat-CVE-2025-24813",
+          "description": "POC for CVE-2025-24813 using Spring-Boot",
+          "stargazers_count": 0,
+          "forks_count": 1,
+          "language": "Java",
+          "updated_at": "2025-03-20T23:48:05Z",
+          "pushed_at": "2025-03-20T23:48:01Z",
+          "created_at": "2025-03-20T22:52:00Z",
+          "topics": [],
+          "owner": {
+            "login": "n0n-zer0",
+            "html_url": "https://github.com/n0n-zer0"
+          },
+          "clone_url": "https://github.com/n0n-zer0/Spring-Boot-Tomcat-CVE-2025-24813.git"
+        },
+        {
+          "id": 951344048,
+          "name": "Apache-Tomcat-Vulnerability-POC-CVE-2025-24813",
+          "full_name": "michael-david-fry/Apache-Tomcat-Vulnerability-POC-CVE-2025-24813",
+          "html_url": "https://github.com/michael-david-fry/Apache-Tomcat-Vulnerability-POC-CVE-2025-24813",
+          "description": "Apache Tomcat Vulnerability POC (CVE-2025-24813)",
+          "stargazers_count": 0,
+          "forks_count": 0,
+          "language": "Python",
+          "updated_at": "2025-03-19T14:47:46Z",
+          "pushed_at": "2025-03-19T14:47:42Z",
+          "created_at": "2025-03-19T14:32:01Z",
+          "topics": [],
+          "owner": {
+            "login": "michael-david-fry",
+            "html_url": "https://github.com/michael-david-fry"
+          },
+          "clone_url": "https://github.com/michael-david-fry/Apache-Tomcat-Vulnerability-POC-CVE-2025-24813.git"
         },
         {
           "id": 1052906670,
@@ -10537,23 +10533,23 @@
           "clone_url": "https://github.com/gunyakit/CVE-2025-24813-PoC-exploit.git"
         },
         {
-          "id": 1477332175,
-          "name": "CVE-2025-24813-PoC",
-          "full_name": "johnyProDev/CVE-2025-24813-PoC",
-          "html_url": "https://github.com/johnyProDev/CVE-2025-24813-PoC",
-          "description": "A hands-on technical proof-of-concept demonstration of CVE-2025-24813",
+          "id": 951514279,
+          "name": "lab-cve-2025-24813",
+          "full_name": "ps-interactive/lab-cve-2025-24813",
+          "html_url": "https://github.com/ps-interactive/lab-cve-2025-24813",
+          "description": "Resources for teh Apache Tomcat CVE lab",
           "stargazers_count": 0,
           "forks_count": 0,
-          "language": "",
-          "updated_at": "2026-11-30T03:51:16Z",
-          "pushed_at": "2026-11-30T03:51:16Z",
-          "created_at": "2026-11-30T03:51:14Z",
+          "language": "Shell",
+          "updated_at": "2025-04-17T12:44:44Z",
+          "pushed_at": "2025-04-17T12:44:41Z",
+          "created_at": "2025-03-19T19:55:02Z",
           "topics": [],
           "owner": {
-            "login": "johnyProDev",
-            "html_url": "https://github.com/johnyProDev"
+            "login": "ps-interactive",
+            "html_url": "https://github.com/ps-interactive"
           },
-          "clone_url": "https://github.com/johnyProDev/CVE-2025-24813-PoC.git"
+          "clone_url": "https://github.com/ps-interactive/lab-cve-2025-24813.git"
         },
         {
           "id": 1110611089,
@@ -11687,10 +11683,10 @@
           "full_name": "watchtowrlabs/watchTowr-vs-FortiWeb-CVE-2025-25257",
           "html_url": "https://github.com/watchtowrlabs/watchTowr-vs-FortiWeb-CVE-2025-25257",
           "description": "",
-          "stargazers_count": 101,
+          "stargazers_count": 102,
           "forks_count": 26,
           "language": "Python",
-          "updated_at": "2026-12-19T21:06:08Z",
+          "updated_at": "2026-12-24T00:13:27Z",
           "pushed_at": "2025-07-10T17:10:30Z",
           "created_at": "2025-07-10T17:08:25Z",
           "topics": [],
@@ -13700,10 +13696,10 @@
           "full_name": "OscarBataille/CVE-2025-26794",
           "html_url": "https://github.com/OscarBataille/CVE-2025-26794",
           "description": "CVE-2025-26794: Blind SQL injection in Exim 4.98 (SQLite DBM)- exploit writeup",
-          "stargazers_count": 14,
+          "stargazers_count": 15,
           "forks_count": 0,
           "language": "Python",
-          "updated_at": "2026-08-24T01:14:24Z",
+          "updated_at": "2026-12-24T00:10:24Z",
           "pushed_at": "2025-03-19T07:05:59Z",
           "created_at": "2025-02-22T14:14:59Z",
           "topics": [],
@@ -13874,6 +13870,30 @@
             "html_url": "https://github.com/davidblakecoe"
           },
           "clone_url": "https://github.com/davidblakecoe/axios-CVE-2025-27152-PoC.git"
+        }
+      ]
+    },
+    {
+      "cve_id": "CVE-2025-27209",
+      "repositories": [
+        {
+          "id": 1509300107,
+          "name": "CVE-2025-27209",
+          "full_name": "SpiralBL0CK/CVE-2025-27209",
+          "html_url": "https://github.com/SpiralBL0CK/CVE-2025-27209",
+          "description": "CVE-2025-27209",
+          "stargazers_count": 0,
+          "forks_count": 0,
+          "language": "C++",
+          "updated_at": "2026-12-23T22:11:50Z",
+          "pushed_at": "2026-12-23T22:11:47Z",
+          "created_at": "2026-12-23T22:11:25Z",
+          "topics": [],
+          "owner": {
+            "login": "SpiralBL0CK",
+            "html_url": "https://github.com/SpiralBL0CK"
+          },
+          "clone_url": "https://github.com/SpiralBL0CK/CVE-2025-27209.git"
         }
       ]
     },
@@ -14753,7 +14773,7 @@
           "html_url": "https://github.com/Dannners/CVE-2025-27740_POC",
           "description": "CVE-2025-27740 — AD CS Subject Key Identifier Injection",
           "stargazers_count": 15,
-          "forks_count": 3,
+          "forks_count": 4,
           "language": "Python",
           "updated_at": "2026-12-17T09:58:50Z",
           "pushed_at": "2026-12-03T22:39:46Z",
@@ -14776,10 +14796,10 @@
           "full_name": "watchtowrlabs/watchTowr-vs-SysAid-PreAuth-RCE-Chain",
           "html_url": "https://github.com/watchtowrlabs/watchTowr-vs-SysAid-PreAuth-RCE-Chain",
           "description": "PoC for SysAid PreAuth RCE Chain (CVE-2025-2775, CVE-2025-2776, CVE-2025-2777, CVE-2025-2778)",
-          "stargazers_count": 12,
+          "stargazers_count": 13,
           "forks_count": 6,
           "language": "Python",
-          "updated_at": "2026-01-13T11:20:33Z",
+          "updated_at": "2026-12-24T00:13:32Z",
           "pushed_at": "2025-03-28T11:08:55Z",
           "created_at": "2025-03-28T11:07:16Z",
           "topics": [],
@@ -14800,10 +14820,10 @@
           "full_name": "watchtowrlabs/watchTowr-vs-SysAid-PreAuth-RCE-Chain",
           "html_url": "https://github.com/watchtowrlabs/watchTowr-vs-SysAid-PreAuth-RCE-Chain",
           "description": "PoC for SysAid PreAuth RCE Chain (CVE-2025-2775, CVE-2025-2776, CVE-2025-2777, CVE-2025-2778)",
-          "stargazers_count": 12,
+          "stargazers_count": 13,
           "forks_count": 6,
           "language": "Python",
-          "updated_at": "2026-01-13T11:20:33Z",
+          "updated_at": "2026-12-24T00:13:32Z",
           "pushed_at": "2025-03-28T11:08:55Z",
           "created_at": "2025-03-28T11:07:16Z",
           "topics": [],
@@ -14843,10 +14863,10 @@
           "full_name": "watchtowrlabs/watchTowr-vs-SysAid-PreAuth-RCE-Chain",
           "html_url": "https://github.com/watchtowrlabs/watchTowr-vs-SysAid-PreAuth-RCE-Chain",
           "description": "PoC for SysAid PreAuth RCE Chain (CVE-2025-2775, CVE-2025-2776, CVE-2025-2777, CVE-2025-2778)",
-          "stargazers_count": 12,
+          "stargazers_count": 13,
           "forks_count": 6,
           "language": "Python",
-          "updated_at": "2026-01-13T11:20:33Z",
+          "updated_at": "2026-12-24T00:13:32Z",
           "pushed_at": "2025-03-28T11:08:55Z",
           "created_at": "2025-03-28T11:07:16Z",
           "topics": [],
@@ -14867,10 +14887,10 @@
           "full_name": "watchtowrlabs/watchTowr-vs-SysAid-PreAuth-RCE-Chain",
           "html_url": "https://github.com/watchtowrlabs/watchTowr-vs-SysAid-PreAuth-RCE-Chain",
           "description": "PoC for SysAid PreAuth RCE Chain (CVE-2025-2775, CVE-2025-2776, CVE-2025-2777, CVE-2025-2778)",
-          "stargazers_count": 12,
+          "stargazers_count": 13,
           "forks_count": 6,
           "language": "Python",
-          "updated_at": "2026-01-13T11:20:33Z",
+          "updated_at": "2026-12-24T00:13:32Z",
           "pushed_at": "2025-03-28T11:08:55Z",
           "created_at": "2025-03-28T11:07:16Z",
           "topics": [],
@@ -18297,8 +18317,8 @@
         {
           "id": 959356446,
           "name": "cve-2025-29927",
-          "full_name": "Gokul-Krishnan-V-R/cve-2025-29927",
-          "html_url": "https://github.com/Gokul-Krishnan-V-R/cve-2025-29927",
+          "full_name": "Fr35aaa/cve-2025-29927",
+          "html_url": "https://github.com/Fr35aaa/cve-2025-29927",
           "description": "Next.js and the corrupt middleware...TRY TO HACK IT..!",
           "stargazers_count": 0,
           "forks_count": 0,
@@ -18308,10 +18328,10 @@
           "created_at": "2025-04-02T16:55:40Z",
           "topics": [],
           "owner": {
-            "login": "Gokul-Krishnan-V-R",
-            "html_url": "https://github.com/Gokul-Krishnan-V-R"
+            "login": "Fr35aaa",
+            "html_url": "https://github.com/Fr35aaa"
           },
-          "clone_url": "https://github.com/Gokul-Krishnan-V-R/cve-2025-29927.git"
+          "clone_url": "https://github.com/Fr35aaa/cve-2025-29927.git"
         },
         {
           "id": 958996271,
@@ -19149,7 +19169,7 @@
           "forks_count": 0,
           "language": "Go",
           "updated_at": "2026-12-10T04:16:43Z",
-          "pushed_at": "2026-12-17T23:58:09Z",
+          "pushed_at": "2026-12-24T14:48:03Z",
           "created_at": "2026-12-10T04:16:33Z",
           "topics": [],
           "owner": {
@@ -24141,23 +24161,90 @@
           "clone_url": "https://github.com/NewComrade12211/CVE-2025-32463.git"
         },
         {
-          "id": 1474590679,
-          "name": "cve-2025-32463-presentation",
-          "full_name": "chenceyang/cve-2025-32463-presentation",
-          "html_url": "https://github.com/chenceyang/cve-2025-32463-presentation",
-          "description": "Korean security course presentation on Sudo chroot CVE-2025-32463",
+          "id": 1012385228,
+          "name": "CVE-2025-32463_Exploit",
+          "full_name": "neko205-mx/CVE-2025-32463_Exploit",
+          "html_url": "https://github.com/neko205-mx/CVE-2025-32463_Exploit",
+          "description": "",
           "stargazers_count": 0,
           "forks_count": 0,
-          "language": "HTML",
-          "updated_at": "2026-11-27T15:20:07Z",
-          "pushed_at": "2026-12-03T02:59:53Z",
-          "created_at": "2026-11-27T15:19:56Z",
+          "language": "Shell",
+          "updated_at": "2025-07-02T08:59:30Z",
+          "pushed_at": "2025-07-02T08:59:28Z",
+          "created_at": "2025-07-02T08:53:44Z",
           "topics": [],
           "owner": {
-            "login": "chenceyang",
-            "html_url": "https://github.com/chenceyang"
+            "login": "neko205-mx",
+            "html_url": "https://github.com/neko205-mx"
           },
-          "clone_url": "https://github.com/chenceyang/cve-2025-32463-presentation.git"
+          "clone_url": "https://github.com/neko205-mx/CVE-2025-32463_Exploit.git"
+        },
+        {
+          "id": 1018099412,
+          "name": "sudo-chroot-CVE-2025-32463",
+          "full_name": "morgenm/sudo-chroot-CVE-2025-32463",
+          "html_url": "https://github.com/morgenm/sudo-chroot-CVE-2025-32463",
+          "description": "Rust PoC for CVE-2025-32463 (sudo chroot \"chwoot\" Local PrivEsc)",
+          "stargazers_count": 0,
+          "forks_count": 1,
+          "language": "Rust",
+          "updated_at": "2025-07-11T18:08:38Z",
+          "pushed_at": "2025-07-11T16:55:58Z",
+          "created_at": "2025-07-11T15:51:21Z",
+          "topics": [
+            "chroot",
+            "chwoot",
+            "cybersecurity",
+            "exploit",
+            "linux",
+            "poc",
+            "privilege-escalation",
+            "sudo",
+            "vulnerability"
+          ],
+          "owner": {
+            "login": "morgenm",
+            "html_url": "https://github.com/morgenm"
+          },
+          "clone_url": "https://github.com/morgenm/sudo-chroot-CVE-2025-32463.git"
+        },
+        {
+          "id": 1024069285,
+          "name": "sudo_exploit",
+          "full_name": "ChetanKomal/sudo_exploit",
+          "html_url": "https://github.com/ChetanKomal/sudo_exploit",
+          "description": "CVE-2025-32463",
+          "stargazers_count": 0,
+          "forks_count": 0,
+          "language": "Shell",
+          "updated_at": "2025-07-22T06:28:05Z",
+          "pushed_at": "2025-07-22T06:28:01Z",
+          "created_at": "2025-07-22T06:26:39Z",
+          "topics": [],
+          "owner": {
+            "login": "ChetanKomal",
+            "html_url": "https://github.com/ChetanKomal"
+          },
+          "clone_url": "https://github.com/ChetanKomal/sudo_exploit.git"
+        },
+        {
+          "id": 1506690486,
+          "name": "CVE-2025-32463",
+          "full_name": "jonathan-k05/CVE-2025-32463",
+          "html_url": "https://github.com/jonathan-k05/CVE-2025-32463",
+          "description": "Élévation locale de privilèges dans sudo via l’option -- chroot",
+          "stargazers_count": 0,
+          "forks_count": 0,
+          "language": "Shell",
+          "updated_at": "2026-12-22T06:38:19Z",
+          "pushed_at": "2026-12-22T06:38:15Z",
+          "created_at": "2026-12-22T06:37:35Z",
+          "topics": [],
+          "owner": {
+            "login": "jonathan-k05",
+            "html_url": "https://github.com/jonathan-k05"
+          },
+          "clone_url": "https://github.com/jonathan-k05/CVE-2025-32463.git"
         },
         {
           "id": 1023122028,
@@ -24185,42 +24272,42 @@
           "clone_url": "https://github.com/daryllundy/CVE-2025-32463.git"
         },
         {
-          "id": 1506690486,
-          "name": "CVE-2025-32463",
-          "full_name": "jonathan-k05/CVE-2025-32463",
-          "html_url": "https://github.com/jonathan-k05/CVE-2025-32463",
-          "description": "Élévation locale de privilèges dans sudo via l’option -- chroot",
-          "stargazers_count": 0,
-          "forks_count": 0,
-          "language": "Shell",
-          "updated_at": "2026-12-22T06:38:19Z",
-          "pushed_at": "2026-12-22T06:38:15Z",
-          "created_at": "2026-12-22T06:37:35Z",
-          "topics": [],
-          "owner": {
-            "login": "jonathan-k05",
-            "html_url": "https://github.com/jonathan-k05"
-          },
-          "clone_url": "https://github.com/jonathan-k05/CVE-2025-32463.git"
-        },
-        {
-          "id": 1016090108,
-          "name": "CVE-2025-32463_sudo_chroot",
-          "full_name": "lowercasenumbers/CVE-2025-32463_sudo_chroot",
-          "html_url": "https://github.com/lowercasenumbers/CVE-2025-32463_sudo_chroot",
+          "id": 1452275301,
+          "name": "CVE-2025-32463-Chwoot",
+          "full_name": "2gu2gu/CVE-2025-32463-Chwoot",
+          "html_url": "https://github.com/2gu2gu/CVE-2025-32463-Chwoot",
           "description": "",
           "stargazers_count": 0,
           "forks_count": 0,
           "language": "Shell",
-          "updated_at": "2025-11-19T13:45:32Z",
-          "pushed_at": "2025-11-19T13:45:28Z",
-          "created_at": "2025-07-08T13:26:01Z",
+          "updated_at": "2026-12-09T14:46:50Z",
+          "pushed_at": "2026-12-09T14:58:28Z",
+          "created_at": "2026-11-10T06:10:54Z",
           "topics": [],
           "owner": {
-            "login": "lowercasenumbers",
-            "html_url": "https://github.com/lowercasenumbers"
+            "login": "2gu2gu",
+            "html_url": "https://github.com/2gu2gu"
           },
-          "clone_url": "https://github.com/lowercasenumbers/CVE-2025-32463_sudo_chroot.git"
+          "clone_url": "https://github.com/2gu2gu/CVE-2025-32463-Chwoot.git"
+        },
+        {
+          "id": 1474590679,
+          "name": "cve-2025-32463-presentation",
+          "full_name": "chenceyang/cve-2025-32463-presentation",
+          "html_url": "https://github.com/chenceyang/cve-2025-32463-presentation",
+          "description": "Korean security course presentation on Sudo chroot CVE-2025-32463",
+          "stargazers_count": 0,
+          "forks_count": 0,
+          "language": "HTML",
+          "updated_at": "2026-11-27T15:20:07Z",
+          "pushed_at": "2026-12-03T02:59:53Z",
+          "created_at": "2026-11-27T15:19:56Z",
+          "topics": [],
+          "owner": {
+            "login": "chenceyang",
+            "html_url": "https://github.com/chenceyang"
+          },
+          "clone_url": "https://github.com/chenceyang/cve-2025-32463-presentation.git"
         },
         {
           "id": 1021982841,
@@ -24261,44 +24348,6 @@
           "clone_url": "https://github.com/Rajneeshkarya/CVE-2025-32463.git"
         },
         {
-          "id": 1452275301,
-          "name": "CVE-2025-32463-Chwoot",
-          "full_name": "2gu2gu/CVE-2025-32463-Chwoot",
-          "html_url": "https://github.com/2gu2gu/CVE-2025-32463-Chwoot",
-          "description": "",
-          "stargazers_count": 0,
-          "forks_count": 0,
-          "language": "Shell",
-          "updated_at": "2026-12-09T14:46:50Z",
-          "pushed_at": "2026-12-09T14:58:28Z",
-          "created_at": "2026-11-10T06:10:54Z",
-          "topics": [],
-          "owner": {
-            "login": "2gu2gu",
-            "html_url": "https://github.com/2gu2gu"
-          },
-          "clone_url": "https://github.com/2gu2gu/CVE-2025-32463-Chwoot.git"
-        },
-        {
-          "id": 1014103850,
-          "name": "Blackash-CVE-2025-32463",
-          "full_name": "gmh5225/Blackash-CVE-2025-32463",
-          "html_url": "https://github.com/gmh5225/Blackash-CVE-2025-32463",
-          "description": "CVE-2025-32463",
-          "stargazers_count": 0,
-          "forks_count": 0,
-          "language": "",
-          "updated_at": "2026-05-01T03:47:52Z",
-          "pushed_at": "2025-07-04T22:59:19Z",
-          "created_at": "2025-07-05T04:12:41Z",
-          "topics": [],
-          "owner": {
-            "login": "gmh5225",
-            "html_url": "https://github.com/gmh5225"
-          },
-          "clone_url": "https://github.com/gmh5225/Blackash-CVE-2025-32463.git"
-        },
-        {
           "id": 1032661967,
           "name": "CVE-2025-32463",
           "full_name": "painoob/CVE-2025-32463",
@@ -24337,23 +24386,23 @@
           "clone_url": "https://github.com/aldoClau98/CVE-2025-32463.git"
         },
         {
-          "id": 1013781214,
-          "name": "CVE-2025-32463_illdeed",
-          "full_name": "ill-deed/CVE-2025-32463_illdeed",
-          "html_url": "https://github.com/ill-deed/CVE-2025-32463_illdeed",
-          "description": "Privilege escalation exploit for CVE-2025-32463 using a malicious NSS module injected via sudo -R. This version creates a stealth payload called illdeed, granting root access through a controlled chroot environment.",
+          "id": 1014103850,
+          "name": "Blackash-CVE-2025-32463",
+          "full_name": "gmh5225/Blackash-CVE-2025-32463",
+          "html_url": "https://github.com/gmh5225/Blackash-CVE-2025-32463",
+          "description": "CVE-2025-32463",
           "stargazers_count": 0,
           "forks_count": 0,
-          "language": "Shell",
-          "updated_at": "2025-07-04T13:38:05Z",
-          "pushed_at": "2025-07-04T13:38:02Z",
-          "created_at": "2025-07-04T13:02:46Z",
+          "language": "",
+          "updated_at": "2026-05-01T03:47:52Z",
+          "pushed_at": "2025-07-04T22:59:19Z",
+          "created_at": "2025-07-05T04:12:41Z",
           "topics": [],
           "owner": {
-            "login": "ill-deed",
-            "html_url": "https://github.com/ill-deed"
+            "login": "gmh5225",
+            "html_url": "https://github.com/gmh5225"
           },
-          "clone_url": "https://github.com/ill-deed/CVE-2025-32463_illdeed.git"
+          "clone_url": "https://github.com/gmh5225/Blackash-CVE-2025-32463.git"
         },
         {
           "id": 1066776919,
@@ -24413,6 +24462,25 @@
           "clone_url": "https://github.com/blackcat4347/CVE-2025-32463_PoC.git"
         },
         {
+          "id": 1013781214,
+          "name": "CVE-2025-32463_illdeed",
+          "full_name": "ill-deed/CVE-2025-32463_illdeed",
+          "html_url": "https://github.com/ill-deed/CVE-2025-32463_illdeed",
+          "description": "Privilege escalation exploit for CVE-2025-32463 using a malicious NSS module injected via sudo -R. This version creates a stealth payload called illdeed, granting root access through a controlled chroot environment.",
+          "stargazers_count": 0,
+          "forks_count": 0,
+          "language": "Shell",
+          "updated_at": "2025-07-04T13:38:05Z",
+          "pushed_at": "2025-07-04T13:38:02Z",
+          "created_at": "2025-07-04T13:02:46Z",
+          "topics": [],
+          "owner": {
+            "login": "ill-deed",
+            "html_url": "https://github.com/ill-deed"
+          },
+          "clone_url": "https://github.com/ill-deed/CVE-2025-32463_illdeed.git"
+        },
+        {
           "id": 1013356616,
           "name": "sudo_patch_CVE-2025-32463",
           "full_name": "CIA911/sudo_patch_CVE-2025-32463",
@@ -24430,25 +24498,6 @@
             "html_url": "https://github.com/CIA911"
           },
           "clone_url": "https://github.com/CIA911/sudo_patch_CVE-2025-32463.git"
-        },
-        {
-          "id": 1024069285,
-          "name": "sudo_exploit",
-          "full_name": "ChetanKomal/sudo_exploit",
-          "html_url": "https://github.com/ChetanKomal/sudo_exploit",
-          "description": "CVE-2025-32463",
-          "stargazers_count": 0,
-          "forks_count": 0,
-          "language": "Shell",
-          "updated_at": "2025-07-22T06:28:05Z",
-          "pushed_at": "2025-07-22T06:28:01Z",
-          "created_at": "2025-07-22T06:26:39Z",
-          "topics": [],
-          "owner": {
-            "login": "ChetanKomal",
-            "html_url": "https://github.com/ChetanKomal"
-          },
-          "clone_url": "https://github.com/ChetanKomal/sudo_exploit.git"
         },
         {
           "id": 1086312827,
@@ -24489,6 +24538,25 @@
           "clone_url": "https://github.com/robbin0919/CVE-2025-32463.git"
         },
         {
+          "id": 1509839328,
+          "name": "CVE-2025-32463-Sudo-Chroot-Privilege-Escalation.",
+          "full_name": "DeddCode31251/CVE-2025-32463-Sudo-Chroot-Privilege-Escalation.",
+          "html_url": "https://github.com/DeddCode31251/CVE-2025-32463-Sudo-Chroot-Privilege-Escalation.",
+          "description": "CVE-2025-32463 — Sudo Chroot Privilege Escalation exploit script",
+          "stargazers_count": 0,
+          "forks_count": 0,
+          "language": "Shell",
+          "updated_at": "2026-12-24T08:33:49Z",
+          "pushed_at": "2026-12-24T08:35:07Z",
+          "created_at": "2026-12-24T08:33:15Z",
+          "topics": [],
+          "owner": {
+            "login": "DeddCode31251",
+            "html_url": "https://github.com/DeddCode31251"
+          },
+          "clone_url": "https://github.com/DeddCode31251/CVE-2025-32463-Sudo-Chroot-Privilege-Escalation..git"
+        },
+        {
           "id": 1013127277,
           "name": "CVE-2025-32463",
           "full_name": "0xAkarii/CVE-2025-32463",
@@ -24506,35 +24574,6 @@
             "html_url": "https://github.com/0xAkarii"
           },
           "clone_url": "https://github.com/0xAkarii/CVE-2025-32463.git"
-        },
-        {
-          "id": 1018099412,
-          "name": "sudo-chroot-CVE-2025-32463",
-          "full_name": "morgenm/sudo-chroot-CVE-2025-32463",
-          "html_url": "https://github.com/morgenm/sudo-chroot-CVE-2025-32463",
-          "description": "Rust PoC for CVE-2025-32463 (sudo chroot \"chwoot\" Local PrivEsc)",
-          "stargazers_count": 0,
-          "forks_count": 1,
-          "language": "Rust",
-          "updated_at": "2025-07-11T18:08:38Z",
-          "pushed_at": "2025-07-11T16:55:58Z",
-          "created_at": "2025-07-11T15:51:21Z",
-          "topics": [
-            "chroot",
-            "chwoot",
-            "cybersecurity",
-            "exploit",
-            "linux",
-            "poc",
-            "privilege-escalation",
-            "sudo",
-            "vulnerability"
-          ],
-          "owner": {
-            "login": "morgenm",
-            "html_url": "https://github.com/morgenm"
-          },
-          "clone_url": "https://github.com/morgenm/sudo-chroot-CVE-2025-32463.git"
         },
         {
           "id": 1072719907,
@@ -24613,23 +24652,23 @@
           "clone_url": "https://github.com/harsh1verma/CVE-Analysis.git"
         },
         {
-          "id": 1012696307,
-          "name": "CVE-2025-32463_POC",
-          "full_name": "robbert1978/CVE-2025-32463_POC",
-          "html_url": "https://github.com/robbert1978/CVE-2025-32463_POC",
+          "id": 1016090108,
+          "name": "CVE-2025-32463_sudo_chroot",
+          "full_name": "lowercasenumbers/CVE-2025-32463_sudo_chroot",
+          "html_url": "https://github.com/lowercasenumbers/CVE-2025-32463_sudo_chroot",
           "description": "",
           "stargazers_count": 0,
           "forks_count": 0,
-          "language": "Makefile",
-          "updated_at": "2025-07-02T18:30:06Z",
-          "pushed_at": "2025-07-02T18:30:03Z",
-          "created_at": "2025-07-02T18:26:29Z",
+          "language": "Shell",
+          "updated_at": "2025-11-19T13:45:32Z",
+          "pushed_at": "2025-11-19T13:45:28Z",
+          "created_at": "2025-07-08T13:26:01Z",
           "topics": [],
           "owner": {
-            "login": "robbert1978",
-            "html_url": "https://github.com/robbert1978"
+            "login": "lowercasenumbers",
+            "html_url": "https://github.com/lowercasenumbers"
           },
-          "clone_url": "https://github.com/robbert1978/CVE-2025-32463_POC.git"
+          "clone_url": "https://github.com/lowercasenumbers/CVE-2025-32463_sudo_chroot.git"
         },
         {
           "id": 1068340231,
@@ -24651,23 +24690,23 @@
           "clone_url": "https://github.com/khoazero123/CVE-2025-32463.git"
         },
         {
-          "id": 1012569637,
+          "id": 1012696307,
           "name": "CVE-2025-32463_POC",
-          "full_name": "zhaduchanhzz/CVE-2025-32463_POC",
-          "html_url": "https://github.com/zhaduchanhzz/CVE-2025-32463_POC",
+          "full_name": "robbert1978/CVE-2025-32463_POC",
+          "html_url": "https://github.com/robbert1978/CVE-2025-32463_POC",
           "description": "",
           "stargazers_count": 0,
           "forks_count": 0,
-          "language": "Dockerfile",
-          "updated_at": "2025-07-02T15:07:10Z",
-          "pushed_at": "2025-07-02T15:07:07Z",
-          "created_at": "2025-07-02T14:29:49Z",
+          "language": "Makefile",
+          "updated_at": "2025-07-02T18:30:06Z",
+          "pushed_at": "2025-07-02T18:30:03Z",
+          "created_at": "2025-07-02T18:26:29Z",
           "topics": [],
           "owner": {
-            "login": "zhaduchanhzz",
-            "html_url": "https://github.com/zhaduchanhzz"
+            "login": "robbert1978",
+            "html_url": "https://github.com/robbert1978"
           },
-          "clone_url": "https://github.com/zhaduchanhzz/CVE-2025-32463_POC.git"
+          "clone_url": "https://github.com/robbert1978/CVE-2025-32463_POC.git"
         },
         {
           "id": 1105368645,
@@ -24727,23 +24766,23 @@
           "clone_url": "https://github.com/Ghstxz/CVE-2025-32463.git"
         },
         {
-          "id": 1012385228,
-          "name": "CVE-2025-32463_Exploit",
-          "full_name": "neko205-mx/CVE-2025-32463_Exploit",
-          "html_url": "https://github.com/neko205-mx/CVE-2025-32463_Exploit",
+          "id": 1012569637,
+          "name": "CVE-2025-32463_POC",
+          "full_name": "zhaduchanhzz/CVE-2025-32463_POC",
+          "html_url": "https://github.com/zhaduchanhzz/CVE-2025-32463_POC",
           "description": "",
           "stargazers_count": 0,
           "forks_count": 0,
-          "language": "Shell",
-          "updated_at": "2025-07-02T08:59:30Z",
-          "pushed_at": "2025-07-02T08:59:28Z",
-          "created_at": "2025-07-02T08:53:44Z",
+          "language": "Dockerfile",
+          "updated_at": "2025-07-02T15:07:10Z",
+          "pushed_at": "2025-07-02T15:07:07Z",
+          "created_at": "2025-07-02T14:29:49Z",
           "topics": [],
           "owner": {
-            "login": "neko205-mx",
-            "html_url": "https://github.com/neko205-mx"
+            "login": "zhaduchanhzz",
+            "html_url": "https://github.com/zhaduchanhzz"
           },
-          "clone_url": "https://github.com/neko205-mx/CVE-2025-32463_Exploit.git"
+          "clone_url": "https://github.com/zhaduchanhzz/CVE-2025-32463_POC.git"
         },
         {
           "id": 1122903691,
@@ -25432,10 +25471,10 @@
           "full_name": "khanhnguyen0x/CVE-2025-32756-POC",
           "html_url": "https://github.com/khanhnguyen0x/CVE-2025-32756-POC",
           "description": "Proof of Concept for CVE-2025-32756 - A critical stack-based buffer overflow vulnerability affecting multiple Fortinet products.",
-          "stargazers_count": 197,
+          "stargazers_count": 199,
           "forks_count": 29,
           "language": "Python",
-          "updated_at": "2026-12-21T07:53:11Z",
+          "updated_at": "2026-12-24T00:02:38Z",
           "pushed_at": "2025-06-13T07:55:34Z",
           "created_at": "2025-06-05T14:16:31Z",
           "topics": [
@@ -25879,10 +25918,10 @@
           "full_name": "watchtowrlabs/watchTowr-vs-Commvault-PreAuth-RCE-CVE-2025-34028",
           "html_url": "https://github.com/watchtowrlabs/watchTowr-vs-Commvault-PreAuth-RCE-CVE-2025-34028",
           "description": "",
-          "stargazers_count": 21,
+          "stargazers_count": 22,
           "forks_count": 9,
           "language": "Python",
-          "updated_at": "2026-08-06T11:52:31Z",
+          "updated_at": "2026-12-24T00:13:23Z",
           "pushed_at": "2025-04-30T01:53:11Z",
           "created_at": "2025-04-17T08:16:58Z",
           "topics": [],
@@ -26810,30 +26849,6 @@
       ]
     },
     {
-      "cve_id": "CVE-2025-36129",
-      "repositories": [
-        {
-          "id": 1477236652,
-          "name": "CVE-2025-36129_CVE-2023-27869",
-          "full_name": "securifera/CVE-2025-36129_CVE-2023-27869",
-          "html_url": "https://github.com/securifera/CVE-2025-36129_CVE-2023-27869",
-          "description": "",
-          "stargazers_count": 0,
-          "forks_count": 0,
-          "language": "Python",
-          "updated_at": "2026-11-30T01:39:02Z",
-          "pushed_at": "2026-11-30T01:39:17Z",
-          "created_at": "2026-11-30T01:38:34Z",
-          "topics": [],
-          "owner": {
-            "login": "securifera",
-            "html_url": "https://github.com/securifera"
-          },
-          "clone_url": "https://github.com/securifera/CVE-2025-36129_CVE-2023-27869.git"
-        }
-      ]
-    },
-    {
       "cve_id": "CVE-2025-3639",
       "repositories": [
         {
@@ -27510,7 +27525,7 @@
           "forks_count": 0,
           "language": "Shell",
           "updated_at": "2026-09-28T08:35:58Z",
-          "pushed_at": "2026-12-06T10:58:07Z",
+          "pushed_at": "2026-12-23T07:39:47Z",
           "created_at": "2026-09-20T05:58:09Z",
           "topics": [
             "cve",
@@ -27651,6 +27666,29 @@
             "html_url": "https://github.com/n1k0oowang"
           },
           "clone_url": "https://github.com/n1k0oowang/CVE-2025-39964_EXP.git"
+        },
+        {
+          "id": 1377981289,
+          "name": "CVE-2025-39964",
+          "full_name": "suominen/CVE-2025-39964",
+          "html_url": "https://github.com/suominen/CVE-2025-39964",
+          "description": "Tracking CVE-2025-39964, the Linux kernel AF_ALG concurrent-write race",
+          "stargazers_count": 0,
+          "forks_count": 0,
+          "language": "Shell",
+          "updated_at": "2026-09-28T08:36:00Z",
+          "pushed_at": "2026-12-23T07:39:49Z",
+          "created_at": "2026-09-20T05:55:14Z",
+          "topics": [
+            "cve",
+            "linux",
+            "security"
+          ],
+          "owner": {
+            "login": "suominen",
+            "html_url": "https://github.com/suominen"
+          },
+          "clone_url": "https://github.com/suominen/CVE-2025-39964.git"
         }
       ]
     },
@@ -28978,7 +29016,7 @@
           "html_url": "https://github.com/JGoyd/Glass-Cage-iOS18-CVE-2025-24085-CVE-2025-24201",
           "description": "Glass Cage is a zero-click PNG-based RCE chain in iOS 18.2.1, bypassing LockDown mode protection by exploiting ImageIO (CVE-2025-43300), then WebKit(CVE-2025-24201) and Core Media(CVE-2025-24085) to achieve sandbox escape, kernel-level access, and device bricking. Triggered via iMessage, it enables full compromise with no user interaction.",
           "stargazers_count": 44,
-          "forks_count": 8,
+          "forks_count": 7,
           "language": "",
           "updated_at": "2026-12-11T13:01:07Z",
           "pushed_at": "2026-01-11T20:09:28Z",
@@ -29008,7 +29046,7 @@
           "html_url": "https://github.com/PwnToday/CVE-2025-43300",
           "description": "CVE-2025-43300: iOS/macOS DNG Image Processing Memory Corruption",
           "stargazers_count": 7,
-          "forks_count": 1,
+          "forks_count": 0,
           "language": "Python",
           "updated_at": "2026-09-10T07:50:41Z",
           "pushed_at": "2025-09-09T15:15:51Z",
@@ -29076,25 +29114,6 @@
             "html_url": "https://github.com/Dark-life944"
           },
           "clone_url": "https://github.com/Dark-life944/CVE-2025.git"
-        },
-        {
-          "id": 1507956246,
-          "name": "WebKitShield",
-          "full_name": "ice21415/WebKitShield",
-          "html_url": "https://github.com/ice21415/WebKitShield",
-          "description": "iOS 16+ jailbreak defensive tweak against WebKit RCE/DarkSword/Coruna, ImageIO (CVE-2025-43300), and BoringSSL MITM (CVE-2026-114015) for RootHide \u0026 Rootless",
-          "stargazers_count": 0,
-          "forks_count": 0,
-          "language": "Objective-C",
-          "updated_at": "2026-12-23T02:47:17Z",
-          "pushed_at": "2026-12-23T02:43:47Z",
-          "created_at": "2026-12-23T01:24:40Z",
-          "topics": [],
-          "owner": {
-            "login": "ice21415",
-            "html_url": "https://github.com/ice21415"
-          },
-          "clone_url": "https://github.com/ice21415/WebKitShield.git"
         },
         {
           "id": 1059271942,
@@ -30802,6 +30821,30 @@
             "html_url": "https://github.com/1Altruist"
           },
           "clone_url": "https://github.com/1Altruist/CVE-2025-46271-Reverse-Shell-PoC.git"
+        }
+      ]
+    },
+    {
+      "cve_id": "CVE-2025-46279",
+      "repositories": [
+        {
+          "id": 1509435891,
+          "name": "CVE-2025-46279",
+          "full_name": "SpiralBL0CK/CVE-2025-46279",
+          "html_url": "https://github.com/SpiralBL0CK/CVE-2025-46279",
+          "description": "CVE-2025-46279 poc",
+          "stargazers_count": 0,
+          "forks_count": 0,
+          "language": "Swift",
+          "updated_at": "2026-12-24T01:03:17Z",
+          "pushed_at": "2026-12-24T01:03:13Z",
+          "created_at": "2026-12-24T01:02:50Z",
+          "topics": [],
+          "owner": {
+            "login": "SpiralBL0CK",
+            "html_url": "https://github.com/SpiralBL0CK"
+          },
+          "clone_url": "https://github.com/SpiralBL0CK/CVE-2025-46279.git"
         }
       ]
     },
@@ -33336,10 +33379,10 @@
           "full_name": "Chiiz0/Stateside",
           "html_url": "https://github.com/Chiiz0/Stateside",
           "description": "美境 (Stateside) — Android 14~17 免 Root 一体化美区电话卡环境与海外/AI 应用原生英语工作台 (Zero-Shizuku Local Wireless ADB + CVE-2025-48617 Instrumentation Broker)",
-          "stargazers_count": 9,
+          "stargazers_count": 10,
           "forks_count": 1,
           "language": "",
-          "updated_at": "2026-12-16T09:36:01Z",
+          "updated_at": "2026-12-24T14:43:24Z",
           "pushed_at": "2026-12-03T12:12:02Z",
           "created_at": "2026-11-21T05:09:51Z",
           "topics": [
@@ -33525,10 +33568,10 @@
           "full_name": "Wh04m1001/CVE-2025-48799",
           "html_url": "https://github.com/Wh04m1001/CVE-2025-48799",
           "description": "",
-          "stargazers_count": 270,
+          "stargazers_count": 271,
           "forks_count": 67,
           "language": "C++",
-          "updated_at": "2026-11-27T11:51:57Z",
+          "updated_at": "2026-12-24T00:13:40Z",
           "pushed_at": "2025-07-08T19:35:55Z",
           "created_at": "2025-07-08T15:26:04Z",
           "topics": [],
@@ -33603,6 +33646,30 @@
             "html_url": "https://github.com/garatc"
           },
           "clone_url": "https://github.com/garatc/BitUnlocker.git"
+        }
+      ]
+    },
+    {
+      "cve_id": "CVE-2025-48815",
+      "repositories": [
+        {
+          "id": 1509269548,
+          "name": "CVE-2025-48815",
+          "full_name": "SpiralBL0CK/CVE-2025-48815",
+          "html_url": "https://github.com/SpiralBL0CK/CVE-2025-48815",
+          "description": "CVE-2025-48815 - Minimalist SSDP Type Confusion Fuzzer Doar core triggers, fără fluff",
+          "stargazers_count": 0,
+          "forks_count": 0,
+          "language": "Python",
+          "updated_at": "2026-12-23T21:46:27Z",
+          "pushed_at": "2026-12-24T18:38:32Z",
+          "created_at": "2026-12-23T21:37:47Z",
+          "topics": [],
+          "owner": {
+            "login": "SpiralBL0CK",
+            "html_url": "https://github.com/SpiralBL0CK"
+          },
+          "clone_url": "https://github.com/SpiralBL0CK/CVE-2025-48815.git"
         }
       ]
     },
@@ -33883,10 +33950,10 @@
           "full_name": "fearsoff-org/CVE-2025-49113",
           "html_url": "https://github.com/fearsoff-org/CVE-2025-49113",
           "description": "",
-          "stargazers_count": 108,
+          "stargazers_count": 109,
           "forks_count": 23,
           "language": "PHP",
-          "updated_at": "2026-12-17T10:26:20Z",
+          "updated_at": "2026-12-23T23:58:47Z",
           "pushed_at": "2025-06-06T04:05:55Z",
           "created_at": "2025-06-04T15:49:43Z",
           "topics": [],
@@ -33902,10 +33969,10 @@
           "full_name": "hakaioffsec/CVE-2025-49113-exploit",
           "html_url": "https://github.com/hakaioffsec/CVE-2025-49113-exploit",
           "description": "Proof of Concept demonstrating Remote Code Execution through insecure deserialization in Roundcube (CVE-2025-49113).",
-          "stargazers_count": 94,
+          "stargazers_count": 95,
           "forks_count": 16,
           "language": "PHP",
-          "updated_at": "2026-10-19T16:31:07Z",
+          "updated_at": "2026-12-24T00:01:26Z",
           "pushed_at": "2025-06-06T07:40:37Z",
           "created_at": "2025-06-06T06:31:13Z",
           "topics": [],
@@ -34111,6 +34178,25 @@
           "clone_url": "https://github.com/l4f2s4/CVE-2025-49113_exploit_cookies.git"
         },
         {
+          "id": 1004528391,
+          "name": "roundcube-cve-2025-49113",
+          "full_name": "punitdarji/roundcube-cve-2025-49113",
+          "html_url": "https://github.com/punitdarji/roundcube-cve-2025-49113",
+          "description": "",
+          "stargazers_count": 0,
+          "forks_count": 0,
+          "language": "PHP",
+          "updated_at": "2025-06-22T18:50:20Z",
+          "pushed_at": "2025-06-22T18:50:17Z",
+          "created_at": "2025-06-18T19:10:00Z",
+          "topics": [],
+          "owner": {
+            "login": "punitdarji",
+            "html_url": "https://github.com/punitdarji"
+          },
+          "clone_url": "https://github.com/punitdarji/roundcube-cve-2025-49113.git"
+        },
+        {
           "id": 1047240711,
           "name": "CVE-2025-49113",
           "full_name": "LeakForge/CVE-2025-49113",
@@ -34149,6 +34235,25 @@
           "clone_url": "https://github.com/AC8999/CVE-2025-49113.git"
         },
         {
+          "id": 1003832028,
+          "name": "Roundcube_CVE-2025-49113",
+          "full_name": "5kr1pt/Roundcube_CVE-2025-49113",
+          "html_url": "https://github.com/5kr1pt/Roundcube_CVE-2025-49113",
+          "description": "Explicação + Lab no THM",
+          "stargazers_count": 0,
+          "forks_count": 0,
+          "language": "",
+          "updated_at": "2025-06-17T18:47:12Z",
+          "pushed_at": "2025-06-17T18:47:08Z",
+          "created_at": "2025-06-17T18:26:23Z",
+          "topics": [],
+          "owner": {
+            "login": "5kr1pt",
+            "html_url": "https://github.com/5kr1pt"
+          },
+          "clone_url": "https://github.com/5kr1pt/Roundcube_CVE-2025-49113.git"
+        },
+        {
           "id": 1018018485,
           "name": "CVE-2025-49113-Simulation",
           "full_name": "hackmelocal/CVE-2025-49113-Simulation",
@@ -34166,25 +34271,6 @@
             "html_url": "https://github.com/hackmelocal"
           },
           "clone_url": "https://github.com/hackmelocal/CVE-2025-49113-Simulation.git"
-        },
-        {
-          "id": 1004528391,
-          "name": "roundcube-cve-2025-49113",
-          "full_name": "punitdarji/roundcube-cve-2025-49113",
-          "html_url": "https://github.com/punitdarji/roundcube-cve-2025-49113",
-          "description": "",
-          "stargazers_count": 0,
-          "forks_count": 0,
-          "language": "PHP",
-          "updated_at": "2025-06-22T18:50:20Z",
-          "pushed_at": "2025-06-22T18:50:17Z",
-          "created_at": "2025-06-18T19:10:00Z",
-          "topics": [],
-          "owner": {
-            "login": "punitdarji",
-            "html_url": "https://github.com/punitdarji"
-          },
-          "clone_url": "https://github.com/punitdarji/roundcube-cve-2025-49113.git"
         },
         {
           "id": 1040240775,
@@ -34206,23 +34292,23 @@
           "clone_url": "https://github.com/CyberQuestor-infosec/CVE-2025-49113-Roundcube_1.6.10.git"
         },
         {
-          "id": 1003832028,
-          "name": "Roundcube_CVE-2025-49113",
-          "full_name": "5kr1pt/Roundcube_CVE-2025-49113",
-          "html_url": "https://github.com/5kr1pt/Roundcube_CVE-2025-49113",
-          "description": "Explicação + Lab no THM",
+          "id": 1507363195,
+          "name": "CVE-2025-49113_RoundCube_ReverseShell",
+          "full_name": "overgrowncarrot1/CVE-2025-49113_RoundCube_ReverseShell",
+          "html_url": "https://github.com/overgrowncarrot1/CVE-2025-49113_RoundCube_ReverseShell",
+          "description": "Reverse Shell for Roundcube",
           "stargazers_count": 0,
           "forks_count": 0,
-          "language": "",
-          "updated_at": "2025-06-17T18:47:12Z",
-          "pushed_at": "2025-06-17T18:47:08Z",
-          "created_at": "2025-06-17T18:26:23Z",
+          "language": "Python",
+          "updated_at": "2026-12-24T14:54:57Z",
+          "pushed_at": "2026-12-22T15:48:24Z",
+          "created_at": "2026-12-22T15:47:22Z",
           "topics": [],
           "owner": {
-            "login": "5kr1pt",
-            "html_url": "https://github.com/5kr1pt"
+            "login": "overgrowncarrot1",
+            "html_url": "https://github.com/overgrowncarrot1"
           },
-          "clone_url": "https://github.com/5kr1pt/Roundcube_CVE-2025-49113.git"
+          "clone_url": "https://github.com/overgrowncarrot1/CVE-2025-49113_RoundCube_ReverseShell.git"
         },
         {
           "id": 1053843232,
@@ -35348,10 +35434,10 @@
           "full_name": "D4m0n/CVE-2025-50168-pwn2own-berlin-2025",
           "html_url": "https://github.com/D4m0n/CVE-2025-50168-pwn2own-berlin-2025",
           "description": "CVE-2025-50168 Exploit PoC — Pwn2Own Berlin 2025 - LPE(Windows 11) winning bug.",
-          "stargazers_count": 147,
+          "stargazers_count": 148,
           "forks_count": 22,
           "language": "C",
-          "updated_at": "2026-10-19T16:33:28Z",
+          "updated_at": "2026-12-23T23:56:05Z",
           "pushed_at": "2025-11-03T00:40:30Z",
           "created_at": "2025-11-01T13:02:31Z",
           "topics": [],
@@ -38318,10 +38404,10 @@
           "full_name": "soltanali0/CVE-2025-53770-Exploit",
           "html_url": "https://github.com/soltanali0/CVE-2025-53770-Exploit",
           "description": "SharePoint WebPart Injection Exploit Tool",
-          "stargazers_count": 317,
+          "stargazers_count": 318,
           "forks_count": 77,
           "language": "Python",
-          "updated_at": "2026-11-14T23:13:51Z",
+          "updated_at": "2026-12-24T00:12:25Z",
           "pushed_at": "2025-11-28T20:11:11Z",
           "created_at": "2025-07-21T13:48:37Z",
           "topics": [],
@@ -39184,10 +39270,10 @@
           "full_name": "sailay1996/CVE-2025-53772",
           "html_url": "https://github.com/sailay1996/CVE-2025-53772",
           "description": "poc for cve-2025-53772",
-          "stargazers_count": 47,
+          "stargazers_count": 48,
           "forks_count": 11,
           "language": "Python",
-          "updated_at": "2026-10-19T16:34:14Z",
+          "updated_at": "2026-12-24T00:11:48Z",
           "pushed_at": "2025-12-10T13:24:03Z",
           "created_at": "2025-12-10T07:02:21Z",
           "topics": [],
@@ -40231,30 +40317,6 @@
       ]
     },
     {
-      "cve_id": "CVE-2025-54416",
-      "repositories": [
-        {
-          "id": 1475780060,
-          "name": "actions-hardening-showcase",
-          "full_name": "Sayre-Tnunu/actions-hardening-showcase",
-          "html_url": "https://github.com/Sayre-Tnunu/actions-hardening-showcase",
-          "description": "Chainguard Actions demo: a real vulnerable GitHub Action (tj-actions/branch-names CVE-2025-54416) next to the Chainguard hardened version",
-          "stargazers_count": 0,
-          "forks_count": 0,
-          "language": "",
-          "updated_at": "2026-11-28T16:33:07Z",
-          "pushed_at": "2026-11-28T22:18:09Z",
-          "created_at": "2026-11-28T16:33:05Z",
-          "topics": [],
-          "owner": {
-            "login": "Sayre-Tnunu",
-            "html_url": "https://github.com/Sayre-Tnunu"
-          },
-          "clone_url": "https://github.com/Sayre-Tnunu/actions-hardening-showcase.git"
-        }
-      ]
-    },
-    {
       "cve_id": "CVE-2025-54424",
       "repositories": [
         {
@@ -40888,10 +40950,10 @@
           "full_name": "msanft/CVE-2025-55182",
           "html_url": "https://github.com/msanft/CVE-2025-55182",
           "description": "Explanation and full RCE PoC for CVE-2025-55182",
-          "stargazers_count": 1437,
+          "stargazers_count": 1436,
           "forks_count": 197,
           "language": "Python",
-          "updated_at": "2026-12-22T13:51:21Z",
+          "updated_at": "2026-12-24T07:07:59Z",
           "pushed_at": "2025-12-08T13:51:04Z",
           "created_at": "2025-12-04T11:49:55Z",
           "topics": [],
@@ -41307,10 +41369,10 @@
           "full_name": "Spritualkb/CVE-2025-55182-exp",
           "html_url": "https://github.com/Spritualkb/CVE-2025-55182-exp",
           "description": "CVE-2025-55182 React Server Components Remote Code Execution Exploit Tool",
-          "stargazers_count": 48,
+          "stargazers_count": 49,
           "forks_count": 11,
           "language": "Python",
-          "updated_at": "2026-10-19T09:49:29Z",
+          "updated_at": "2026-12-24T00:12:30Z",
           "pushed_at": "2025-12-05T11:39:49Z",
           "created_at": "2025-12-05T06:07:15Z",
           "topics": [],
@@ -41535,7 +41597,7 @@
           "forks_count": 9,
           "language": "Python",
           "updated_at": "2026-09-08T08:36:21Z",
-          "pushed_at": "2026-02-28T23:41:05Z",
+          "pushed_at": "2026-12-23T05:22:42Z",
           "created_at": "2025-12-04T02:46:54Z",
           "topics": [],
           "owner": {
@@ -41652,6 +41714,25 @@
           "clone_url": "https://github.com/zr0n/react2shell.git"
         },
         {
+          "id": 1109477572,
+          "name": "CVE-2025-55182",
+          "full_name": "sickwell/CVE-2025-55182",
+          "html_url": "https://github.com/sickwell/CVE-2025-55182",
+          "description": "CVE-2025-55182 - React Server Components RCE Exploit \u0026 Scanner Supports external servers and CLI interface",
+          "stargazers_count": 16,
+          "forks_count": 7,
+          "language": "Python",
+          "updated_at": "2026-12-24T00:12:19Z",
+          "pushed_at": "2025-12-05T11:30:32Z",
+          "created_at": "2025-12-03T21:28:03Z",
+          "topics": [],
+          "owner": {
+            "login": "sickwell",
+            "html_url": "https://github.com/sickwell"
+          },
+          "clone_url": "https://github.com/sickwell/CVE-2025-55182.git"
+        },
+        {
           "id": 1121096986,
           "name": "React2Shell",
           "full_name": "BlackTechX011/React2Shell",
@@ -41683,25 +41764,6 @@
             "html_url": "https://github.com/BlackTechX011"
           },
           "clone_url": "https://github.com/BlackTechX011/React2Shell.git"
-        },
-        {
-          "id": 1109477572,
-          "name": "CVE-2025-55182",
-          "full_name": "sickwell/CVE-2025-55182",
-          "html_url": "https://github.com/sickwell/CVE-2025-55182",
-          "description": "CVE-2025-55182 - React Server Components RCE Exploit \u0026 Scanner Supports external servers and CLI interface",
-          "stargazers_count": 15,
-          "forks_count": 7,
-          "language": "Python",
-          "updated_at": "2026-10-19T16:34:04Z",
-          "pushed_at": "2025-12-05T11:30:32Z",
-          "created_at": "2025-12-03T21:28:03Z",
-          "topics": [],
-          "owner": {
-            "login": "sickwell",
-            "html_url": "https://github.com/sickwell"
-          },
-          "clone_url": "https://github.com/sickwell/CVE-2025-55182.git"
         },
         {
           "id": 1111918962,
@@ -49013,6 +49075,25 @@
       "cve_id": "CVE-2025-55752",
       "repositories": [
         {
+          "id": 1085191335,
+          "name": "CVE-2025-55752",
+          "full_name": "TAM-K592/CVE-2025-55752",
+          "html_url": "https://github.com/TAM-K592/CVE-2025-55752",
+          "description": "CVE-2025-55752, Apache Tomcat that allows directory traversal via URL rewrite, and under certain conditions, leads to remote code execution (RCE) if HTTP PUT is enabled.",
+          "stargazers_count": 14,
+          "forks_count": 2,
+          "language": "Python",
+          "updated_at": "2026-12-23T11:14:09Z",
+          "pushed_at": "2025-10-28T19:01:28Z",
+          "created_at": "2025-10-28T17:49:27Z",
+          "topics": [],
+          "owner": {
+            "login": "TAM-K592",
+            "html_url": "https://github.com/TAM-K592"
+          },
+          "clone_url": "https://github.com/TAM-K592/CVE-2025-55752.git"
+        },
+        {
           "id": 1085576072,
           "name": "CVE-2025-55752",
           "full_name": "masahiro331/CVE-2025-55752",
@@ -49030,25 +49111,6 @@
             "html_url": "https://github.com/masahiro331"
           },
           "clone_url": "https://github.com/masahiro331/CVE-2025-55752.git"
-        },
-        {
-          "id": 1085191335,
-          "name": "CVE-2025-55752",
-          "full_name": "TAM-K592/CVE-2025-55752",
-          "html_url": "https://github.com/TAM-K592/CVE-2025-55752",
-          "description": "CVE-2025-55752, Apache Tomcat that allows directory traversal via URL rewrite, and under certain conditions, leads to remote code execution (RCE) if HTTP PUT is enabled.",
-          "stargazers_count": 13,
-          "forks_count": 2,
-          "language": "Python",
-          "updated_at": "2026-02-25T06:56:58Z",
-          "pushed_at": "2025-10-28T19:01:28Z",
-          "created_at": "2025-10-28T17:49:27Z",
-          "topics": [],
-          "owner": {
-            "login": "TAM-K592",
-            "html_url": "https://github.com/TAM-K592"
-          },
-          "clone_url": "https://github.com/TAM-K592/CVE-2025-55752.git"
         },
         {
           "id": 1089498353,
@@ -51011,10 +51073,10 @@
           "full_name": "win3zz/CVE-2025-5777",
           "html_url": "https://github.com/win3zz/CVE-2025-5777",
           "description": "CVE-2025-5777 (CitrixBleed 2) - Critical memory leak vulnerability affecting Citrix NetScaler ADC and Gateway devices",
-          "stargazers_count": 50,
+          "stargazers_count": 51,
           "forks_count": 13,
           "language": "Python",
-          "updated_at": "2026-09-19T13:57:01Z",
+          "updated_at": "2026-12-24T00:13:53Z",
           "pushed_at": "2025-07-08T17:58:44Z",
           "created_at": "2025-07-08T14:12:45Z",
           "topics": [
@@ -52335,10 +52397,10 @@
           "full_name": "jiansiting/CVE-2025-59287",
           "html_url": "https://github.com/jiansiting/CVE-2025-59287",
           "description": "WSUS Unauthenticated RCE",
-          "stargazers_count": 174,
+          "stargazers_count": 175,
           "forks_count": 23,
           "language": "Python",
-          "updated_at": "2026-10-08T11:50:04Z",
+          "updated_at": "2026-12-24T00:02:20Z",
           "pushed_at": "2025-10-28T08:43:44Z",
           "created_at": "2025-10-25T02:30:07Z",
           "topics": [],
@@ -54116,10 +54178,10 @@
           "full_name": "Wh04m1001/CVE-2025-60710",
           "html_url": "https://github.com/Wh04m1001/CVE-2025-60710",
           "description": "",
-          "stargazers_count": 9,
+          "stargazers_count": 10,
           "forks_count": 1,
           "language": "C++",
-          "updated_at": "2026-11-18T19:18:45Z",
+          "updated_at": "2026-12-24T00:13:42Z",
           "pushed_at": "2025-11-11T18:23:46Z",
           "created_at": "2025-11-11T18:08:48Z",
           "topics": [],
@@ -54479,10 +54541,10 @@
           "full_name": "pollotherunner/CVE-2025-61155",
           "html_url": "https://github.com/pollotherunner/CVE-2025-61155",
           "description": "Official public advisory for CVE-2025-61155",
-          "stargazers_count": 28,
+          "stargazers_count": 29,
           "forks_count": 4,
           "language": "C++",
-          "updated_at": "2026-10-20T18:30:31Z",
+          "updated_at": "2026-12-24T00:10:42Z",
           "pushed_at": "2026-02-09T01:06:41Z",
           "created_at": "2025-10-24T18:35:43Z",
           "topics": [],
@@ -54795,7 +54857,7 @@
           "forks_count": 0,
           "language": "TypeScript",
           "updated_at": "2026-11-01T21:09:36Z",
-          "pushed_at": "2026-12-23T05:03:35Z",
+          "pushed_at": "2026-12-24T18:20:48Z",
           "created_at": "2026-04-27T20:12:08Z",
           "topics": [
             "anthropic",
@@ -57091,8 +57153,8 @@
         {
           "id": 1108860683,
           "name": "CVE-2025-63945-Tencent-iOA-EoP",
-          "full_name": "alexlee820/CVE-2025-63945-Tencent-iOA-EoP",
-          "html_url": "https://github.com/alexlee820/CVE-2025-63945-Tencent-iOA-EoP",
+          "full_name": "snape820/CVE-2025-63945-Tencent-iOA-EoP",
+          "html_url": "https://github.com/snape820/CVE-2025-63945-Tencent-iOA-EoP",
           "description": "",
           "stargazers_count": 1,
           "forks_count": 0,
@@ -57102,10 +57164,10 @@
           "created_at": "2025-12-03T02:39:09Z",
           "topics": [],
           "owner": {
-            "login": "alexlee820",
-            "html_url": "https://github.com/alexlee820"
+            "login": "snape820",
+            "html_url": "https://github.com/snape820"
           },
-          "clone_url": "https://github.com/alexlee820/CVE-2025-63945-Tencent-iOA-EoP.git"
+          "clone_url": "https://github.com/snape820/CVE-2025-63945-Tencent-iOA-EoP.git"
         }
       ]
     },
@@ -57115,8 +57177,8 @@
         {
           "id": 1108859273,
           "name": "CVE-2025-63946-Tencent-PC-Manager-EoP",
-          "full_name": "alexlee820/CVE-2025-63946-Tencent-PC-Manager-EoP",
-          "html_url": "https://github.com/alexlee820/CVE-2025-63946-Tencent-PC-Manager-EoP",
+          "full_name": "snape820/CVE-2025-63946-Tencent-PC-Manager-EoP",
+          "html_url": "https://github.com/snape820/CVE-2025-63946-Tencent-PC-Manager-EoP",
           "description": "",
           "stargazers_count": 0,
           "forks_count": 0,
@@ -57126,10 +57188,10 @@
           "created_at": "2025-12-03T02:35:11Z",
           "topics": [],
           "owner": {
-            "login": "alexlee820",
-            "html_url": "https://github.com/alexlee820"
+            "login": "snape820",
+            "html_url": "https://github.com/snape820"
           },
-          "clone_url": "https://github.com/alexlee820/CVE-2025-63946-Tencent-PC-Manager-EoP.git"
+          "clone_url": "https://github.com/snape820/CVE-2025-63946-Tencent-PC-Manager-EoP.git"
         }
       ]
     },
@@ -58733,11 +58795,11 @@
           "full_name": "ArvtekEarn/code-runner-maintained",
           "html_url": "https://github.com/ArvtekEarn/code-runner-maintained",
           "description": "Maintained fork of Code Runner for VS Code: CVE-2025-65715 fixed, selected Python venv, Stop in terminal, arguments, paths with spaces, no telemetry.",
-          "stargazers_count": 0,
+          "stargazers_count": 2,
           "forks_count": 0,
           "language": "TypeScript",
-          "updated_at": "2026-12-17T11:07:06Z",
-          "pushed_at": "2026-12-22T19:00:34Z",
+          "updated_at": "2026-12-24T05:55:13Z",
+          "pushed_at": "2026-12-24T09:16:28Z",
           "created_at": "2026-12-14T12:20:33Z",
           "topics": [],
           "owner": {
@@ -59541,10 +59603,10 @@
           "full_name": "Malayke/Next.js-RSC-RCE-Scanner-CVE-2025-66478",
           "html_url": "https://github.com/Malayke/Next.js-RSC-RCE-Scanner-CVE-2025-66478",
           "description": "A command-line scanner for batch detection of Next.js application versions and determining if they are affected by CVE-2025-66478 vulnerability.",
-          "stargazers_count": 432,
+          "stargazers_count": 431,
           "forks_count": 80,
           "language": "Go",
-          "updated_at": "2026-12-08T00:02:40Z",
+          "updated_at": "2026-12-24T07:07:58Z",
           "pushed_at": "2025-12-16T03:18:16Z",
           "created_at": "2025-12-04T13:13:33Z",
           "topics": [
@@ -62946,7 +63008,7 @@
           "html_url": "https://github.com/wioui/n8n-CVE-2025-68613-exploit",
           "description": "CVE-2025-68613: n8n RCE vulnerability exploit and documentation",
           "stargazers_count": 111,
-          "forks_count": 25,
+          "forks_count": 24,
           "language": "",
           "updated_at": "2026-12-01T14:28:40Z",
           "pushed_at": "2025-12-23T08:54:59Z",
@@ -63576,6 +63638,42 @@
       "cve_id": "CVE-2025-69256",
       "repositories": [
         {
+          "id": 1222893330,
+          "name": "mcp-server-attestation",
+          "full_name": "studiomeyer-io/mcp-server-attestation",
+          "html_url": "https://github.com/studiomeyer-io/mcp-server-attestation",
+          "description": "Layer-2 supply-chain hardening for MCP servers — Ed25519-signed tool manifests, runtime spawn-attestation, default-deny argument sanitizer. Defends against marketplace-poisoning + CVE-2025-69256 + CVE-2025-61591.",
+          "stargazers_count": 0,
+          "forks_count": 0,
+          "language": "TypeScript",
+          "updated_at": "2026-11-01T21:09:36Z",
+          "pushed_at": "2026-12-24T18:20:48Z",
+          "created_at": "2026-04-27T20:12:08Z",
+          "topics": [
+            "anthropic",
+            "attestation",
+            "built-in-mallorca",
+            "cli",
+            "cve-2025-61591",
+            "cve-2025-69256",
+            "ed25519",
+            "manifest",
+            "mcp",
+            "mcp-server",
+            "model-context-protocol",
+            "security",
+            "signing",
+            "sigstore",
+            "supply-chain-security",
+            "typescript"
+          ],
+          "owner": {
+            "login": "studiomeyer-io",
+            "html_url": "https://github.com/studiomeyer-io"
+          },
+          "clone_url": "https://github.com/studiomeyer-io/mcp-server-attestation.git"
+        },
+        {
           "id": 1232285724,
           "name": "mcp-stdio-shellguard",
           "full_name": "studiomeyer-io/mcp-stdio-shellguard",
@@ -63604,42 +63702,6 @@
             "html_url": "https://github.com/studiomeyer-io"
           },
           "clone_url": "https://github.com/studiomeyer-io/mcp-stdio-shellguard.git"
-        },
-        {
-          "id": 1222893330,
-          "name": "mcp-server-attestation",
-          "full_name": "studiomeyer-io/mcp-server-attestation",
-          "html_url": "https://github.com/studiomeyer-io/mcp-server-attestation",
-          "description": "Layer-2 supply-chain hardening for MCP servers — Ed25519-signed tool manifests, runtime spawn-attestation, default-deny argument sanitizer. Defends against marketplace-poisoning + CVE-2025-69256 + CVE-2025-61591.",
-          "stargazers_count": 0,
-          "forks_count": 0,
-          "language": "TypeScript",
-          "updated_at": "2026-11-01T21:09:36Z",
-          "pushed_at": "2026-12-23T05:03:35Z",
-          "created_at": "2026-04-27T20:12:08Z",
-          "topics": [
-            "anthropic",
-            "attestation",
-            "built-in-mallorca",
-            "cli",
-            "cve-2025-61591",
-            "cve-2025-69256",
-            "ed25519",
-            "manifest",
-            "mcp",
-            "mcp-server",
-            "model-context-protocol",
-            "security",
-            "signing",
-            "sigstore",
-            "supply-chain-security",
-            "typescript"
-          ],
-          "owner": {
-            "login": "studiomeyer-io",
-            "html_url": "https://github.com/studiomeyer-io"
-          },
-          "clone_url": "https://github.com/studiomeyer-io/mcp-server-attestation.git"
         }
       ]
     },
@@ -64878,7 +64940,7 @@
           "html_url": "https://github.com/hexsecteam/CVE-2025-8088-Winrar-Tool",
           "description": "A sophisticated GUI tool for creating malicious RAR archives that exploit the WinRAR path traversal vulnerability (CVE-2025-8088) using ADS and RAR5 header manipulation.",
           "stargazers_count": 54,
-          "forks_count": 20,
+          "forks_count": 19,
           "language": "Python",
           "updated_at": "2026-12-13T08:58:20Z",
           "pushed_at": "2025-09-04T13:46:26Z",
@@ -64996,10 +65058,10 @@
           "full_name": "kitsuneshade/WinRAR-Exploit-Tool---Rust-Edition",
           "html_url": "https://github.com/kitsuneshade/WinRAR-Exploit-Tool---Rust-Edition",
           "description": "A high-performance, memory-safe implementation of the WinRAR CVE-2025-8088 exploit tool, rewritten in Rust for better reliability and performance.",
-          "stargazers_count": 8,
+          "stargazers_count": 9,
           "forks_count": 3,
           "language": "Rust",
-          "updated_at": "2026-04-15T07:48:43Z",
+          "updated_at": "2026-12-23T08:33:17Z",
           "pushed_at": "2025-08-30T15:35:21Z",
           "created_at": "2025-08-27T17:56:00Z",
           "topics": [],
@@ -65360,31 +65422,6 @@
             "html_url": "https://github.com/rxerium"
           },
           "clone_url": "https://github.com/rxerium/CVE-2025-8110.git"
-        },
-        {
-          "id": 1423496649,
-          "name": "CVE-2025-8110",
-          "full_name": "kur0bai/CVE-2025-8110",
-          "html_url": "https://github.com/kur0bai/CVE-2025-8110",
-          "description": "Automated exploit PoC for CVE-2025-8110 (Gogs Symlink RCE). For educational research and authorized testing only.",
-          "stargazers_count": 1,
-          "forks_count": 0,
-          "language": "Python",
-          "updated_at": "2026-10-20T22:12:39Z",
-          "pushed_at": "2026-11-29T05:00:12Z",
-          "created_at": "2026-10-17T15:58:11Z",
-          "topics": [
-            "cve-2025-8110",
-            "cybersecurity",
-            "git",
-            "gogs",
-            "pentesting"
-          ],
-          "owner": {
-            "login": "kur0bai",
-            "html_url": "https://github.com/kur0bai"
-          },
-          "clone_url": "https://github.com/kur0bai/CVE-2025-8110.git"
         },
         {
           "id": 1122029494,
@@ -66969,7 +67006,7 @@
           "stargazers_count": 4,
           "forks_count": 0,
           "language": "",
-          "updated_at": "2026-12-20T10:02:58Z",
+          "updated_at": "2026-12-23T12:23:44Z",
           "pushed_at": "2026-02-06T12:37:07Z",
           "created_at": "2025-12-03T19:14:50Z",
           "topics": [],
